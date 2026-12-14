@@ -6,7 +6,7 @@ import { currentFilings, filingText, htmlToText, recentFilings } from "@/adapter
 import { db, must } from "@/adapters/db";
 import { AiUnavailable, ask } from "@/adapters/gemini";
 import { fedNews, isWire, linkOpens, pressReleases, releaseText, wireRelease } from "@/adapters/rss";
-import { hasInjection, hasMaterialItem, issuedBy, normaliseHeadline, normaliseName, routineReason, sameCluster, tickersIn } from "@/engine/news";
+import { hasInjection, hasMaterialItem, issuedBy, normaliseHeadline, normaliseName, routineReason, sameCluster } from "@/engine/news";
 import { inventedNumbers, isLongEvent, quoteIsReal, score } from "@/engine/score";
 import { eventPrior, mean } from "@/engine/trust";
 import { isEligible, universe, universeByCik, universeByName } from "@/lib/universe";
@@ -55,7 +55,8 @@ export async function ingest(c: Ctx, since: Date): Promise<void> {
   if (releases.status === "fulfilled") {
     c.errors.push(...releases.value.errors);
     for (const r of releases.value.items) {
-      const symbol = tickersIn(r.summary).find(isEligible) ?? universeByName.get(normaliseName(r.company))?.symbol;
+      // The feed states who issued each release. A ticker in the text may belong to a partner, or to the target of a law firm's notice.
+      const symbol = universeByName.get(normaliseName(r.company))?.symbol;
       if (!symbol || !isEligible(symbol) || await known("press_release", r.url)) continue;
       const body = await releaseText(r.url).catch(() => r.summary);
       items.push(screen({ source_id: "press_release", external_id: r.url, url: r.url, headline: r.headline, body, symbols: [symbol], published_at: r.at }));
@@ -103,7 +104,7 @@ async function readReleases(found: NewItem[]): Promise<NewItem[]> {
     for (let i = queue.shift(); i; i = queue.shift()) {
       if (await known("press_release", i.url) || await known("alpaca_news", i.external_id)) continue;
       const release = await wireRelease(i.url).catch(() => null);
-      const symbol = release && i.symbols.find((s) => issuedBy(release.issuer, release.text, { name: universe.get(s)!.name, symbol: s }));
+      const symbol = release && i.symbols.find((s) => issuedBy(release.issuer, release.tickers, { name: universe.get(s)!.name, symbol: s }));
       out.push(symbol
         ? screen({ source_id: "press_release", external_id: i.url, url: i.url, headline: i.headline, body: release.text, symbols: [symbol], published_at: i.published_at })
         : i);

@@ -25,7 +25,9 @@ export const hasInjection = (text: string) => AIMED_AT_AI.test(text);
 const SUFFIXES = /\b(incorporated|inc|corporation|corp|company|companies|co|plc|ltd|limited|holdings?|group|n v|s a|the|class [a-c])\b/g;
 
 export const normaliseName = (s: string) =>
-  s.toLowerCase().replace(/\(.*?\)/g, " ").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").replace(SUFFIXES, " ").replace(/\s+/g, " ").trim();
+  // "Lilly (Eli)" is Eli Lilly.
+  s.toLowerCase().replace(/^(.+) \((?!the\)|class )([a-z]+)\)$/, "$2 $1").replace(/\(.*?\)/g, " ").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ")
+    .replace(SUFFIXES, " ").replace(/\s+/g, " ").trim().replace(/ and$/, "");
 
 export const normaliseHeadline = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 
@@ -34,16 +36,12 @@ export const tickersIn = (text: string) =>
   [...text.matchAll(/\b(?:NYSE(?: American)?|NASDAQ(?:GS|GM|CM)?)\s*:\s*([A-Z]{1,5}(?:\.[A-Z])?)\b/gi)].map((m) => m[1]!.toUpperCase());
 
 /**
- * Was this release put out by the company itself? Suppliers and partners also issue releases that name a company,
- * so the issuer must match by name, or share part of the name and have the company's ticker as the first one in the text.
+ * Was this release put out by the company itself? Partners also issue releases that name a company, so this uses only what
+ * the wire service states about the issuer, never the text: the same name, or the company's US ticker.
  */
-export function issuedBy(issuer: string, text: string, company: { name: string; symbol: string }): boolean {
-  const a = normaliseName(issuer);
-  const b = normaliseName(company.name);
-  if (!a || !b) return false;
-  if (a === b) return true;
-  const words = new Set(b.split(" ").filter((w) => w.length > 3));
-  return tickersIn(text)[0] === company.symbol && a.split(" ").some((w) => words.has(w));
+export function issuedBy(issuer: string, wireTickers: string[], company: { name: string; symbol: string }): boolean {
+  const name = normaliseName(company.name);
+  return wireTickers.includes(company.symbol) || (!!name && normaliseName(issuer) === name);
 }
 
 export const sameCluster = (

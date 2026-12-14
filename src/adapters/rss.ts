@@ -1,4 +1,5 @@
 import { XMLParser } from "fast-xml-parser";
+import { tickersIn } from "@/engine/news";
 import { htmlToText } from "./edgar";
 
 export interface Release { url: string; headline: string; summary: string; company: string; at: string }
@@ -44,7 +45,9 @@ export const fedNews = async (since: Date) => (await read(FED)).filter((i) => ne
 
 export async function releaseText(url: string): Promise<string> {
   const html = await get(url);
-  return htmlToText(/<section[^>]*release-body[\s\S]*?<\/section>/i.exec(html)?.[0] ?? html);
+  const body = /<section[^>]*release-body[\s\S]*?<\/section>/i.exec(html)?.[0];
+  if (!body) throw new Error("The release text was not found on the page");
+  return htmlToText(body);
 }
 
 const WIRES = /^https:\/\/www\.(prnewswire|globenewswire)\.com\//;
@@ -53,14 +56,17 @@ const LISTING = /businesswire\.com\/newsroom\/industry|prnewswire\.com\/news-rel
 export const isListing = (url: string) => LISTING.test(url);
 export const isWire = (url: string) => WIRES.test(url) && !isListing(url);
 
-/** The full release and the organisation that issued it, read from the place each wire service puts it. */
-export async function wireRelease(url: string): Promise<{ issuer: string; text: string }> {
+/** The full release, and the issuer as the wire service states it in the page's metadata. Throws if the page is not laid out as expected. */
+export async function wireRelease(url: string): Promise<{ issuer: string; tickers: string[]; text: string }> {
   const html = await get(url);
-  const text = htmlToText(/<section[^>]*release-body[\s\S]*?<\/section>/i.exec(html)?.[0] ?? html);
-  if (url.includes("globenewswire")) {
-    return { issuer: htmlToText(/<meta name="author" content="([^"]*)"/i.exec(html)?.[1] ?? ""), text: text.slice(Math.max(0, text.indexOf("(GLOBE NEWSWIRE)"))) };
-  }
-  return { issuer: [...text.matchAll(/\bSOURCE:? (.{2,80})/g)].at(-1)?.[1]?.trim() ?? "", text };
+  const head = html.slice(0, Math.max(0, html.search(/<\/head>/i)));
+  const meta = (name: string) => htmlToText(new RegExp(`<meta name="${name}" content="([^"]*)"`, "i").exec(head)?.[1] ?? "");
+  const globe = url.startsWith("https://www.globenewswire.com/");
+  const section = globe ? html : /<section[^>]*release-body[\s\S]*?<\/section>/i.exec(html)?.[0] ?? "";
+  const text = htmlToText(section);
+  const start = globe ? text.indexOf("(GLOBE NEWSWIRE)") : 0;
+  if (!text || start < 0) throw new Error("The release text was not found on the page");
+  return { issuer: meta("author"), tickers: globe ? tickersIn(meta("ticker")) : [], text: text.slice(start) };
 }
 
 /** False when the page is definitely gone, or only lists many stories. Some publishers answer robots with 403 while opening fine in a browser. */

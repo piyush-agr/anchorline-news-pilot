@@ -1,7 +1,9 @@
 import { describe, expect, it } from "vitest";
 import { BASE_RULES, TARGET_OF_CAP } from "@/config";
 import { adjustments, bracketPrices, dayCount, timedExit, trailingStop } from "@/engine/exits";
-import { hasInjection, normaliseName, routineReason, sameCluster, tickersIn } from "@/engine/news";
+import { hasInjection, issuedBy, normaliseName, routineReason, sameCluster, tickersIn } from "@/engine/news";
+import { htmlToText } from "@/adapters/edgar";
+import { isWire, linkOpens } from "@/adapters/rss";
 import { limitsFor, pace } from "@/engine/pace";
 import { exitReason, pairFills, type Fill } from "@/engine/pairing";
 import { currentRules, validateChange } from "@/engine/rules";
@@ -172,5 +174,30 @@ describe("time", () => {
     expect(et(new Date("2026-12-15T14:45:00Z"))).toEqual({ date: "2026-12-15", time: "09:45" });
     expect(session(new Date("2026-12-15T14:29:00Z"), calendar).isOpen).toBe(false);
     expect(session(new Date("2026-12-19T16:00:00Z"), calendar).isTradingDay).toBe(false);
+  });
+});
+
+describe("who issued a release", () => {
+  const apple = { name: "Apple Inc.", symbol: "AAPL" };
+  it("accepts the company under a slightly different name", () => {
+    expect(issuedBy("AbbVie", "", { name: "AbbVie", symbol: "ABBV" })).toBe(true);
+    expect(issuedBy("Eli Lilly and Company", "Eli Lilly and Company (NYSE: LLY) today", { name: "Lilly (Eli)", symbol: "LLY" })).toBe(true);
+  });
+  it("rejects a partner, a similar name and an unnamed issuer", () => {
+    expect(issuedBy("Oova", "Oova works with Apple (NASDAQ: AAPL)", apple)).toBe(false);
+    expect(issuedBy("Apple Hospitality REIT, Inc.", "Apple Hospitality REIT, Inc. (NYSE: APLE)", apple)).toBe(false);
+    expect(issuedBy("Merck KGaA, Darmstadt, Germany", "Merck KGaA", { name: "Merck & Co.", symbol: "MRK" })).toBe(false);
+    expect(issuedBy("", "Apple (NASDAQ: AAPL)", apple)).toBe(false);
+  });
+});
+
+describe("links and text from publishers", () => {
+  it("does not accept a category page as evidence", async () => {
+    expect(await linkOpens("https://www.businesswire.com/newsroom/industry/health/pharmaceutical")).toBe(false);
+    expect(await linkOpens("https://www.prnewswire.com/news-releases/financial-services-latest-news/banking-financial-services-list/")).toBe(false);
+    expect(isWire("https://www.prnewswire.com/news-releases/abbvie-announces-results-302966149.html")).toBe(true);
+  });
+  it("decodes apostrophes so exact quotes can be checked", () => {
+    expect(htmlToText("<p>Anaheim&#x27;s &#x201C;system&#x201D;</p>")).toBe('Anaheim\'s "system"');
   });
 });

@@ -54,7 +54,7 @@ async function build() {
     must<State>(client.from("config_state").select("*").eq("id", 1).single()),
     all<RulesRow>("rules_versions", "id"), all<EquityPoint>("equity_snapshots", "at"), all<Trade>("trades", "id"), all<OrderRow>("orders", "submitted_at"),
     all<HistoryRow>("source_trust_history", "id"), all<Source>("sources", "start_trust"), all<EventPrior>("event_priors", "start_prior"),
-    must<Candidate[]>(client.from("candidates").select("*").eq("kind", "entry").in("decision", ["rejected", "planned"]).not("rejection_reason", "is", null).order("id", { ascending: false }).limit(60)),
+    must<Candidate[]>(client.from("candidates").select("*").eq("kind", "entry").in("decision", ["rejected", "planned"]).not("rejection_reason", "is", null).order("id", { ascending: false }).limit(200)),
     must<Pick<Candidate, "id" | "risks" | "checks" | "model" | "expected_move_pct">[]>(client.from("candidates").select("id,risks,checks,model,expected_move_pct").in("decision", ["traded"]).limit(500)),
     must<{ id: number; name: string; share_pct: number }[]>(client.from("families").select("*").order("id")),
     must<{ day: string; symbol: string | null; return_pct: number | null; value: number }[]>(client.from("anand_days").select("*").order("day")),

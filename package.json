@@ -13,7 +13,8 @@
     "check:keys": "tsx --env-file=.env.local scripts/check-keys.ts",
     "universe": "tsx --env-file=.env.local scripts/universe.ts",
     "round-trip": "tsx --env-file=.env.local scripts/round-trip.ts",
-    "push-settings": "tsx --env-file=.env.local scripts/push-settings.ts"
+    "push-settings": "tsx --env-file=.env.local scripts/push-settings.ts",
+    "job": "tsx --env-file=.env.local scripts/run-job.ts"
   },
   "dependencies": {
     "@google/genai": "^3.9.0",

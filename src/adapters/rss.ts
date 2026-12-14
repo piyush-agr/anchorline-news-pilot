@@ -47,8 +47,25 @@ export async function releaseText(url: string): Promise<string> {
   return htmlToText(/<section[^>]*release-body[\s\S]*?<\/section>/i.exec(html)?.[0] ?? html);
 }
 
-/** False only when the page is definitely gone. Some publishers answer robots with 403 while opening fine in a browser. */
+const WIRES = /^https:\/\/www\.(prnewswire|globenewswire)\.com\//;
+/** Category pages that list many releases and change every few minutes. They are not proof of any one story. */
+const LISTING = /businesswire\.com\/newsroom\/industry|prnewswire\.com\/news-releases\/.*-list\/?$/;
+export const isListing = (url: string) => LISTING.test(url);
+export const isWire = (url: string) => WIRES.test(url) && !isListing(url);
+
+/** The full release and the organisation that issued it, read from the place each wire service puts it. */
+export async function wireRelease(url: string): Promise<{ issuer: string; text: string }> {
+  const html = await get(url);
+  const text = htmlToText(/<section[^>]*release-body[\s\S]*?<\/section>/i.exec(html)?.[0] ?? html);
+  if (url.includes("globenewswire")) {
+    return { issuer: htmlToText(/<meta name="author" content="([^"]*)"/i.exec(html)?.[1] ?? ""), text: text.slice(Math.max(0, text.indexOf("(GLOBE NEWSWIRE)"))) };
+  }
+  return { issuer: [...text.matchAll(/\bSOURCE:? (.{2,80})/g)].at(-1)?.[1]?.trim() ?? "", text };
+}
+
+/** False when the page is definitely gone, or only lists many stories. Some publishers answer robots with 403 while opening fine in a browser. */
 export async function linkOpens(url: string): Promise<boolean> {
+  if (isListing(url)) return false;
   try {
     const res = await fetch(url, {
       headers: { "User-Agent": url.includes("sec.gov") ? `Anchorline News Pilot ${process.env.MAIL_ADDRESS ?? ""}` : "Mozilla/5.0 (compatible; AnchorlineNewsPilot/1.0)" },

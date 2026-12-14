@@ -3,8 +3,8 @@ insert into rules_versions (reason) values ('Starting rules: the pilot brief wit
 -- Each source starts with the weight of four trades.
 insert into sources (id, name, alpha, beta, start_trust) values
   ('sec_edgar', 'SEC filings', 3.4, 0.6, 0.85),
-  ('press_release', 'Company press releases (PR Newswire)', 3.0, 1.0, 0.75),
-  ('alpaca_news', 'Benzinga, through Alpaca', 2.4, 1.6, 0.60);
+  ('press_release', 'Company press releases', 3.0, 1.0, 0.75),
+  ('alpaca_news', 'News articles, through Alpaca', 2.4, 1.6, 0.60);
 
 insert into event_priors (id, start_prior) values
   ('earnings_beat_and_raise', 1), ('guidance_raise', 1), ('acquisition_target', 1), ('buyback_large', 1),

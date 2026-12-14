@@ -1,4758 +1,6312 @@
 {
-"asOf": "2026-12-14",
-"sources": [
-"github.com/datasets/s-and-p-500-companies",
-"nasdaq.com Nasdaq-100 list"
-],
-"members": [
-{
-"symbol": "A",
-"name": "Agilent Technologies",
-"sector": "Health Care",
-"cik": 1090872,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "AAPL",
-"name": "Apple Inc.",
-"sector": "Information Technology",
-"cik": 320193,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "ABBV",
-"name": "AbbVie",
-"sector": "Health Care",
-"cik": 1551152,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ABNB",
-"name": "Airbnb",
-"sector": "Consumer Discretionary",
-"cik": 1559720,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "ABT",
-"name": "Abbott Laboratories",
-"sector": "Health Care",
-"cik": 1800,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ACGL",
-"name": "Arch Capital Group",
-"sector": "Financials",
-"cik": 947484,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ACN",
-"name": "Accenture",
-"sector": "Information Technology",
-"cik": 1467373,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ADBE",
-"name": "Adobe Inc.",
-"sector": "Information Technology",
-"cik": 796343,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "ADI",
-"name": "Analog Devices",
-"sector": "Information Technology",
-"cik": 6281,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "ADM",
-"name": "Archer Daniels Midland",
-"sector": "Consumer Staples",
-"cik": 7084,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ADP",
-"name": "Automatic Data Processing",
-"sector": "Industrials",
-"cik": 8670,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "ADSK",
-"name": "Autodesk",
-"sector": "Information Technology",
-"cik": 769397,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "AEE",
-"name": "Ameren",
-"sector": "Utilities",
-"cik": 1002910,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "AEP",
-"name": "American Electric Power",
-"sector": "Utilities",
-"cik": 4904,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "AFL",
-"name": "Aflac",
-"sector": "Financials",
-"cik": 4977,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "AIG",
-"name": "American International Group",
-"sector": "Financials",
-"cik": 5272,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "AIZ",
-"name": "Assurant",
-"sector": "Financials",
-"cik": 1267238,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "AJG",
-"name": "Arthur J. Gallagher & Co.",
-"sector": "Financials",
-"cik": 354190,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "AKAM",
-"name": "Akamai Technologies",
-"sector": "Information Technology",
-"cik": 1086222,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ALAB",
-"name": "Astera Labs, Inc.",
-"sector": "Information Technology",
-"cik": 1736297,
-"index": [
-"Nasdaq-100"
-]
-},
-{
-"symbol": "ALB",
-"name": "Albemarle Corporation",
-"sector": "Materials",
-"cik": 915913,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ALGN",
-"name": "Align Technology",
-"sector": "Health Care",
-"cik": 1097149,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ALL",
-"name": "Allstate",
-"sector": "Financials",
-"cik": 899051,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ALLE",
-"name": "Allegion",
-"sector": "Industrials",
-"cik": 1579241,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ALNY",
-"name": "Alnylam Pharmaceuticals, Inc.",
-"sector": "Health Care",
-"cik": 1178670,
-"index": [
-"Nasdaq-100"
-]
-},
-{
-"symbol": "AMAT",
-"name": "Applied Materials",
-"sector": "Information Technology",
-"cik": 6951,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "AMCR",
-"name": "Amcor",
-"sector": "Materials",
-"cik": 1748790,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "AMD",
-"name": "Advanced Micro Devices",
-"sector": "Information Technology",
-"cik": 2488,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "AME",
-"name": "Ametek",
-"sector": "Industrials",
-"cik": 1037868,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "AMGN",
-"name": "Amgen",
-"sector": "Health Care",
-"cik": 318154,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "AMP",
-"name": "Ameriprise Financial",
-"sector": "Financials",
-"cik": 820027,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "AMT",
-"name": "American Tower",
-"sector": "Real Estate",
-"cik": 1053507,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "AMZN",
-"name": "Amazon",
-"sector": "Consumer Discretionary",
-"cik": 1018724,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "ANET",
-"name": "Arista Networks",
-"sector": "Information Technology",
-"cik": 1596532,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "AON",
-"name": "Aon plc",
-"sector": "Financials",
-"cik": 315293,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "AOS",
-"name": "A. O. Smith",
-"sector": "Industrials",
-"cik": 91142,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "APA",
-"name": "APA Corporation",
-"sector": "Energy",
-"cik": 1841666,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "APD",
-"name": "Air Products",
-"sector": "Materials",
-"cik": 2969,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "APH",
-"name": "Amphenol",
-"sector": "Information Technology",
-"cik": 820313,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "APO",
-"name": "Apollo Global Management",
-"sector": "Financials",
-"cik": 1858681,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "APP",
-"name": "AppLovin",
-"sector": "Communication Services",
-"cik": 1751008,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "APTV",
-"name": "Aptiv",
-"sector": "Consumer Discretionary",
-"cik": 1521332,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ARE",
-"name": "Alexandria Real Estate Equities",
-"sector": "Real Estate",
-"cik": 1035443,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ARES",
-"name": "Ares Management",
-"sector": "Financials",
-"cik": 1176948,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ARM",
-"name": "Arm Holdings plc",
-"sector": "Information Technology",
-"cik": 1973239,
-"index": [
-"Nasdaq-100"
-]
-},
-{
-"symbol": "ASML",
-"name": "ASML Holding N.V.",
-"sector": "Information Technology",
-"cik": 937966,
-"index": [
-"Nasdaq-100"
-]
-},
-{
-"symbol": "ATO",
-"name": "Atmos Energy",
-"sector": "Utilities",
-"cik": 731802,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "AVGO",
-"name": "Broadcom",
-"sector": "Information Technology",
-"cik": 1730168,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "AVY",
-"name": "Avery Dennison",
-"sector": "Materials",
-"cik": 8818,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "AWK",
-"name": "American Water Works",
-"sector": "Utilities",
-"cik": 1410636,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "AXON",
-"name": "Axon Enterprise",
-"sector": "Industrials",
-"cik": 1069183,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "AXP",
-"name": "American Express",
-"sector": "Financials",
-"cik": 4962,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "AZO",
-"name": "AutoZone",
-"sector": "Consumer Discretionary",
-"cik": 866787,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "BA",
-"name": "Boeing",
-"sector": "Industrials",
-"cik": 12927,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "BAC",
-"name": "Bank of America",
-"sector": "Financials",
-"cik": 70858,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "BALL",
-"name": "Ball Corporation",
-"sector": "Materials",
-"cik": 9389,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "BAX",
-"name": "Baxter International",
-"sector": "Health Care",
-"cik": 10456,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "BBY",
-"name": "Best Buy",
-"sector": "Consumer Discretionary",
-"cik": 764478,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "BDX",
-"name": "Becton Dickinson",
-"sector": "Health Care",
-"cik": 10795,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "BE",
-"name": "Bloom Energy",
-"sector": "Industrials",
-"cik": 1664703,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "BEN",
-"name": "Franklin Resources",
-"sector": "Financials",
-"cik": 38777,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "BF.B",
-"name": "Brown\u2013Forman",
-"sector": "Consumer Staples",
-"cik": 14693,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "BG",
-"name": "Bunge Global",
-"sector": "Consumer Staples",
-"cik": 1996862,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "BIIB",
-"name": "Biogen",
-"sector": "Health Care",
-"cik": 875045,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "BKNG",
-"name": "Booking Holdings",
-"sector": "Consumer Discretionary",
-"cik": 1075531,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "BKR",
-"name": "Baker Hughes",
-"sector": "Energy",
-"cik": 1701605,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "BLK",
-"name": "BlackRock",
-"sector": "Financials",
-"cik": 2012383,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "BMY",
-"name": "Bristol Myers Squibb",
-"sector": "Health Care",
-"cik": 14272,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "BNY",
-"name": "BNY Mellon",
-"sector": "Financials",
-"cik": 1390777,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "BR",
-"name": "Broadridge Financial Solutions",
-"sector": "Industrials",
-"cik": 1383312,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "BRK.B",
-"name": "Berkshire Hathaway",
-"sector": "Financials",
-"cik": 1067983,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "BRO",
-"name": "Brown & Brown",
-"sector": "Financials",
-"cik": 79282,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "BSX",
-"name": "Boston Scientific",
-"sector": "Health Care",
-"cik": 885725,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "BX",
-"name": "Blackstone Inc.",
-"sector": "Financials",
-"cik": 1393818,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "BXP",
-"name": "BXP, Inc.",
-"sector": "Real Estate",
-"cik": 1037540,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "C",
-"name": "Citigroup",
-"sector": "Financials",
-"cik": 831001,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CAH",
-"name": "Cardinal Health",
-"sector": "Health Care",
-"cik": 721371,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CARR",
-"name": "Carrier Global",
-"sector": "Industrials",
-"cik": 1783180,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CASY",
-"name": "Casey's",
-"sector": "Consumer Staples",
-"cik": 726958,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CAT",
-"name": "Caterpillar Inc.",
-"sector": "Industrials",
-"cik": 18230,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CB",
-"name": "Chubb Limited",
-"sector": "Financials",
-"cik": 896159,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CBOE",
-"name": "Cboe Global Markets",
-"sector": "Financials",
-"cik": 1374310,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CBRE",
-"name": "CBRE Group",
-"sector": "Real Estate",
-"cik": 1138118,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CCEP",
-"name": "Coca-Cola Europacific Partners plc",
-"sector": "Consumer Staples",
-"cik": 1650107,
-"index": [
-"Nasdaq-100"
-]
-},
-{
-"symbol": "CCI",
-"name": "Crown Castle",
-"sector": "Real Estate",
-"cik": 1051470,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CCL",
-"name": "Carnival Corporation",
-"sector": "Consumer Discretionary",
-"cik": 815097,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CDNS",
-"name": "Cadence Design Systems",
-"sector": "Information Technology",
-"cik": 813672,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "CDW",
-"name": "CDW Corporation",
-"sector": "Information Technology",
-"cik": 1402057,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CEG",
-"name": "Constellation Energy",
-"sector": "Utilities",
-"cik": 1868275,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "CF",
-"name": "CF Industries",
-"sector": "Materials",
-"cik": 1324404,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CFG",
-"name": "Citizens Financial Group",
-"sector": "Financials",
-"cik": 759944,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CHD",
-"name": "Church & Dwight",
-"sector": "Consumer Staples",
-"cik": 313927,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CHRW",
-"name": "C.H. Robinson",
-"sector": "Industrials",
-"cik": 1043277,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CHTR",
-"name": "Charter Communications",
-"sector": "Communication Services",
-"cik": 1091667,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CI",
-"name": "Cigna",
-"sector": "Health Care",
-"cik": 1739940,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CIEN",
-"name": "Ciena",
-"sector": "Information Technology",
-"cik": 936395,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CINF",
-"name": "Cincinnati Financial",
-"sector": "Financials",
-"cik": 20286,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CL",
-"name": "Colgate-Palmolive",
-"sector": "Consumer Staples",
-"cik": 21665,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CLX",
-"name": "Clorox",
-"sector": "Consumer Staples",
-"cik": 21076,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CMCSA",
-"name": "Comcast",
-"sector": "Communication Services",
-"cik": 1166691,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "CME",
-"name": "CME Group",
-"sector": "Financials",
-"cik": 1156375,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CMG",
-"name": "Chipotle Mexican Grill",
-"sector": "Consumer Discretionary",
-"cik": 1058090,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CMI",
-"name": "Cummins",
-"sector": "Industrials",
-"cik": 26172,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CMS",
-"name": "CMS Energy",
-"sector": "Utilities",
-"cik": 811156,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CNC",
-"name": "Centene Corporation",
-"sector": "Health Care",
-"cik": 1071739,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CNP",
-"name": "CenterPoint Energy",
-"sector": "Utilities",
-"cik": 1130310,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "COF",
-"name": "Capital One",
-"sector": "Financials",
-"cik": 927628,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "COHR",
-"name": "Coherent Corp.",
-"sector": "Information Technology",
-"cik": 820318,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "COIN",
-"name": "Coinbase",
-"sector": "Financials",
-"cik": 1679788,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "COO",
-"name": "Cooper Companies (The)",
-"sector": "Health Care",
-"cik": 711404,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "COP",
-"name": "ConocoPhillips",
-"sector": "Energy",
-"cik": 1163165,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "COR",
-"name": "Cencora",
-"sector": "Health Care",
-"cik": 1140859,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "COST",
-"name": "Costco",
-"sector": "Consumer Staples",
-"cik": 909832,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "CPAY",
-"name": "Corpay",
-"sector": "Financials",
-"cik": 1175454,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CPRT",
-"name": "Copart",
-"sector": "Industrials",
-"cik": 900075,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "CPT",
-"name": "Camden Property Trust",
-"sector": "Real Estate",
-"cik": 906345,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CRH",
-"name": "CRH plc",
-"sector": "Materials",
-"cik": 849395,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CRL",
-"name": "Charles River Laboratories",
-"sector": "Health Care",
-"cik": 1100682,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CRM",
-"name": "Salesforce",
-"sector": "Information Technology",
-"cik": 1108524,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CRWD",
-"name": "CrowdStrike",
-"sector": "Information Technology",
-"cik": 1535527,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "CRWV",
-"name": "CoreWeave, Inc.",
-"sector": "Information Technology",
-"cik": 1769628,
-"index": [
-"Nasdaq-100"
-]
-},
-{
-"symbol": "CSCO",
-"name": "Cisco",
-"sector": "Information Technology",
-"cik": 858877,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "CSGP",
-"name": "CoStar Group",
-"sector": "Real Estate",
-"cik": 1057352,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CSX",
-"name": "CSX Corporation",
-"sector": "Industrials",
-"cik": 277948,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "CTAS",
-"name": "Cintas",
-"sector": "Industrials",
-"cik": 723254,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "CTSH",
-"name": "Cognizant",
-"sector": "Information Technology",
-"cik": 1058290,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CVNA",
-"name": "Carvana",
-"sector": "Consumer Discretionary",
-"cik": 1690820,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CVS",
-"name": "CVS Health",
-"sector": "Health Care",
-"cik": 64803,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "CVX",
-"name": "Chevron Corporation",
-"sector": "Energy",
-"cik": 93410,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "D",
-"name": "Dominion Energy",
-"sector": "Utilities",
-"cik": 715957,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DAL",
-"name": "Delta Air Lines",
-"sector": "Industrials",
-"cik": 27904,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DASH",
-"name": "DoorDash",
-"sector": "Consumer Discretionary",
-"cik": 1792789,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "DD",
-"name": "DuPont",
-"sector": "Industrials",
-"cik": 1666700,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DDOG",
-"name": "Datadog",
-"sector": "Information Technology",
-"cik": 1561550,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "DE",
-"name": "Deere & Company",
-"sector": "Industrials",
-"cik": 315189,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DECK",
-"name": "Deckers Brands",
-"sector": "Consumer Discretionary",
-"cik": 910521,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DELL",
-"name": "Dell Technologies",
-"sector": "Information Technology",
-"cik": 1571996,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DG",
-"name": "Dollar General",
-"sector": "Consumer Staples",
-"cik": 29534,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DGX",
-"name": "Quest Diagnostics",
-"sector": "Health Care",
-"cik": 1022079,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DHI",
-"name": "D. R. Horton",
-"sector": "Consumer Discretionary",
-"cik": 882184,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DHR",
-"name": "Danaher Corporation",
-"sector": "Health Care",
-"cik": 313616,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DIS",
-"name": "Walt Disney Company (The)",
-"sector": "Communication Services",
-"cik": 1744489,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DLR",
-"name": "Digital Realty",
-"sector": "Real Estate",
-"cik": 1297996,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DLTR",
-"name": "Dollar Tree",
-"sector": "Consumer Staples",
-"cik": 935703,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DOC",
-"name": "Healthpeak Properties",
-"sector": "Real Estate",
-"cik": 765880,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DOV",
-"name": "Dover Corporation",
-"sector": "Industrials",
-"cik": 29905,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DOW",
-"name": "Dow Inc.",
-"sector": "Materials",
-"cik": 1751788,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DPZ",
-"name": "Domino's",
-"sector": "Consumer Discretionary",
-"cik": 1286681,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DRI",
-"name": "Darden Restaurants",
-"sector": "Consumer Discretionary",
-"cik": 940944,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DTE",
-"name": "DTE Energy",
-"sector": "Utilities",
-"cik": 936340,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DUK",
-"name": "Duke Energy",
-"sector": "Utilities",
-"cik": 1326160,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DVA",
-"name": "DaVita",
-"sector": "Health Care",
-"cik": 927066,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DVN",
-"name": "Devon Energy",
-"sector": "Energy",
-"cik": 1090012,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "DXCM",
-"name": "Dexcom",
-"sector": "Health Care",
-"cik": 1093557,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "EBAY",
-"name": "eBay Inc.",
-"sector": "Consumer Discretionary",
-"cik": 1065088,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ECHO",
-"name": "EchoStar",
-"sector": "Communication Services",
-"cik": 1415404,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ECL",
-"name": "Ecolab",
-"sector": "Materials",
-"cik": 31462,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ED",
-"name": "Consolidated Edison",
-"sector": "Utilities",
-"cik": 1047862,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "EFX",
-"name": "Equifax",
-"sector": "Industrials",
-"cik": 33185,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "EG",
-"name": "Everest Group",
-"sector": "Financials",
-"cik": 1095073,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "EIX",
-"name": "Edison International",
-"sector": "Utilities",
-"cik": 827052,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "EL",
-"name": "Est\u00e9e Lauder Companies (The)",
-"sector": "Consumer Staples",
-"cik": 1001250,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ELV",
-"name": "Elevance Health",
-"sector": "Health Care",
-"cik": 1156039,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "EME",
-"name": "Emcor",
-"sector": "Industrials",
-"cik": 105634,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "EMR",
-"name": "Emerson Electric",
-"sector": "Industrials",
-"cik": 32604,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "EOG",
-"name": "EOG Resources",
-"sector": "Energy",
-"cik": 821189,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "EQIX",
-"name": "Equinix",
-"sector": "Real Estate",
-"cik": 1101239,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "EQT",
-"name": "EQT Corporation",
-"sector": "Energy",
-"cik": 33213,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ERIE",
-"name": "Erie Indemnity",
-"sector": "Financials",
-"cik": 922621,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ES",
-"name": "Eversource Energy",
-"sector": "Utilities",
-"cik": 72741,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ESS",
-"name": "Essex Property Trust",
-"sector": "Real Estate",
-"cik": 920522,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ETN",
-"name": "Eaton Corporation",
-"sector": "Industrials",
-"cik": 1551182,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ETR",
-"name": "Entergy",
-"sector": "Utilities",
-"cik": 65984,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "EVRG",
-"name": "Evergy",
-"sector": "Utilities",
-"cik": 1711269,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "EW",
-"name": "Edwards Lifesciences",
-"sector": "Health Care",
-"cik": 1099800,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "EXC",
-"name": "Exelon",
-"sector": "Utilities",
-"cik": 1109357,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "EXE",
-"name": "Expand Energy",
-"sector": "Energy",
-"cik": 895126,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "EXPD",
-"name": "Expeditors International",
-"sector": "Industrials",
-"cik": 746515,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "EXPE",
-"name": "Expedia Group",
-"sector": "Consumer Discretionary",
-"cik": 1324424,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "EXR",
-"name": "Extra Space Storage",
-"sector": "Real Estate",
-"cik": 1289490,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "F",
-"name": "Ford Motor Company",
-"sector": "Consumer Discretionary",
-"cik": 37996,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "FANG",
-"name": "Diamondback Energy",
-"sector": "Energy",
-"cik": 1539838,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "FAST",
-"name": "Fastenal",
-"sector": "Industrials",
-"cik": 815556,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "FCX",
-"name": "Freeport-McMoRan",
-"sector": "Materials",
-"cik": 831259,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "FDS",
-"name": "FactSet",
-"sector": "Financials",
-"cik": 1013237,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "FDX",
-"name": "FedEx",
-"sector": "Industrials",
-"cik": 1048911,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "FDXF",
-"name": "FedEx Freight",
-"sector": "Industrials",
-"cik": 2082247,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "FE",
-"name": "FirstEnergy",
-"sector": "Utilities",
-"cik": 1031296,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "FER",
-"name": "Ferrovial N.V.",
-"sector": "Industrials",
-"cik": 1468522,
-"index": [
-"Nasdaq-100"
-]
-},
-{
-"symbol": "FERG",
-"name": "Ferguson Enterprises",
-"sector": "Industrials",
-"cik": 2011641,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "FFIV",
-"name": "F5, Inc.",
-"sector": "Information Technology",
-"cik": 1048695,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "FICO",
-"name": "Fair Isaac",
-"sector": "Information Technology",
-"cik": 814547,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "FIS",
-"name": "Fidelity National Information Services",
-"sector": "Financials",
-"cik": 1136893,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "FISV",
-"name": "Fiserv",
-"sector": "Financials",
-"cik": 798354,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "FITB",
-"name": "Fifth Third Bancorp",
-"sector": "Financials",
-"cik": 35527,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "FIX",
-"name": "Comfort Systems USA",
-"sector": "Industrials",
-"cik": 1035983,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "FLEX",
-"name": "Flex Ltd.",
-"sector": "Information Technology",
-"cik": 866374,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "FOX",
-"name": "Fox Corporation (Class B)",
-"sector": "Communication Services",
-"cik": 1754301,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "FOXA",
-"name": "Fox Corporation (Class A)",
-"sector": "Communication Services",
-"cik": 1754301,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "FRT",
-"name": "Federal Realty Investment Trust",
-"sector": "Real Estate",
-"cik": 34903,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "FSLR",
-"name": "First Solar",
-"sector": "Information Technology",
-"cik": 1274494,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "FTNT",
-"name": "Fortinet",
-"sector": "Information Technology",
-"cik": 1262039,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "FTV",
-"name": "Fortive",
-"sector": "Industrials",
-"cik": 1659166,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "GD",
-"name": "General Dynamics",
-"sector": "Industrials",
-"cik": 40533,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "GDDY",
-"name": "GoDaddy",
-"sector": "Information Technology",
-"cik": 1609711,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "GE",
-"name": "GE Aerospace",
-"sector": "Industrials",
-"cik": 40545,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "GEHC",
-"name": "GE HealthCare",
-"sector": "Health Care",
-"cik": 1932393,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "GEN",
-"name": "Gen Digital",
-"sector": "Information Technology",
-"cik": 849399,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "GEV",
-"name": "GE Vernova",
-"sector": "Industrials",
-"cik": 1996810,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "GILD",
-"name": "Gilead Sciences",
-"sector": "Health Care",
-"cik": 882095,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "GIS",
-"name": "General Mills",
-"sector": "Consumer Staples",
-"cik": 40704,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "GL",
-"name": "Globe Life",
-"sector": "Financials",
-"cik": 320335,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "GLW",
-"name": "Corning Inc.",
-"sector": "Information Technology",
-"cik": 24741,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "GM",
-"name": "General Motors",
-"sector": "Consumer Discretionary",
-"cik": 1467858,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "GNRC",
-"name": "Generac",
-"sector": "Industrials",
-"cik": 1474735,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "GOOG",
-"name": "Alphabet Inc. (Class C)",
-"sector": "Communication Services",
-"cik": 1652044,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "GOOGL",
-"name": "Alphabet Inc. (Class A)",
-"sector": "Communication Services",
-"cik": 1652044,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "GPC",
-"name": "Genuine Parts Company",
-"sector": "Consumer Discretionary",
-"cik": 40987,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "GPN",
-"name": "Global Payments",
-"sector": "Financials",
-"cik": 1123360,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "GRMN",
-"name": "Garmin",
-"sector": "Consumer Discretionary",
-"cik": 1121788,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "GS",
-"name": "Goldman Sachs",
-"sector": "Financials",
-"cik": 886982,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "GWW",
-"name": "W. W. Grainger",
-"sector": "Industrials",
-"cik": 277135,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "HAL",
-"name": "Halliburton",
-"sector": "Energy",
-"cik": 45012,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "HAS",
-"name": "Hasbro",
-"sector": "Consumer Discretionary",
-"cik": 46080,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "HBAN",
-"name": "Huntington Bancshares",
-"sector": "Financials",
-"cik": 49196,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "HCA",
-"name": "HCA Healthcare",
-"sector": "Health Care",
-"cik": 860730,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "HD",
-"name": "Home Depot (The)",
-"sector": "Consumer Discretionary",
-"cik": 354950,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "HIG",
-"name": "Hartford (The)",
-"sector": "Financials",
-"cik": 874766,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "HII",
-"name": "Huntington Ingalls Industries",
-"sector": "Industrials",
-"cik": 1501585,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "HLT",
-"name": "Hilton Worldwide",
-"sector": "Consumer Discretionary",
-"cik": 1585689,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "HON",
-"name": "Honeywell Technologies",
-"sector": "Industrials",
-"cik": 773840,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "HONA",
-"name": "Honeywell Aerospace",
-"sector": "Industrials",
-"cik": 2089271,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "HOOD",
-"name": "Robinhood Markets",
-"sector": "Financials",
-"cik": 1783879,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "HPE",
-"name": "Hewlett Packard Enterprise",
-"sector": "Information Technology",
-"cik": 1645590,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "HPQ",
-"name": "HP Inc.",
-"sector": "Information Technology",
-"cik": 47217,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "HRL",
-"name": "Hormel Foods",
-"sector": "Consumer Staples",
-"cik": 48465,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "HSIC",
-"name": "Henry Schein",
-"sector": "Health Care",
-"cik": 1000228,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "HST",
-"name": "Host Hotels & Resorts",
-"sector": "Real Estate",
-"cik": 1070750,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "HSY",
-"name": "Hershey Company (The)",
-"sector": "Consumer Staples",
-"cik": 47111,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "HUBB",
-"name": "Hubbell Incorporated",
-"sector": "Industrials",
-"cik": 48898,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "HUM",
-"name": "Humana",
-"sector": "Health Care",
-"cik": 49071,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "HWM",
-"name": "Howmet Aerospace",
-"sector": "Industrials",
-"cik": 4281,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "IBKR",
-"name": "Interactive Brokers",
-"sector": "Financials",
-"cik": 1381197,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "IBM",
-"name": "IBM",
-"sector": "Information Technology",
-"cik": 51143,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ICE",
-"name": "Intercontinental Exchange",
-"sector": "Financials",
-"cik": 1571949,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "IDXX",
-"name": "Idexx Laboratories",
-"sector": "Health Care",
-"cik": 874716,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "IEX",
-"name": "IDEX Corporation",
-"sector": "Industrials",
-"cik": 832101,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "IFF",
-"name": "International Flavors & Fragrances",
-"sector": "Materials",
-"cik": 51253,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ILMN",
-"name": "Illumina, Inc.",
-"sector": "Health Care",
-"cik": 1110803,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "INCY",
-"name": "Incyte",
-"sector": "Health Care",
-"cik": 879169,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "INTC",
-"name": "Intel",
-"sector": "Information Technology",
-"cik": 50863,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "INTU",
-"name": "Intuit",
-"sector": "Information Technology",
-"cik": 896878,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "INVH",
-"name": "Invitation Homes",
-"sector": "Real Estate",
-"cik": 1687229,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "IP",
-"name": "International Paper",
-"sector": "Materials",
-"cik": 51434,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "IQV",
-"name": "IQVIA",
-"sector": "Health Care",
-"cik": 1478242,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "IR",
-"name": "Ingersoll Rand",
-"sector": "Industrials",
-"cik": 1699150,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "IRM",
-"name": "Iron Mountain",
-"sector": "Real Estate",
-"cik": 1020569,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ISRG",
-"name": "Intuitive Surgical",
-"sector": "Health Care",
-"cik": 1035267,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "IT",
-"name": "Gartner",
-"sector": "Information Technology",
-"cik": 749251,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ITW",
-"name": "Illinois Tool Works",
-"sector": "Industrials",
-"cik": 49826,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "IVZ",
-"name": "Invesco",
-"sector": "Financials",
-"cik": 914208,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "J",
-"name": "Jacobs Solutions",
-"sector": "Industrials",
-"cik": 52988,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "JBHT",
-"name": "J.B. Hunt",
-"sector": "Industrials",
-"cik": 728535,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "JBL",
-"name": "Jabil",
-"sector": "Information Technology",
-"cik": 898293,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "JCI",
-"name": "Johnson Controls",
-"sector": "Industrials",
-"cik": 833444,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "JKHY",
-"name": "Jack Henry & Associates",
-"sector": "Financials",
-"cik": 779152,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "JNJ",
-"name": "Johnson & Johnson",
-"sector": "Health Care",
-"cik": 200406,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "JPM",
-"name": "JPMorgan Chase",
-"sector": "Financials",
-"cik": 19617,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "KDP",
-"name": "Keurig Dr Pepper",
-"sector": "Consumer Staples",
-"cik": 1418135,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "KEY",
-"name": "KeyCorp",
-"sector": "Financials",
-"cik": 91576,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "KEYS",
-"name": "Keysight Technologies",
-"sector": "Information Technology",
-"cik": 1601046,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "KHC",
-"name": "Kraft Heinz",
-"sector": "Consumer Staples",
-"cik": 1637459,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "KIM",
-"name": "Kimco Realty",
-"sector": "Real Estate",
-"cik": 879101,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "KKR",
-"name": "KKR & Co.",
-"sector": "Financials",
-"cik": 1404912,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "KLAC",
-"name": "KLA Corporation",
-"sector": "Information Technology",
-"cik": 319201,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "KMB",
-"name": "Kimberly-Clark",
-"sector": "Consumer Staples",
-"cik": 55785,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "KMI",
-"name": "Kinder Morgan",
-"sector": "Energy",
-"cik": 1506307,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "KO",
-"name": "Coca-Cola Company (The)",
-"sector": "Consumer Staples",
-"cik": 21344,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "KR",
-"name": "Kroger",
-"sector": "Consumer Staples",
-"cik": 56873,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "L",
-"name": "Loews Corporation",
-"sector": "Financials",
-"cik": 60086,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "LDOS",
-"name": "Leidos",
-"sector": "Industrials",
-"cik": 1336920,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "LEN",
-"name": "Lennar",
-"sector": "Consumer Discretionary",
-"cik": 920760,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "LH",
-"name": "Labcorp",
-"sector": "Health Care",
-"cik": 920148,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "LHX",
-"name": "L3Harris",
-"sector": "Industrials",
-"cik": 202058,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "LII",
-"name": "Lennox International",
-"sector": "Industrials",
-"cik": 1069202,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "LIN",
-"name": "Linde plc",
-"sector": "Materials",
-"cik": 1707925,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "LITE",
-"name": "Lumentum",
-"sector": "Information Technology",
-"cik": 1633978,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "LLY",
-"name": "Lilly (Eli)",
-"sector": "Health Care",
-"cik": 59478,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "LMT",
-"name": "Lockheed Martin",
-"sector": "Industrials",
-"cik": 936468,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "LNT",
-"name": "Alliant Energy",
-"sector": "Utilities",
-"cik": 352541,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "LOW",
-"name": "Lowe's",
-"sector": "Consumer Discretionary",
-"cik": 60667,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "LRCX",
-"name": "Lam Research",
-"sector": "Information Technology",
-"cik": 707549,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "LULU",
-"name": "Lululemon Athletica",
-"sector": "Consumer Discretionary",
-"cik": 1397187,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "LUV",
-"name": "Southwest Airlines",
-"sector": "Industrials",
-"cik": 92380,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "LVS",
-"name": "Las Vegas Sands",
-"sector": "Consumer Discretionary",
-"cik": 1300514,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "LYB",
-"name": "LyondellBasell",
-"sector": "Materials",
-"cik": 1489393,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "LYV",
-"name": "Live Nation Entertainment",
-"sector": "Communication Services",
-"cik": 1335258,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MA",
-"name": "Mastercard",
-"sector": "Financials",
-"cik": 1141391,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MAA",
-"name": "Mid-America Apartment Communities",
-"sector": "Real Estate",
-"cik": 912595,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MAR",
-"name": "Marriott International",
-"sector": "Consumer Discretionary",
-"cik": 1048286,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "MAS",
-"name": "Masco",
-"sector": "Industrials",
-"cik": 62996,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MCD",
-"name": "McDonald's",
-"sector": "Consumer Discretionary",
-"cik": 63908,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MCHP",
-"name": "Microchip Technology",
-"sector": "Information Technology",
-"cik": 827054,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "MCK",
-"name": "McKesson",
-"sector": "Health Care",
-"cik": 927653,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MCO",
-"name": "Moody's Corporation",
-"sector": "Financials",
-"cik": 1059556,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MDLZ",
-"name": "Mondelez International",
-"sector": "Consumer Staples",
-"cik": 1103982,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "MDT",
-"name": "Medtronic",
-"sector": "Health Care",
-"cik": 1613103,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MELI",
-"name": "MercadoLibre, Inc.",
-"sector": "Consumer Discretionary",
-"cik": 1099590,
-"index": [
-"Nasdaq-100"
-]
-},
-{
-"symbol": "MET",
-"name": "MetLife",
-"sector": "Financials",
-"cik": 1099219,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "META",
-"name": "Meta Platforms",
-"sector": "Communication Services",
-"cik": 1326801,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "MGM",
-"name": "MGM Resorts",
-"sector": "Consumer Discretionary",
-"cik": 789570,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MKC",
-"name": "McCormick & Company",
-"sector": "Consumer Staples",
-"cik": 63754,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MLM",
-"name": "Martin Marietta Materials",
-"sector": "Materials",
-"cik": 916076,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MMM",
-"name": "3M",
-"sector": "Industrials",
-"cik": 66740,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MNST",
-"name": "Monster Beverage",
-"sector": "Consumer Staples",
-"cik": 865752,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "MO",
-"name": "Altria",
-"sector": "Consumer Staples",
-"cik": 764180,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MOS",
-"name": "Mosaic Company (The)",
-"sector": "Materials",
-"cik": 1285785,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MPC",
-"name": "Marathon Petroleum",
-"sector": "Energy",
-"cik": 1510295,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MPWR",
-"name": "Monolithic Power Systems",
-"sector": "Information Technology",
-"cik": 1280452,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "MRK",
-"name": "Merck & Co.",
-"sector": "Health Care",
-"cik": 310158,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MRNA",
-"name": "Moderna",
-"sector": "Health Care",
-"cik": 1682852,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "MRSH",
-"name": "Marsh McLennan",
-"sector": "Financials",
-"cik": 62709,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MRVL",
-"name": "Marvell Technology",
-"sector": "Information Technology",
-"cik": 1835632,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "MS",
-"name": "Morgan Stanley",
-"sector": "Financials",
-"cik": 895421,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MSCI",
-"name": "MSCI",
-"sector": "Financials",
-"cik": 1408198,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MSFT",
-"name": "Microsoft",
-"sector": "Information Technology",
-"cik": 789019,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "MSI",
-"name": "Motorola Solutions",
-"sector": "Information Technology",
-"cik": 68505,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MSTR",
-"name": "Strategy Inc",
-"sector": "Information Technology",
-"cik": 1050446,
-"index": [
-"Nasdaq-100"
-]
-},
-{
-"symbol": "MTB",
-"name": "M&T Bank",
-"sector": "Financials",
-"cik": 36270,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MTD",
-"name": "Mettler Toledo",
-"sector": "Health Care",
-"cik": 1037646,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "MU",
-"name": "Micron Technology",
-"sector": "Information Technology",
-"cik": 723125,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "NBIS",
-"name": "Nebius Group N.V.",
-"sector": "Information Technology",
-"cik": 1513845,
-"index": [
-"Nasdaq-100"
-]
-},
-{
-"symbol": "NCLH",
-"name": "Norwegian Cruise Line Holdings",
-"sector": "Consumer Discretionary",
-"cik": 1513761,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "NDAQ",
-"name": "Nasdaq, Inc.",
-"sector": "Financials",
-"cik": 1120193,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "NDSN",
-"name": "Nordson Corporation",
-"sector": "Industrials",
-"cik": 72331,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "NEE",
-"name": "NextEra Energy",
-"sector": "Utilities",
-"cik": 753308,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "NEM",
-"name": "Newmont",
-"sector": "Materials",
-"cik": 1164727,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "NFLX",
-"name": "Netflix",
-"sector": "Communication Services",
-"cik": 1065280,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "NI",
-"name": "NiSource",
-"sector": "Utilities",
-"cik": 1111711,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "NKE",
-"name": "Nike, Inc.",
-"sector": "Consumer Discretionary",
-"cik": 320187,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "NOC",
-"name": "Northrop Grumman",
-"sector": "Industrials",
-"cik": 1133421,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "NOW",
-"name": "ServiceNow",
-"sector": "Information Technology",
-"cik": 1373715,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "NRG",
-"name": "NRG Energy",
-"sector": "Utilities",
-"cik": 1013871,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "NSC",
-"name": "Norfolk Southern",
-"sector": "Industrials",
-"cik": 702165,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "NTAP",
-"name": "NetApp",
-"sector": "Information Technology",
-"cik": 1002047,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "NTRS",
-"name": "Northern Trust",
-"sector": "Financials",
-"cik": 73124,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "NUE",
-"name": "Nucor",
-"sector": "Materials",
-"cik": 73309,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "NVDA",
-"name": "Nvidia",
-"sector": "Information Technology",
-"cik": 1045810,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "NVR",
-"name": "NVR, Inc.",
-"sector": "Consumer Discretionary",
-"cik": 906163,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "NWS",
-"name": "News Corp (Class B)",
-"sector": "Communication Services",
-"cik": 1564708,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "NWSA",
-"name": "News Corp (Class A)",
-"sector": "Communication Services",
-"cik": 1564708,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "NXPI",
-"name": "NXP Semiconductors",
-"sector": "Information Technology",
-"cik": 1413447,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "O",
-"name": "Realty Income",
-"sector": "Real Estate",
-"cik": 726728,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ODFL",
-"name": "Old Dominion",
-"sector": "Industrials",
-"cik": 878927,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "OKE",
-"name": "Oneok",
-"sector": "Energy",
-"cik": 1039684,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "OKTA",
-"name": "Okta, Inc.",
-"sector": "Information Technology",
-"cik": 1660134,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "OMC",
-"name": "Omnicom Group",
-"sector": "Communication Services",
-"cik": 29989,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ON",
-"name": "ON Semiconductor",
-"sector": "Information Technology",
-"cik": 1097864,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ORCL",
-"name": "Oracle Corporation",
-"sector": "Information Technology",
-"cik": 1341439,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ORLY",
-"name": "O'Reilly Automotive",
-"sector": "Consumer Discretionary",
-"cik": 898173,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "OTIS",
-"name": "Otis Worldwide",
-"sector": "Industrials",
-"cik": 1781335,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "OXY",
-"name": "Occidental Petroleum",
-"sector": "Energy",
-"cik": 797468,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "P",
-"name": "Everpure",
-"sector": "Information Technology",
-"cik": 1474432,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PANW",
-"name": "Palo Alto Networks",
-"sector": "Information Technology",
-"cik": 1327567,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "PAYX",
-"name": "Paychex",
-"sector": "Industrials",
-"cik": 723531,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "PCAR",
-"name": "Paccar",
-"sector": "Industrials",
-"cik": 75362,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "PCG",
-"name": "PG&E Corporation",
-"sector": "Utilities",
-"cik": 1004980,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PDD",
-"name": "PDD Holdings Inc.",
-"sector": "Consumer Discretionary",
-"cik": 1737806,
-"index": [
-"Nasdaq-100"
-]
-},
-{
-"symbol": "PEG",
-"name": "Public Service Enterprise Group",
-"sector": "Utilities",
-"cik": 788784,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PEP",
-"name": "PepsiCo",
-"sector": "Consumer Staples",
-"cik": 77476,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "PFE",
-"name": "Pfizer",
-"sector": "Health Care",
-"cik": 78003,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PFG",
-"name": "Principal Financial Group",
-"sector": "Financials",
-"cik": 1126328,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PG",
-"name": "Procter & Gamble",
-"sector": "Consumer Staples",
-"cik": 80424,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PGR",
-"name": "Progressive Corporation",
-"sector": "Financials",
-"cik": 80661,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PH",
-"name": "Parker Hannifin",
-"sector": "Industrials",
-"cik": 76334,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PHM",
-"name": "PulteGroup",
-"sector": "Consumer Discretionary",
-"cik": 822416,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PKG",
-"name": "Packaging Corporation of America",
-"sector": "Materials",
-"cik": 75677,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PLD",
-"name": "Prologis",
-"sector": "Real Estate",
-"cik": 1045609,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PLTR",
-"name": "Palantir Technologies",
-"sector": "Information Technology",
-"cik": 1321655,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "PM",
-"name": "Philip Morris International",
-"sector": "Consumer Staples",
-"cik": 1413329,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PNC",
-"name": "PNC Financial Services",
-"sector": "Financials",
-"cik": 713676,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PNR",
-"name": "Pentair",
-"sector": "Industrials",
-"cik": 77360,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PNW",
-"name": "Pinnacle West Capital",
-"sector": "Utilities",
-"cik": 764622,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PODD",
-"name": "Insulet Corporation",
-"sector": "Health Care",
-"cik": 1145197,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PPG",
-"name": "PPG Industries",
-"sector": "Materials",
-"cik": 79879,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PPL",
-"name": "PPL Corporation",
-"sector": "Utilities",
-"cik": 922224,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PRU",
-"name": "Prudential Financial",
-"sector": "Financials",
-"cik": 1137774,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PSA",
-"name": "Public Storage",
-"sector": "Real Estate",
-"cik": 1393311,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PSX",
-"name": "Phillips 66",
-"sector": "Energy",
-"cik": 1534701,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PTC",
-"name": "PTC Inc.",
-"sector": "Information Technology",
-"cik": 857005,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PWR",
-"name": "Quanta Services",
-"sector": "Industrials",
-"cik": 1050915,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "PYPL",
-"name": "PayPal",
-"sector": "Financials",
-"cik": 1633917,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "Q",
-"name": "Qnity Electronics",
-"sector": "Information Technology",
-"cik": 2058873,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "QCOM",
-"name": "Qualcomm",
-"sector": "Information Technology",
-"cik": 804328,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "RCL",
-"name": "Royal Caribbean Group",
-"sector": "Consumer Discretionary",
-"cik": 884887,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "RDDT",
-"name": "Reddit",
-"sector": "Communication Services",
-"cik": 1713445,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "REG",
-"name": "Regency Centers",
-"sector": "Real Estate",
-"cik": 910606,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "REGN",
-"name": "Regeneron Pharmaceuticals",
-"sector": "Health Care",
-"cik": 872589,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "RF",
-"name": "Regions Financial Corporation",
-"sector": "Financials",
-"cik": 1281761,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "RJF",
-"name": "Raymond James Financial",
-"sector": "Financials",
-"cik": 720005,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "RKLB",
-"name": "Rocket Lab Corporation",
-"sector": "Industrials",
-"cik": 1819994,
-"index": [
-"Nasdaq-100"
-]
-},
-{
-"symbol": "RKT",
-"name": "Rocket Companies",
-"sector": "Financials",
-"cik": 1805284,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "RL",
-"name": "Ralph Lauren Corporation",
-"sector": "Consumer Discretionary",
-"cik": 1037038,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "RMD",
-"name": "ResMed",
-"sector": "Health Care",
-"cik": 943819,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ROK",
-"name": "Rockwell Automation",
-"sector": "Industrials",
-"cik": 1024478,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ROL",
-"name": "Rollins, Inc.",
-"sector": "Industrials",
-"cik": 84839,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ROP",
-"name": "Roper Technologies",
-"sector": "Information Technology",
-"cik": 882835,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "ROST",
-"name": "Ross Stores",
-"sector": "Consumer Discretionary",
-"cik": 745732,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "RSG",
-"name": "Republic Services",
-"sector": "Industrials",
-"cik": 1060391,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "RTX",
-"name": "RTX Corporation",
-"sector": "Industrials",
-"cik": 101829,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "RVTY",
-"name": "Revvity",
-"sector": "Health Care",
-"cik": 31791,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "SBAC",
-"name": "SBA Communications",
-"sector": "Real Estate",
-"cik": 1034054,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "SBUX",
-"name": "Starbucks",
-"sector": "Consumer Discretionary",
-"cik": 829224,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "SCHW",
-"name": "Charles Schwab Corporation",
-"sector": "Financials",
-"cik": 316709,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "SHOP",
-"name": "Shopify Inc.",
-"sector": "Information Technology",
-"cik": 1594805,
-"index": [
-"Nasdaq-100"
-]
-},
-{
-"symbol": "SHW",
-"name": "Sherwin-Williams",
-"sector": "Materials",
-"cik": 89800,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "SJM",
-"name": "J.M. Smucker Company (The)",
-"sector": "Consumer Staples",
-"cik": 91419,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "SKYD",
-"name": "Skydance",
-"sector": "Communication Services",
-"cik": 2041610,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "SLB",
-"name": "Schlumberger",
-"sector": "Energy",
-"cik": 87347,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "SMCI",
-"name": "Supermicro",
-"sector": "Information Technology",
-"cik": 1375365,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "SN",
-"name": "SharkNinja",
-"sector": "Consumer Discretionary",
-"cik": 1957132,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "SNA",
-"name": "Snap-on",
-"sector": "Industrials",
-"cik": 91440,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "SNDK",
-"name": "Sandisk",
-"sector": "Information Technology",
-"cik": 2023554,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "SNPS",
-"name": "Synopsys",
-"sector": "Information Technology",
-"cik": 883241,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "SO",
-"name": "Southern Company",
-"sector": "Utilities",
-"cik": 92122,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "SOLV",
-"name": "Solventum",
-"sector": "Health Care",
-"cik": 1964738,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "SPCX",
-"name": "Space Exploration Technologies Corp.",
-"sector": "Industrials",
-"cik": 1181412,
-"index": [
-"Nasdaq-100"
-]
-},
-{
-"symbol": "SPG",
-"name": "Simon Property Group",
-"sector": "Real Estate",
-"cik": 1063761,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "SPGI",
-"name": "S&P Global",
-"sector": "Financials",
-"cik": 64040,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "SRE",
-"name": "Sempra",
-"sector": "Utilities",
-"cik": 1032208,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "STE",
-"name": "Steris",
-"sector": "Health Care",
-"cik": 1757898,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "STLD",
-"name": "Steel Dynamics",
-"sector": "Materials",
-"cik": 1022671,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "STT",
-"name": "State Street Corporation",
-"sector": "Financials",
-"cik": 93751,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "STX",
-"name": "Seagate Technology",
-"sector": "Information Technology",
-"cik": 1137789,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "STZ",
-"name": "Constellation Brands",
-"sector": "Consumer Staples",
-"cik": 16918,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "SW",
-"name": "Smurfit Westrock",
-"sector": "Materials",
-"cik": 2005951,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "SWK",
-"name": "Stanley Black & Decker",
-"sector": "Industrials",
-"cik": 93556,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "SWKS",
-"name": "Skyworks Solutions",
-"sector": "Information Technology",
-"cik": 4127,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "SYF",
-"name": "Synchrony Financial",
-"sector": "Financials",
-"cik": 1601712,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "SYK",
-"name": "Stryker Corporation",
-"sector": "Health Care",
-"cik": 310764,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "SYY",
-"name": "Sysco",
-"sector": "Consumer Staples",
-"cik": 96021,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "T",
-"name": "AT&T",
-"sector": "Communication Services",
-"cik": 732717,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "TDG",
-"name": "TransDigm Group",
-"sector": "Industrials",
-"cik": 1260221,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "TDY",
-"name": "Teledyne Technologies",
-"sector": "Information Technology",
-"cik": 1094285,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "TEL",
-"name": "TE Connectivity",
-"sector": "Information Technology",
-"cik": 1385157,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "TER",
-"name": "Teradyne",
-"sector": "Information Technology",
-"cik": 97210,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "TFC",
-"name": "Truist Financial",
-"sector": "Financials",
-"cik": 92230,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "TGT",
-"name": "Target Corporation",
-"sector": "Consumer Staples",
-"cik": 27419,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "TJX",
-"name": "TJX Companies",
-"sector": "Consumer Discretionary",
-"cik": 109198,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "TKO",
-"name": "TKO Group Holdings",
-"sector": "Communication Services",
-"cik": 1973266,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "TMO",
-"name": "Thermo Fisher Scientific",
-"sector": "Health Care",
-"cik": 97745,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "TMUS",
-"name": "T-Mobile US",
-"sector": "Communication Services",
-"cik": 1283699,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "TPL",
-"name": "Texas Pacific Land Corporation",
-"sector": "Energy",
-"cik": 1811074,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "TPR",
-"name": "Tapestry, Inc.",
-"sector": "Consumer Discretionary",
-"cik": 1116132,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "TRGP",
-"name": "Targa Resources",
-"sector": "Energy",
-"cik": 1389170,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "TRI",
-"name": "Thomson Reuters Corporation",
-"sector": "Industrials",
-"cik": 1075124,
-"index": [
-"Nasdaq-100"
-]
-},
-{
-"symbol": "TRMB",
-"name": "Trimble Inc.",
-"sector": "Information Technology",
-"cik": 864749,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "TROW",
-"name": "T. Rowe Price",
-"sector": "Financials",
-"cik": 1113169,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "TRV",
-"name": "Travelers Companies (The)",
-"sector": "Financials",
-"cik": 86312,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "TSCO",
-"name": "Tractor Supply",
-"sector": "Consumer Discretionary",
-"cik": 916365,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "TSLA",
-"name": "Tesla, Inc.",
-"sector": "Consumer Discretionary",
-"cik": 1318605,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "TSN",
-"name": "Tyson Foods",
-"sector": "Consumer Staples",
-"cik": 100493,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "TT",
-"name": "Trane Technologies",
-"sector": "Industrials",
-"cik": 1466258,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "TTWO",
-"name": "Take-Two Interactive",
-"sector": "Communication Services",
-"cik": 946581,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "TWLO",
-"name": "Twilio",
-"sector": "Information Technology",
-"cik": 1447669,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "TXN",
-"name": "Texas Instruments",
-"sector": "Information Technology",
-"cik": 97476,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "TXT",
-"name": "Textron",
-"sector": "Industrials",
-"cik": 217346,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "TYL",
-"name": "Tyler Technologies",
-"sector": "Information Technology",
-"cik": 860731,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "UAL",
-"name": "United Airlines Holdings",
-"sector": "Industrials",
-"cik": 100517,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "UBER",
-"name": "Uber",
-"sector": "Industrials",
-"cik": 1543151,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "UDR",
-"name": "UDR, Inc.",
-"sector": "Real Estate",
-"cik": 74208,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "UHS",
-"name": "Universal Health Services",
-"sector": "Health Care",
-"cik": 352915,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ULTA",
-"name": "Ulta Beauty",
-"sector": "Consumer Discretionary",
-"cik": 1403568,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "UNH",
-"name": "UnitedHealth Group",
-"sector": "Health Care",
-"cik": 731766,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "UNP",
-"name": "Union Pacific Corporation",
-"sector": "Industrials",
-"cik": 100885,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "UPS",
-"name": "United Parcel Service",
-"sector": "Industrials",
-"cik": 1090727,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "URI",
-"name": "United Rentals",
-"sector": "Industrials",
-"cik": 1067701,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "USB",
-"name": "U.S. Bancorp",
-"sector": "Financials",
-"cik": 36104,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "V",
-"name": "Visa Inc.",
-"sector": "Financials",
-"cik": 1403161,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "VEEV",
-"name": "Veeva Systems",
-"sector": "Health Care",
-"cik": 1393052,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "VICI",
-"name": "Vici Properties",
-"sector": "Real Estate",
-"cik": 1705696,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "VLO",
-"name": "Valero Energy",
-"sector": "Energy",
-"cik": 1035002,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "VLTO",
-"name": "Veralto",
-"sector": "Industrials",
-"cik": 1967680,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "VMC",
-"name": "Vulcan Materials Company",
-"sector": "Materials",
-"cik": 1396009,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "VMRK",
-"name": "Vivmark Residential",
-"sector": "Real Estate",
-"cik": 906107,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "VRSK",
-"name": "Verisk Analytics",
-"sector": "Industrials",
-"cik": 1442145,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "VRSN",
-"name": "Verisign",
-"sector": "Information Technology",
-"cik": 1014473,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "VRT",
-"name": "Vertiv",
-"sector": "Industrials",
-"cik": 1674101,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "VRTX",
-"name": "Vertex Pharmaceuticals",
-"sector": "Health Care",
-"cik": 875320,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "VST",
-"name": "Vistra Corp.",
-"sector": "Utilities",
-"cik": 1692819,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "VTR",
-"name": "Ventas",
-"sector": "Real Estate",
-"cik": 740260,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "VTRS",
-"name": "Viatris",
-"sector": "Health Care",
-"cik": 1792044,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "VYLR",
-"name": "Vylor",
-"sector": "Consumer Staples",
-"cik": 2128626,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "VZ",
-"name": "Verizon",
-"sector": "Communication Services",
-"cik": 732712,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "WAB",
-"name": "Wabtec",
-"sector": "Industrials",
-"cik": 943452,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "WAT",
-"name": "Waters Corporation",
-"sector": "Health Care",
-"cik": 1000697,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "WDAY",
-"name": "Workday, Inc.",
-"sector": "Information Technology",
-"cik": 1327811,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "WDC",
-"name": "Western Digital",
-"sector": "Information Technology",
-"cik": 106040,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "WEC",
-"name": "WEC Energy Group",
-"sector": "Utilities",
-"cik": 783325,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "WELL",
-"name": "Welltower",
-"sector": "Real Estate",
-"cik": 766704,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "WFC",
-"name": "Wells Fargo",
-"sector": "Financials",
-"cik": 72971,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "WM",
-"name": "Waste Management",
-"sector": "Industrials",
-"cik": 823768,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "WMB",
-"name": "Williams Companies",
-"sector": "Energy",
-"cik": 107263,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "WMT",
-"name": "Walmart",
-"sector": "Consumer Staples",
-"cik": 104169,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "WRB",
-"name": "W. R. Berkley Corporation",
-"sector": "Financials",
-"cik": 11544,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "WSM",
-"name": "Williams-Sonoma, Inc.",
-"sector": "Consumer Discretionary",
-"cik": 719955,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "WST",
-"name": "West Pharmaceutical Services",
-"sector": "Health Care",
-"cik": 105770,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "WTW",
-"name": "Willis Towers Watson",
-"sector": "Financials",
-"cik": 1140536,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "WY",
-"name": "Weyerhaeuser",
-"sector": "Real Estate",
-"cik": 106535,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "WYNN",
-"name": "Wynn Resorts",
-"sector": "Consumer Discretionary",
-"cik": 1174922,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "XEL",
-"name": "Xcel Energy",
-"sector": "Utilities",
-"cik": 72903,
-"index": [
-"S&P 500",
-"Nasdaq-100"
-]
-},
-{
-"symbol": "XOM",
-"name": "ExxonMobil",
-"sector": "Energy",
-"cik": 2115436,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "XYL",
-"name": "Xylem Inc.",
-"sector": "Industrials",
-"cik": 1524472,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "XYZ",
-"name": "Block, Inc.",
-"sector": "Financials",
-"cik": 1512673,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "YUM",
-"name": "Yum! Brands",
-"sector": "Consumer Discretionary",
-"cik": 1041061,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ZBH",
-"name": "Zimmer Biomet",
-"sector": "Health Care",
-"cik": 1136869,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ZBRA",
-"name": "Zebra Technologies",
-"sector": "Information Technology",
-"cik": 877212,
-"index": [
-"S&P 500"
-]
-},
-{
-"symbol": "ZTS",
-"name": "Zoetis",
-"sector": "Health Care",
-"cik": 1555280,
-"index": [
-"S&P 500"
-]
-}
-],
-"note": "Sectors for the 15 Nasdaq-100 members outside the S&P 500 were assigned by hand from GICS definitions."
+ "asOf": "2026-12-14",
+ "sources": [
+  "github.com/datasets/s-and-p-500-companies",
+  "nasdaq.com Nasdaq-100 list"
+ ],
+ "members": [
+  {
+   "symbol": "A",
+   "name": "Agilent Technologies",
+   "sector": "Health Care",
+   "cik": 1090872,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 175.87,
+   "dollarVolume": 334569918,
+   "eligible": true
+  },
+  {
+   "symbol": "AAPL",
+   "name": "Apple Inc.",
+   "sector": "Information Technology",
+   "cik": 320193,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 333.29,
+   "dollarVolume": 14447635014,
+   "eligible": true
+  },
+  {
+   "symbol": "ABBV",
+   "name": "AbbVie",
+   "sector": "Health Care",
+   "cik": 1551152,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 287.56,
+   "dollarVolume": 1641247299,
+   "eligible": true
+  },
+  {
+   "symbol": "ABNB",
+   "name": "Airbnb",
+   "sector": "Consumer Discretionary",
+   "cik": 1559720,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 187.15,
+   "dollarVolume": 832667642,
+   "eligible": true
+  },
+  {
+   "symbol": "ABT",
+   "name": "Abbott Laboratories",
+   "sector": "Health Care",
+   "cik": 1800,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 104.29,
+   "dollarVolume": 719658766,
+   "eligible": true
+  },
+  {
+   "symbol": "ACGL",
+   "name": "Arch Capital Group",
+   "sector": "Financials",
+   "cik": 947484,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 101.08,
+   "dollarVolume": 188755409,
+   "eligible": true
+  },
+  {
+   "symbol": "ACN",
+   "name": "Accenture",
+   "sector": "Information Technology",
+   "cik": 1467373,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 233.51,
+   "dollarVolume": 1066504945,
+   "eligible": true
+  },
+  {
+   "symbol": "ADBE",
+   "name": "Adobe Inc.",
+   "sector": "Information Technology",
+   "cik": 796343,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 205.62,
+   "dollarVolume": 1138766348,
+   "eligible": true
+  },
+  {
+   "symbol": "ADI",
+   "name": "Analog Devices",
+   "sector": "Information Technology",
+   "cik": 6281,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 333.58,
+   "dollarVolume": 1959571771,
+   "eligible": true
+  },
+  {
+   "symbol": "ADM",
+   "name": "Archer Daniels Midland",
+   "sector": "Consumer Staples",
+   "cik": 7084,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 62.14,
+   "dollarVolume": 238465378,
+   "eligible": true
+  },
+  {
+   "symbol": "ADP",
+   "name": "Automatic Data Processing",
+   "sector": "Industrials",
+   "cik": 8670,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 309.985,
+   "dollarVolume": 653609042,
+   "eligible": true
+  },
+  {
+   "symbol": "ADSK",
+   "name": "Autodesk",
+   "sector": "Information Technology",
+   "cik": 769397,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 227.83,
+   "dollarVolume": 452044647,
+   "eligible": true
+  },
+  {
+   "symbol": "AEE",
+   "name": "Ameren",
+   "sector": "Utilities",
+   "cik": 1002910,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 106.7612,
+   "dollarVolume": 240595741,
+   "eligible": true
+  },
+  {
+   "symbol": "AEP",
+   "name": "American Electric Power",
+   "sector": "Utilities",
+   "cik": 4904,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 123.19,
+   "dollarVolume": 421664424,
+   "eligible": true
+  },
+  {
+   "symbol": "AFL",
+   "name": "Aflac",
+   "sector": "Financials",
+   "cik": 4977,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 112.14,
+   "dollarVolume": 244480217,
+   "eligible": true
+  },
+  {
+   "symbol": "AIG",
+   "name": "American International Group",
+   "sector": "Financials",
+   "cik": 5272,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 74.81,
+   "dollarVolume": 255107060,
+   "eligible": true
+  },
+  {
+   "symbol": "AIZ",
+   "name": "Assurant",
+   "sector": "Financials",
+   "cik": 1267238,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 300.105,
+   "dollarVolume": 114176426,
+   "eligible": true
+  },
+  {
+   "symbol": "AJG",
+   "name": "Arthur J. Gallagher & Co.",
+   "sector": "Financials",
+   "cik": 354190,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 275.23,
+   "dollarVolume": 385899491,
+   "eligible": true
+  },
+  {
+   "symbol": "AKAM",
+   "name": "Akamai Technologies",
+   "sector": "Information Technology",
+   "cik": 1086222,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 110.39,
+   "dollarVolume": 591017405,
+   "eligible": true
+  },
+  {
+   "symbol": "ALAB",
+   "name": "Astera Labs, Inc.",
+   "sector": "Information Technology",
+   "cik": 1736297,
+   "index": [
+    "Nasdaq-100"
+   ],
+   "price": 190.755,
+   "dollarVolume": 1040381595,
+   "eligible": true
+  },
+  {
+   "symbol": "ALB",
+   "name": "Albemarle Corporation",
+   "sector": "Materials",
+   "cik": 915913,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 79.56,
+   "dollarVolume": 173251794,
+   "eligible": true
+  },
+  {
+   "symbol": "ALGN",
+   "name": "Align Technology",
+   "sector": "Health Care",
+   "cik": 1097149,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 144.1575,
+   "dollarVolume": 137906248,
+   "eligible": true
+  },
+  {
+   "symbol": "ALL",
+   "name": "Allstate",
+   "sector": "Financials",
+   "cik": 899051,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 251.22,
+   "dollarVolume": 422112724,
+   "eligible": true
+  },
+  {
+   "symbol": "ALLE",
+   "name": "Allegion",
+   "sector": "Industrials",
+   "cik": 1579241,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 184.335,
+   "dollarVolume": 150405848,
+   "eligible": true
+  },
+  {
+   "symbol": "ALNY",
+   "name": "Alnylam Pharmaceuticals, Inc.",
+   "sector": "Health Care",
+   "cik": 1178670,
+   "index": [
+    "Nasdaq-100"
+   ],
+   "price": 168.905,
+   "dollarVolume": 397338420,
+   "eligible": true
+  },
+  {
+   "symbol": "AMAT",
+   "name": "Applied Materials",
+   "sector": "Information Technology",
+   "cik": 6951,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 301.23,
+   "dollarVolume": 2506398708,
+   "eligible": true
+  },
+  {
+   "symbol": "AMCR",
+   "name": "Amcor",
+   "sector": "Materials",
+   "cik": 1748790,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 42.47,
+   "dollarVolume": 143237632,
+   "eligible": true
+  },
+  {
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices",
+   "sector": "Information Technology",
+   "cik": 2488,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 418.13,
+   "dollarVolume": 15802222459,
+   "eligible": true
+  },
+  {
+   "symbol": "AME",
+   "name": "Ametek",
+   "sector": "Industrials",
+   "cik": 1037868,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 230.56,
+   "dollarVolume": 322810230,
+   "eligible": true
+  },
+  {
+   "symbol": "AMGN",
+   "name": "Amgen",
+   "sector": "Health Care",
+   "cik": 318154,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 472.46,
+   "dollarVolume": 1220321104,
+   "eligible": true
+  },
+  {
+   "symbol": "AMP",
+   "name": "Ameriprise Financial",
+   "sector": "Financials",
+   "cik": 820027,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 467.7799,
+   "dollarVolume": 242673519,
+   "eligible": true
+  },
+  {
+   "symbol": "AMT",
+   "name": "American Tower",
+   "sector": "Real Estate",
+   "cik": 1053507,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 190.62,
+   "dollarVolume": 440120004,
+   "eligible": true
+  },
+  {
+   "symbol": "AMZN",
+   "name": "Amazon",
+   "sector": "Consumer Discretionary",
+   "cik": 1018724,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 254.36,
+   "dollarVolume": 10806925305,
+   "eligible": true
+  },
+  {
+   "symbol": "ANET",
+   "name": "Arista Networks",
+   "sector": "Information Technology",
+   "cik": 1596532,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 192.3625,
+   "dollarVolume": 1398188881,
+   "eligible": true
+  },
+  {
+   "symbol": "AON",
+   "name": "Aon plc",
+   "sector": "Financials",
+   "cik": 315293,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 320.34,
+   "dollarVolume": 367657738,
+   "eligible": true
+  },
+  {
+   "symbol": "AOS",
+   "name": "A. O. Smith",
+   "sector": "Industrials",
+   "cik": 91142,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 63.505,
+   "dollarVolume": 76619625,
+   "eligible": true
+  },
+  {
+   "symbol": "APA",
+   "name": "APA Corporation",
+   "sector": "Energy",
+   "cik": 1841666,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 39.9,
+   "dollarVolume": 228323429,
+   "eligible": true
+  },
+  {
+   "symbol": "APD",
+   "name": "Air Products",
+   "sector": "Materials",
+   "cik": 2969,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 295.24,
+   "dollarVolume": 282141546,
+   "eligible": true
+  },
+  {
+   "symbol": "APH",
+   "name": "Amphenol",
+   "sector": "Information Technology",
+   "cik": 820313,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 73.825,
+   "dollarVolume": 1070555278,
+   "eligible": true
+  },
+  {
+   "symbol": "APO",
+   "name": "Apollo Global Management",
+   "sector": "Financials",
+   "cik": 1858681,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 108.165,
+   "dollarVolume": 408584111,
+   "eligible": true
+  },
+  {
+   "symbol": "APP",
+   "name": "AppLovin",
+   "sector": "Communication Services",
+   "cik": 1751008,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 438.88,
+   "dollarVolume": 1987387814,
+   "eligible": true
+  },
+  {
+   "symbol": "APTV",
+   "name": "Aptiv",
+   "sector": "Consumer Discretionary",
+   "cik": 1521332,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 35.785,
+   "dollarVolume": 139588683,
+   "eligible": true
+  },
+  {
+   "symbol": "ARE",
+   "name": "Alexandria Real Estate Equities",
+   "sector": "Real Estate",
+   "cik": 1035443,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 38.53,
+   "dollarVolume": 105464957,
+   "eligible": true
+  },
+  {
+   "symbol": "ARES",
+   "name": "Ares Management",
+   "sector": "Financials",
+   "cik": 1176948,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 127.44,
+   "dollarVolume": 238518507,
+   "eligible": true
+  },
+  {
+   "symbol": "ARM",
+   "name": "Arm Holdings plc",
+   "sector": "Information Technology",
+   "cik": 1973239,
+   "index": [
+    "Nasdaq-100"
+   ],
+   "price": 155.875,
+   "dollarVolume": 946155838,
+   "eligible": true
+  },
+  {
+   "symbol": "ASML",
+   "name": "ASML Holding N.V.",
+   "sector": "Information Technology",
+   "cik": 937966,
+   "index": [
+    "Nasdaq-100"
+   ],
+   "price": 1295.19,
+   "dollarVolume": 2461332302,
+   "eligible": true
+  },
+  {
+   "symbol": "ATO",
+   "name": "Atmos Energy",
+   "sector": "Utilities",
+   "cik": 731802,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 166.85,
+   "dollarVolume": 223465593,
+   "eligible": true
+  },
+  {
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "sector": "Information Technology",
+   "cik": 1730168,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 354.1,
+   "dollarVolume": 10329504044,
+   "eligible": true
+  },
+  {
+   "symbol": "AVY",
+   "name": "Avery Dennison",
+   "sector": "Materials",
+   "cik": 8818,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 178.675,
+   "dollarVolume": 94248248,
+   "eligible": true
+  },
+  {
+   "symbol": "AWK",
+   "name": "American Water Works",
+   "sector": "Utilities",
+   "cik": 1410636,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 159.295,
+   "dollarVolume": 303334116,
+   "eligible": true
+  },
+  {
+   "symbol": "AXON",
+   "name": "Axon Enterprise",
+   "sector": "Industrials",
+   "cik": 1069183,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 395.24,
+   "dollarVolume": 534244876,
+   "eligible": true
+  },
+  {
+   "symbol": "AXP",
+   "name": "American Express",
+   "sector": "Financials",
+   "cik": 4962,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 302.115,
+   "dollarVolume": 824872230,
+   "eligible": true
+  },
+  {
+   "symbol": "AZO",
+   "name": "AutoZone",
+   "sector": "Consumer Discretionary",
+   "cik": 866787,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 3132.03,
+   "dollarVolume": 650311712,
+   "eligible": true
+  },
+  {
+   "symbol": "BA",
+   "name": "Boeing",
+   "sector": "Industrials",
+   "cik": 12927,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 153.845,
+   "dollarVolume": 1147449517,
+   "eligible": true
+  },
+  {
+   "symbol": "BAC",
+   "name": "Bank of America",
+   "sector": "Financials",
+   "cik": 70858,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 44.54,
+   "dollarVolume": 1927625592,
+   "eligible": true
+  },
+  {
+   "symbol": "BALL",
+   "name": "Ball Corporation",
+   "sector": "Materials",
+   "cik": 9389,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 64.78,
+   "dollarVolume": 117064796,
+   "eligible": true
+  },
+  {
+   "symbol": "BAX",
+   "name": "Baxter International",
+   "sector": "Health Care",
+   "cik": 10456,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 25.86,
+   "dollarVolume": 132430685,
+   "eligible": true
+  },
+  {
+   "symbol": "BBY",
+   "name": "Best Buy",
+   "sector": "Consumer Discretionary",
+   "cik": 764478,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 95.225,
+   "dollarVolume": 331673520,
+   "eligible": true
+  },
+  {
+   "symbol": "BDX",
+   "name": "Becton Dickinson",
+   "sector": "Health Care",
+   "cik": 10795,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 209.47,
+   "dollarVolume": 376074373,
+   "eligible": true
+  },
+  {
+   "symbol": "BE",
+   "name": "Bloom Energy",
+   "sector": "Industrials",
+   "cik": 1664703,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 179.022,
+   "dollarVolume": 3061141535,
+   "eligible": true
+  },
+  {
+   "symbol": "BEN",
+   "name": "Franklin Resources",
+   "sector": "Financials",
+   "cik": 38777,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 30.91,
+   "dollarVolume": 110910601,
+   "eligible": true
+  },
+  {
+   "symbol": "BF.B",
+   "name": "Brown–Forman",
+   "sector": "Consumer Staples",
+   "cik": 14693,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 28.79,
+   "dollarVolume": 74763927,
+   "eligible": true
+  },
+  {
+   "symbol": "BG",
+   "name": "Bunge Global",
+   "sector": "Consumer Staples",
+   "cik": 1996862,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 89.075,
+   "dollarVolume": 136895220,
+   "eligible": true
+  },
+  {
+   "symbol": "BIIB",
+   "name": "Biogen",
+   "sector": "Health Care",
+   "cik": 875045,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 298.925,
+   "dollarVolume": 400517697,
+   "eligible": true
+  },
+  {
+   "symbol": "BKNG",
+   "name": "Booking Holdings",
+   "sector": "Consumer Discretionary",
+   "cik": 1075531,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 152.465,
+   "dollarVolume": 937847947,
+   "eligible": true
+  },
+  {
+   "symbol": "BKR",
+   "name": "Baker Hughes",
+   "sector": "Energy",
+   "cik": 1701605,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 45.285,
+   "dollarVolume": 344915429,
+   "eligible": true
+  },
+  {
+   "symbol": "BLK",
+   "name": "BlackRock",
+   "sector": "Financials",
+   "cik": 2012383,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 1086.75,
+   "dollarVolume": 748352411,
+   "eligible": true
+  },
+  {
+   "symbol": "BMY",
+   "name": "Bristol Myers Squibb",
+   "sector": "Health Care",
+   "cik": 14272,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 54.405,
+   "dollarVolume": 781870615,
+   "eligible": true
+  },
+  {
+   "symbol": "BNY",
+   "name": "BNY Mellon",
+   "sector": "Financials",
+   "cik": 1390777,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 136.66,
+   "dollarVolume": 420051208,
+   "eligible": true
+  },
+  {
+   "symbol": "BR",
+   "name": "Broadridge Financial Solutions",
+   "sector": "Industrials",
+   "cik": 1383312,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 196.86,
+   "dollarVolume": 237145338,
+   "eligible": true
+  },
+  {
+   "symbol": "BRK.B",
+   "name": "Berkshire Hathaway",
+   "sector": "Financials",
+   "cik": 1067983,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 563.19,
+   "dollarVolume": 2506145354,
+   "eligible": true
+  },
+  {
+   "symbol": "BRO",
+   "name": "Brown & Brown",
+   "sector": "Financials",
+   "cik": 79282,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 73.28,
+   "dollarVolume": 160835208,
+   "eligible": true
+  },
+  {
+   "symbol": "BSX",
+   "name": "Boston Scientific",
+   "sector": "Health Care",
+   "cik": 885725,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 45.475,
+   "dollarVolume": 601410185,
+   "eligible": true
+  },
+  {
+   "symbol": "BX",
+   "name": "Blackstone Inc.",
+   "sector": "Financials",
+   "cik": 1393818,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 112.51,
+   "dollarVolume": 476290374,
+   "eligible": true
+  },
+  {
+   "symbol": "BXP",
+   "name": "BXP, Inc.",
+   "sector": "Real Estate",
+   "cik": 1037540,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 63.13,
+   "dollarVolume": 70314010,
+   "eligible": true
+  },
+  {
+   "symbol": "C",
+   "name": "Citigroup",
+   "sector": "Financials",
+   "cik": 831001,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 107.21,
+   "dollarVolume": 1294103004,
+   "eligible": true
+  },
+  {
+   "symbol": "CAH",
+   "name": "Cardinal Health",
+   "sector": "Health Care",
+   "cik": 721371,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 266.9,
+   "dollarVolume": 500781195,
+   "eligible": true
+  },
+  {
+   "symbol": "CARR",
+   "name": "Carrier Global",
+   "sector": "Industrials",
+   "cik": 1783180,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 50.9029,
+   "dollarVolume": 386260926,
+   "eligible": true
+  },
+  {
+   "symbol": "CASY",
+   "name": "Casey's",
+   "sector": "Consumer Staples",
+   "cik": 726958,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 756.8,
+   "dollarVolume": 307562251,
+   "eligible": true
+  },
+  {
+   "symbol": "CAT",
+   "name": "Caterpillar Inc.",
+   "sector": "Industrials",
+   "cik": 18230,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 537.09,
+   "dollarVolume": 1902115467,
+   "eligible": true
+  },
+  {
+   "symbol": "CB",
+   "name": "Chubb Limited",
+   "sector": "Financials",
+   "cik": 896159,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 356.13,
+   "dollarVolume": 657978045,
+   "eligible": true
+  },
+  {
+   "symbol": "CBOE",
+   "name": "Cboe Global Markets",
+   "sector": "Financials",
+   "cik": 1374310,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 368.78,
+   "dollarVolume": 355907151,
+   "eligible": true
+  },
+  {
+   "symbol": "CBRE",
+   "name": "CBRE Group",
+   "sector": "Real Estate",
+   "cik": 1138118,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 133.54,
+   "dollarVolume": 276941031,
+   "eligible": true
+  },
+  {
+   "symbol": "CCEP",
+   "name": "Coca-Cola Europacific Partners plc",
+   "sector": "Consumer Staples",
+   "cik": 1650107,
+   "index": [
+    "Nasdaq-100"
+   ],
+   "price": 115.98,
+   "dollarVolume": 188039640,
+   "eligible": true
+  },
+  {
+   "symbol": "CCI",
+   "name": "Crown Castle",
+   "sector": "Real Estate",
+   "cik": 1051470,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 86.165,
+   "dollarVolume": 249285955,
+   "eligible": true
+  },
+  {
+   "symbol": "CCL",
+   "name": "Carnival Corporation",
+   "sector": "Consumer Discretionary",
+   "cik": 815097,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 28.615,
+   "dollarVolume": 436193289,
+   "eligible": true
+  },
+  {
+   "symbol": "CDNS",
+   "name": "Cadence Design Systems",
+   "sector": "Information Technology",
+   "cik": 813672,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 308.67,
+   "dollarVolume": 645391826,
+   "eligible": true
+  },
+  {
+   "symbol": "CDW",
+   "name": "CDW Corporation",
+   "sector": "Information Technology",
+   "cik": 1402057,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 167.645,
+   "dollarVolume": 213653522,
+   "eligible": true
+  },
+  {
+   "symbol": "CEG",
+   "name": "Constellation Energy",
+   "sector": "Utilities",
+   "cik": 1868275,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 238.6275,
+   "dollarVolume": 907144823,
+   "eligible": true
+  },
+  {
+   "symbol": "CF",
+   "name": "CF Industries",
+   "sector": "Materials",
+   "cik": 1324404,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 108.935,
+   "dollarVolume": 212870089,
+   "eligible": true
+  },
+  {
+   "symbol": "CFG",
+   "name": "Citizens Financial Group",
+   "sector": "Financials",
+   "cik": 759944,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 54.385,
+   "dollarVolume": 256172039,
+   "eligible": true
+  },
+  {
+   "symbol": "CHD",
+   "name": "Church & Dwight",
+   "sector": "Consumer Staples",
+   "cik": 313927,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 110.6,
+   "dollarVolume": 245086721,
+   "eligible": true
+  },
+  {
+   "symbol": "CHRW",
+   "name": "C.H. Robinson",
+   "sector": "Industrials",
+   "cik": 1043277,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 143,
+   "dollarVolume": 283463840,
+   "eligible": true
+  },
+  {
+   "symbol": "CHTR",
+   "name": "Charter Communications",
+   "sector": "Communication Services",
+   "cik": 1091667,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 175.505,
+   "dollarVolume": 514106623,
+   "eligible": true
+  },
+  {
+   "symbol": "CI",
+   "name": "Cigna",
+   "sector": "Health Care",
+   "cik": 1739940,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 256.39,
+   "dollarVolume": 597251154,
+   "eligible": true
+  },
+  {
+   "symbol": "CIEN",
+   "name": "Ciena",
+   "sector": "Information Technology",
+   "cik": 936395,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 256.78,
+   "dollarVolume": 863026029,
+   "eligible": true
+  },
+  {
+   "symbol": "CINF",
+   "name": "Cincinnati Financial",
+   "sector": "Financials",
+   "cik": 20286,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 177.15,
+   "dollarVolume": 97241115,
+   "eligible": true
+  },
+  {
+   "symbol": "CL",
+   "name": "Colgate-Palmolive",
+   "sector": "Consumer Staples",
+   "cik": 21665,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 96.33,
+   "dollarVolume": 541921262,
+   "eligible": true
+  },
+  {
+   "symbol": "CLX",
+   "name": "Clorox",
+   "sector": "Consumer Staples",
+   "cik": 21076,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 111.52,
+   "dollarVolume": 230604126,
+   "eligible": true
+  },
+  {
+   "symbol": "CMCSA",
+   "name": "Comcast",
+   "sector": "Communication Services",
+   "cik": 1166691,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 26.295,
+   "dollarVolume": 759562599,
+   "eligible": true
+  },
+  {
+   "symbol": "CME",
+   "name": "CME Group",
+   "sector": "Financials",
+   "cik": 1156375,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 315,
+   "dollarVolume": 602910104,
+   "eligible": true
+  },
+  {
+   "symbol": "CMG",
+   "name": "Chipotle Mexican Grill",
+   "sector": "Consumer Discretionary",
+   "cik": 1058090,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 37.725,
+   "dollarVolume": 544926504,
+   "eligible": true
+  },
+  {
+   "symbol": "CMI",
+   "name": "Cummins",
+   "sector": "Industrials",
+   "cik": 26172,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 428.35,
+   "dollarVolume": 653652274,
+   "eligible": true
+  },
+  {
+   "symbol": "CMS",
+   "name": "CMS Energy",
+   "sector": "Utilities",
+   "cik": 811156,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 70.29,
+   "dollarVolume": 229989545,
+   "eligible": true
+  },
+  {
+   "symbol": "CNC",
+   "name": "Centene Corporation",
+   "sector": "Health Care",
+   "cik": 1071739,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 60.38,
+   "dollarVolume": 339587552,
+   "eligible": true
+  },
+  {
+   "symbol": "CNP",
+   "name": "CenterPoint Energy",
+   "sector": "Utilities",
+   "cik": 1130310,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 40.215,
+   "dollarVolume": 285019059,
+   "eligible": true
+  },
+  {
+   "symbol": "COF",
+   "name": "Capital One",
+   "sector": "Financials",
+   "cik": 927628,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 169.2,
+   "dollarVolume": 837687024,
+   "eligible": true
+  },
+  {
+   "symbol": "COHR",
+   "name": "Coherent Corp.",
+   "sector": "Information Technology",
+   "cik": 820318,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 260.67,
+   "dollarVolume": 1945276625,
+   "eligible": true
+  },
+  {
+   "symbol": "COIN",
+   "name": "Coinbase",
+   "sector": "Financials",
+   "cik": 1679788,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 96.04,
+   "dollarVolume": 1092777578,
+   "eligible": true
+  },
+  {
+   "symbol": "COO",
+   "name": "Cooper Companies (The)",
+   "sector": "Health Care",
+   "cik": 711404,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 60.06,
+   "dollarVolume": 219526803,
+   "eligible": true
+  },
+  {
+   "symbol": "COP",
+   "name": "ConocoPhillips",
+   "sector": "Energy",
+   "cik": 1163165,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 126.655,
+   "dollarVolume": 885435963,
+   "eligible": true
+  },
+  {
+   "symbol": "COR",
+   "name": "Cencora",
+   "sector": "Health Care",
+   "cik": 1140859,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 360.265,
+   "dollarVolume": 447637271,
+   "eligible": true
+  },
+  {
+   "symbol": "COST",
+   "name": "Costco",
+   "sector": "Consumer Staples",
+   "cik": 909832,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 1037.09,
+   "dollarVolume": 2752658389,
+   "eligible": true
+  },
+  {
+   "symbol": "CPAY",
+   "name": "Corpay",
+   "sector": "Financials",
+   "cik": 1175454,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 436.97,
+   "dollarVolume": 216985947,
+   "eligible": true
+  },
+  {
+   "symbol": "CPRT",
+   "name": "Copart",
+   "sector": "Industrials",
+   "cik": 900075,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 32.435,
+   "dollarVolume": 376735107,
+   "eligible": true
+  },
+  {
+   "symbol": "CPT",
+   "name": "Camden Property Trust",
+   "sector": "Real Estate",
+   "cik": 906345,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 98.325,
+   "dollarVolume": 105381085,
+   "eligible": true
+  },
+  {
+   "symbol": "CRH",
+   "name": "CRH plc",
+   "sector": "Materials",
+   "cik": 849395,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 88.93,
+   "dollarVolume": 414617448,
+   "eligible": true
+  },
+  {
+   "symbol": "CRL",
+   "name": "Charles River Laboratories",
+   "sector": "Health Care",
+   "cik": 1100682,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 324.75,
+   "dollarVolume": 293988427,
+   "eligible": true
+  },
+  {
+   "symbol": "CRM",
+   "name": "Salesforce",
+   "sector": "Information Technology",
+   "cik": 1108524,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 165.58,
+   "dollarVolume": 1719156812,
+   "eligible": true
+  },
+  {
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "sector": "Information Technology",
+   "cik": 1535527,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 229.795,
+   "dollarVolume": 3134991798,
+   "eligible": true
+  },
+  {
+   "symbol": "CRWV",
+   "name": "CoreWeave, Inc.",
+   "sector": "Information Technology",
+   "cik": 1769628,
+   "index": [
+    "Nasdaq-100"
+   ],
+   "price": 40.29,
+   "dollarVolume": 2656991919,
+   "eligible": true
+  },
+  {
+   "symbol": "CSCO",
+   "name": "Cisco",
+   "sector": "Information Technology",
+   "cik": 858877,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 120.8,
+   "dollarVolume": 2549304463,
+   "eligible": true
+  },
+  {
+   "symbol": "CSGP",
+   "name": "CoStar Group",
+   "sector": "Real Estate",
+   "cik": 1057352,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 31.8,
+   "dollarVolume": 150328809,
+   "eligible": true
+  },
+  {
+   "symbol": "CSX",
+   "name": "CSX Corporation",
+   "sector": "Industrials",
+   "cik": 277948,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 47.995,
+   "dollarVolume": 524174356,
+   "eligible": true
+  },
+  {
+   "symbol": "CTAS",
+   "name": "Cintas",
+   "sector": "Industrials",
+   "cik": 723254,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 221.375,
+   "dollarVolume": 462832525,
+   "eligible": true
+  },
+  {
+   "symbol": "CTSH",
+   "name": "Cognizant",
+   "sector": "Information Technology",
+   "cik": 1058290,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 60.885,
+   "dollarVolume": 307677490,
+   "eligible": true
+  },
+  {
+   "symbol": "CVNA",
+   "name": "Carvana",
+   "sector": "Consumer Discretionary",
+   "cik": 1690820,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 78.9,
+   "dollarVolume": 580765785,
+   "eligible": true
+  },
+  {
+   "symbol": "CVS",
+   "name": "CVS Health",
+   "sector": "Health Care",
+   "cik": 64803,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 79.92,
+   "dollarVolume": 905133765,
+   "eligible": true
+  },
+  {
+   "symbol": "CVX",
+   "name": "Chevron Corporation",
+   "sector": "Energy",
+   "cik": 93410,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 197.8,
+   "dollarVolume": 1623409242,
+   "eligible": true
+  },
+  {
+   "symbol": "D",
+   "name": "Dominion Energy",
+   "sector": "Utilities",
+   "cik": 715957,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 64.03,
+   "dollarVolume": 333448402,
+   "eligible": true
+  },
+  {
+   "symbol": "DAL",
+   "name": "Delta Air Lines",
+   "sector": "Industrials",
+   "cik": 27904,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 82.57,
+   "dollarVolume": 413660621,
+   "eligible": true
+  },
+  {
+   "symbol": "DASH",
+   "name": "DoorDash",
+   "sector": "Consumer Discretionary",
+   "cik": 1792789,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 173.92,
+   "dollarVolume": 807497890,
+   "eligible": true
+  },
+  {
+   "symbol": "DD",
+   "name": "DuPont",
+   "sector": "Industrials",
+   "cik": 1666700,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 154.1,
+   "dollarVolume": 199851237,
+   "eligible": true
+  },
+  {
+   "symbol": "DDOG",
+   "name": "Datadog",
+   "sector": "Information Technology",
+   "cik": 1561550,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 178.185,
+   "dollarVolume": 1012540058,
+   "eligible": true
+  },
+  {
+   "symbol": "DE",
+   "name": "Deere & Company",
+   "sector": "Industrials",
+   "cik": 315189,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 629.72,
+   "dollarVolume": 829314714,
+   "eligible": true
+  },
+  {
+   "symbol": "DECK",
+   "name": "Deckers Brands",
+   "sector": "Consumer Discretionary",
+   "cik": 910521,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 75.93,
+   "dollarVolume": 360083485,
+   "eligible": true
+  },
+  {
+   "symbol": "DELL",
+   "name": "Dell Technologies",
+   "sector": "Information Technology",
+   "cik": 1571996,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 306.6931,
+   "dollarVolume": 3287029844,
+   "eligible": true
+  },
+  {
+   "symbol": "DG",
+   "name": "Dollar General",
+   "sector": "Consumer Staples",
+   "cik": 29534,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 141.34,
+   "dollarVolume": 373842997,
+   "eligible": true
+  },
+  {
+   "symbol": "DGX",
+   "name": "Quest Diagnostics",
+   "sector": "Health Care",
+   "cik": 1022079,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 264.555,
+   "dollarVolume": 264927373,
+   "eligible": true
+  },
+  {
+   "symbol": "DHI",
+   "name": "D. R. Horton",
+   "sector": "Consumer Discretionary",
+   "cik": 882184,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 140.69,
+   "dollarVolume": 335940049,
+   "eligible": true
+  },
+  {
+   "symbol": "DHR",
+   "name": "Danaher Corporation",
+   "sector": "Health Care",
+   "cik": 313616,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 224.56,
+   "dollarVolume": 670842275,
+   "eligible": true
+  },
+  {
+   "symbol": "DIS",
+   "name": "Walt Disney Company (The)",
+   "sector": "Communication Services",
+   "cik": 1744489,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 132.59,
+   "dollarVolume": 1622198587,
+   "eligible": true
+  },
+  {
+   "symbol": "DLR",
+   "name": "Digital Realty",
+   "sector": "Real Estate",
+   "cik": 1297996,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 162.84,
+   "dollarVolume": 408116545,
+   "eligible": true
+  },
+  {
+   "symbol": "DLTR",
+   "name": "Dollar Tree",
+   "sector": "Consumer Staples",
+   "cik": 935703,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 148.23,
+   "dollarVolume": 361078969,
+   "eligible": true
+  },
+  {
+   "symbol": "DOC",
+   "name": "Healthpeak Properties",
+   "sector": "Real Estate",
+   "cik": 765880,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 20.14,
+   "dollarVolume": 122572493,
+   "eligible": true
+  },
+  {
+   "symbol": "DOV",
+   "name": "Dover Corporation",
+   "sector": "Industrials",
+   "cik": 29905,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 193.55,
+   "dollarVolume": 194058123,
+   "eligible": true
+  },
+  {
+   "symbol": "DOW",
+   "name": "Dow Inc.",
+   "sector": "Materials",
+   "cik": 1751788,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 25.43,
+   "dollarVolume": 227961215,
+   "eligible": true
+  },
+  {
+   "symbol": "DPZ",
+   "name": "Domino's",
+   "sector": "Consumer Discretionary",
+   "cik": 1286681,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 367.525,
+   "dollarVolume": 211963923,
+   "eligible": true
+  },
+  {
+   "symbol": "DRI",
+   "name": "Darden Restaurants",
+   "sector": "Consumer Discretionary",
+   "cik": 940944,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 232.065,
+   "dollarVolume": 234925533,
+   "eligible": true
+  },
+  {
+   "symbol": "DTE",
+   "name": "DTE Energy",
+   "sector": "Utilities",
+   "cik": 936340,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 134.735,
+   "dollarVolume": 150453931,
+   "eligible": true
+  },
+  {
+   "symbol": "DUK",
+   "name": "Duke Energy",
+   "sector": "Utilities",
+   "cik": 1326160,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 127.42,
+   "dollarVolume": 586449184,
+   "eligible": true
+  },
+  {
+   "symbol": "DVA",
+   "name": "DaVita",
+   "sector": "Health Care",
+   "cik": 927066,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 160.905,
+   "dollarVolume": 108134835,
+   "eligible": true
+  },
+  {
+   "symbol": "DVN",
+   "name": "Devon Energy",
+   "sector": "Energy",
+   "cik": 1090012,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 40.945,
+   "dollarVolume": 546755024,
+   "eligible": true
+  },
+  {
+   "symbol": "DXCM",
+   "name": "Dexcom",
+   "sector": "Health Care",
+   "cik": 1093557,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 78.49,
+   "dollarVolume": 395285222,
+   "eligible": true
+  },
+  {
+   "symbol": "EBAY",
+   "name": "eBay Inc.",
+   "sector": "Consumer Discretionary",
+   "cik": 1065088,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 103.77,
+   "dollarVolume": 565248848,
+   "eligible": true
+  },
+  {
+   "symbol": "ECHO",
+   "name": "EchoStar",
+   "sector": "Communication Services",
+   "cik": 1415404,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 94.4,
+   "dollarVolume": 305395508,
+   "eligible": true
+  },
+  {
+   "symbol": "ECL",
+   "name": "Ecolab",
+   "sector": "Materials",
+   "cik": 31462,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 304.27,
+   "dollarVolume": 411170790,
+   "eligible": true
+  },
+  {
+   "symbol": "ED",
+   "name": "Consolidated Edison",
+   "sector": "Utilities",
+   "cik": 1047862,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 116.78,
+   "dollarVolume": 357852941,
+   "eligible": true
+  },
+  {
+   "symbol": "EFX",
+   "name": "Equifax",
+   "sector": "Industrials",
+   "cik": 33185,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 172.76,
+   "dollarVolume": 204772225,
+   "eligible": true
+  },
+  {
+   "symbol": "EG",
+   "name": "Everest Group",
+   "sector": "Financials",
+   "cik": 1095073,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 389.2,
+   "dollarVolume": 177403704,
+   "eligible": true
+  },
+  {
+   "symbol": "EIX",
+   "name": "Edison International",
+   "sector": "Utilities",
+   "cik": 827052,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 62.975,
+   "dollarVolume": 197159525,
+   "eligible": true
+  },
+  {
+   "symbol": "EL",
+   "name": "Estée Lauder Companies (The)",
+   "sector": "Consumer Staples",
+   "cik": 1001250,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 109.82,
+   "dollarVolume": 392472562,
+   "eligible": true
+  },
+  {
+   "symbol": "ELV",
+   "name": "Elevance Health",
+   "sector": "Health Care",
+   "cik": 1156039,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 368.075,
+   "dollarVolume": 621831605,
+   "eligible": true
+  },
+  {
+   "symbol": "EME",
+   "name": "Emcor",
+   "sector": "Industrials",
+   "cik": 105634,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 640.74,
+   "dollarVolume": 235326744,
+   "eligible": true
+  },
+  {
+   "symbol": "EMR",
+   "name": "Emerson Electric",
+   "sector": "Industrials",
+   "cik": 32604,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 155.86,
+   "dollarVolume": 461812596,
+   "eligible": true
+  },
+  {
+   "symbol": "EOG",
+   "name": "EOG Resources",
+   "sector": "Energy",
+   "cik": 821189,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 140.11,
+   "dollarVolume": 541428934,
+   "eligible": true
+  },
+  {
+   "symbol": "EQIX",
+   "name": "Equinix",
+   "sector": "Real Estate",
+   "cik": 1101239,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 988.74,
+   "dollarVolume": 684515994,
+   "eligible": true
+  },
+  {
+   "symbol": "EQT",
+   "name": "EQT Corporation",
+   "sector": "Energy",
+   "cik": 33213,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 49.215,
+   "dollarVolume": 381307735,
+   "eligible": true
+  },
+  {
+   "symbol": "ERIE",
+   "name": "Erie Indemnity",
+   "sector": "Financials",
+   "cik": 922621,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 266.2,
+   "dollarVolume": 38329030,
+   "eligible": false
+  },
+  {
+   "symbol": "ES",
+   "name": "Eversource Energy",
+   "sector": "Utilities",
+   "cik": 72741,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 68.89,
+   "dollarVolume": 195198308,
+   "eligible": true
+  },
+  {
+   "symbol": "ESS",
+   "name": "Essex Property Trust",
+   "sector": "Real Estate",
+   "cik": 920522,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 272.87,
+   "dollarVolume": 136601515,
+   "eligible": true
+  },
+  {
+   "symbol": "ETN",
+   "name": "Eaton Corporation",
+   "sector": "Industrials",
+   "cik": 1551182,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 322.41,
+   "dollarVolume": 933705038,
+   "eligible": true
+  },
+  {
+   "symbol": "ETR",
+   "name": "Entergy",
+   "sector": "Utilities",
+   "cik": 65984,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 101.14,
+   "dollarVolume": 406009089,
+   "eligible": true
+  },
+  {
+   "symbol": "EVRG",
+   "name": "Evergy",
+   "sector": "Utilities",
+   "cik": 1711269,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 81.9,
+   "dollarVolume": 168906714,
+   "eligible": true
+  },
+  {
+   "symbol": "EW",
+   "name": "Edwards Lifesciences",
+   "sector": "Health Care",
+   "cik": 1099800,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 106.28,
+   "dollarVolume": 384368208,
+   "eligible": true
+  },
+  {
+   "symbol": "EXC",
+   "name": "Exelon",
+   "sector": "Utilities",
+   "cik": 1109357,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 43.65,
+   "dollarVolume": 351459495,
+   "eligible": true
+  },
+  {
+   "symbol": "EXE",
+   "name": "Expand Energy",
+   "sector": "Energy",
+   "cik": 895126,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 82.36,
+   "dollarVolume": 242340818,
+   "eligible": true
+  },
+  {
+   "symbol": "EXPD",
+   "name": "Expeditors International",
+   "sector": "Industrials",
+   "cik": 746515,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 199.3899,
+   "dollarVolume": 264584390,
+   "eligible": true
+  },
+  {
+   "symbol": "EXPE",
+   "name": "Expedia Group",
+   "sector": "Consumer Discretionary",
+   "cik": 1324424,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 245.39,
+   "dollarVolume": 322271499,
+   "eligible": true
+  },
+  {
+   "symbol": "EXR",
+   "name": "Extra Space Storage",
+   "sector": "Real Estate",
+   "cik": 1289490,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 157.225,
+   "dollarVolume": 169295868,
+   "eligible": true
+  },
+  {
+   "symbol": "F",
+   "name": "Ford Motor Company",
+   "sector": "Consumer Discretionary",
+   "cik": 37996,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 11.61,
+   "dollarVolume": 645851772,
+   "eligible": true
+  },
+  {
+   "symbol": "FANG",
+   "name": "Diamondback Energy",
+   "sector": "Energy",
+   "cik": 1539838,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 168.54,
+   "dollarVolume": 385432011,
+   "eligible": true
+  },
+  {
+   "symbol": "FAST",
+   "name": "Fastenal",
+   "sector": "Industrials",
+   "cik": 815556,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 52.33,
+   "dollarVolume": 361038136,
+   "eligible": true
+  },
+  {
+   "symbol": "FCX",
+   "name": "Freeport-McMoRan",
+   "sector": "Materials",
+   "cik": 831259,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 49.545,
+   "dollarVolume": 848354293,
+   "eligible": true
+  },
+  {
+   "symbol": "FDS",
+   "name": "FactSet",
+   "sector": "Financials",
+   "cik": 1013237,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 301.04,
+   "dollarVolume": 130380087,
+   "eligible": true
+  },
+  {
+   "symbol": "FDX",
+   "name": "FedEx",
+   "sector": "Industrials",
+   "cik": 1048911,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 295.51,
+   "dollarVolume": 367393328,
+   "eligible": true
+  },
+  {
+   "symbol": "FDXF",
+   "name": "FedEx Freight",
+   "sector": "Industrials",
+   "cik": 2082247,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 118.27,
+   "dollarVolume": 150786444,
+   "eligible": true
+  },
+  {
+   "symbol": "FE",
+   "name": "FirstEnergy",
+   "sector": "Utilities",
+   "cik": 1031296,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 44.835,
+   "dollarVolume": 221092690,
+   "eligible": true
+  },
+  {
+   "symbol": "FER",
+   "name": "Ferrovial N.V.",
+   "sector": "Industrials",
+   "cik": 1468522,
+   "index": [
+    "Nasdaq-100"
+   ],
+   "price": 61.55,
+   "dollarVolume": 273842640,
+   "eligible": true
+  },
+  {
+   "symbol": "FERG",
+   "name": "Ferguson Enterprises",
+   "sector": "Industrials",
+   "cik": 2011641,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 244.45,
+   "dollarVolume": 293263447,
+   "eligible": true
+  },
+  {
+   "symbol": "FFIV",
+   "name": "F5, Inc.",
+   "sector": "Information Technology",
+   "cik": 1048695,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 399.955,
+   "dollarVolume": 416697296,
+   "eligible": true
+  },
+  {
+   "symbol": "FICO",
+   "name": "Fair Isaac",
+   "sector": "Information Technology",
+   "cik": 814547,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 621.91,
+   "dollarVolume": 344079600,
+   "eligible": true
+  },
+  {
+   "symbol": "FIS",
+   "name": "Fidelity National Information Services",
+   "sector": "Financials",
+   "cik": 1136893,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 22.89,
+   "dollarVolume": 240438172,
+   "eligible": true
+  },
+  {
+   "symbol": "FISV",
+   "name": "Fiserv",
+   "sector": "Financials",
+   "cik": 798354,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 48.84,
+   "dollarVolume": 380030634,
+   "eligible": true
+  },
+  {
+   "symbol": "FITB",
+   "name": "Fifth Third Bancorp",
+   "sector": "Financials",
+   "cik": 35527,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 46.24,
+   "dollarVolume": 329742993,
+   "eligible": true
+  },
+  {
+   "symbol": "FIX",
+   "name": "Comfort Systems USA",
+   "sector": "Industrials",
+   "cik": 1035983,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 1101.48,
+   "dollarVolume": 580439327,
+   "eligible": true
+  },
+  {
+   "symbol": "FLEX",
+   "name": "Flex Ltd.",
+   "sector": "Information Technology",
+   "cik": 866374,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 73.11,
+   "dollarVolume": 350787609,
+   "eligible": true
+  },
+  {
+   "symbol": "FOX",
+   "name": "Fox Corporation (Class B)",
+   "sector": "Communication Services",
+   "cik": 1754301,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 62.09,
+   "dollarVolume": 63630144,
+   "eligible": true
+  },
+  {
+   "symbol": "FOXA",
+   "name": "Fox Corporation (Class A)",
+   "sector": "Communication Services",
+   "cik": 1754301,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 69.29,
+   "dollarVolume": 379161677,
+   "eligible": true
+  },
+  {
+   "symbol": "FRT",
+   "name": "Federal Realty Investment Trust",
+   "sector": "Real Estate",
+   "cik": 34903,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 110.2,
+   "dollarVolume": 85996332,
+   "eligible": true
+  },
+  {
+   "symbol": "FSLR",
+   "name": "First Solar",
+   "sector": "Information Technology",
+   "cik": 1274494,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 144.805,
+   "dollarVolume": 383227038,
+   "eligible": true
+  },
+  {
+   "symbol": "FTNT",
+   "name": "Fortinet",
+   "sector": "Information Technology",
+   "cik": 1262039,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 169.96,
+   "dollarVolume": 921060671,
+   "eligible": true
+  },
+  {
+   "symbol": "FTV",
+   "name": "Fortive",
+   "sector": "Industrials",
+   "cik": 1659166,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 63.8,
+   "dollarVolume": 153329092,
+   "eligible": true
+  },
+  {
+   "symbol": "GD",
+   "name": "General Dynamics",
+   "sector": "Industrials",
+   "cik": 40533,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 374.755,
+   "dollarVolume": 342980894,
+   "eligible": true
+  },
+  {
+   "symbol": "GDDY",
+   "name": "GoDaddy",
+   "sector": "Information Technology",
+   "cik": 1609711,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 102.655,
+   "dollarVolume": 270888094,
+   "eligible": true
+  },
+  {
+   "symbol": "GE",
+   "name": "GE Aerospace",
+   "sector": "Industrials",
+   "cik": 40545,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 342.21,
+   "dollarVolume": 1293823947,
+   "eligible": true
+  },
+  {
+   "symbol": "GEHC",
+   "name": "GE HealthCare",
+   "sector": "Health Care",
+   "cik": 1932393,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 77.07,
+   "dollarVolume": 245101325,
+   "eligible": true
+  },
+  {
+   "symbol": "GEN",
+   "name": "Gen Digital",
+   "sector": "Information Technology",
+   "cik": 849399,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 31.24,
+   "dollarVolume": 288255135,
+   "eligible": true
+  },
+  {
+   "symbol": "GEV",
+   "name": "GE Vernova",
+   "sector": "Industrials",
+   "cik": 1996810,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 705.67,
+   "dollarVolume": 2819510791,
+   "eligible": true
+  },
+  {
+   "symbol": "GILD",
+   "name": "Gilead Sciences",
+   "sector": "Health Care",
+   "cik": 882095,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 159.59,
+   "dollarVolume": 1142338378,
+   "eligible": true
+  },
+  {
+   "symbol": "GIS",
+   "name": "General Mills",
+   "sector": "Consumer Staples",
+   "cik": 40704,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 31.34,
+   "dollarVolume": 298943319,
+   "eligible": true
+  },
+  {
+   "symbol": "GL",
+   "name": "Globe Life",
+   "sector": "Financials",
+   "cik": 320335,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 144.42,
+   "dollarVolume": 90189193,
+   "eligible": true
+  },
+  {
+   "symbol": "GLW",
+   "name": "Corning Inc.",
+   "sector": "Information Technology",
+   "cik": 24741,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 102.21,
+   "dollarVolume": 865479496,
+   "eligible": true
+  },
+  {
+   "symbol": "GM",
+   "name": "General Motors",
+   "sector": "Consumer Discretionary",
+   "cik": 1467858,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 82.64,
+   "dollarVolume": 492733936,
+   "eligible": true
+  },
+  {
+   "symbol": "GNRC",
+   "name": "Generac",
+   "sector": "Industrials",
+   "cik": 1474735,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 208.13,
+   "dollarVolume": 217873105,
+   "eligible": true
+  },
+  {
+   "symbol": "GOOG",
+   "name": "Alphabet Inc. (Class C)",
+   "sector": "Communication Services",
+   "cik": 1652044,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 265.98,
+   "dollarVolume": 6682093084,
+   "eligible": true
+  },
+  {
+   "symbol": "GOOGL",
+   "name": "Alphabet Inc. (Class A)",
+   "sector": "Communication Services",
+   "cik": 1652044,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 269.8,
+   "dollarVolume": 10401441804,
+   "eligible": true
+  },
+  {
+   "symbol": "GPC",
+   "name": "Genuine Parts Company",
+   "sector": "Consumer Discretionary",
+   "cik": 40987,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 120.63,
+   "dollarVolume": 135243637,
+   "eligible": true
+  },
+  {
+   "symbol": "GPN",
+   "name": "Global Payments",
+   "sector": "Financials",
+   "cik": 1123360,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 87.215,
+   "dollarVolume": 237085252,
+   "eligible": true
+  },
+  {
+   "symbol": "GRMN",
+   "name": "Garmin",
+   "sector": "Consumer Discretionary",
+   "cik": 1121788,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 273.63,
+   "dollarVolume": 178940922,
+   "eligible": true
+  },
+  {
+   "symbol": "GS",
+   "name": "Goldman Sachs",
+   "sector": "Financials",
+   "cik": 886982,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 786.26,
+   "dollarVolume": 2143654578,
+   "eligible": true
+  },
+  {
+   "symbol": "GWW",
+   "name": "W. W. Grainger",
+   "sector": "Industrials",
+   "cik": 277135,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 1429.425,
+   "dollarVolume": 411782763,
+   "eligible": true
+  },
+  {
+   "symbol": "HAL",
+   "name": "Halliburton",
+   "sector": "Energy",
+   "cik": 45012,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 27.275,
+   "dollarVolume": 292705351,
+   "eligible": true
+  },
+  {
+   "symbol": "HAS",
+   "name": "Hasbro",
+   "sector": "Consumer Discretionary",
+   "cik": 46080,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 117.995,
+   "dollarVolume": 275419205,
+   "eligible": true
+  },
+  {
+   "symbol": "HBAN",
+   "name": "Huntington Bancshares",
+   "sector": "Financials",
+   "cik": 49196,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 12.985,
+   "dollarVolume": 367761549,
+   "eligible": true
+  },
+  {
+   "symbol": "HCA",
+   "name": "HCA Healthcare",
+   "sector": "Health Care",
+   "cik": 860730,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 481.13,
+   "dollarVolume": 606992977,
+   "eligible": true
+  },
+  {
+   "symbol": "HD",
+   "name": "Home Depot (The)",
+   "sector": "Consumer Discretionary",
+   "cik": 354950,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 341.68,
+   "dollarVolume": 1684074342,
+   "eligible": true
+  },
+  {
+   "symbol": "HIG",
+   "name": "Hartford (The)",
+   "sector": "Financials",
+   "cik": 874766,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 125.495,
+   "dollarVolume": 211129468,
+   "eligible": true
+  },
+  {
+   "symbol": "HII",
+   "name": "Huntington Ingalls Industries",
+   "sector": "Industrials",
+   "cik": 1501585,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 307.59,
+   "dollarVolume": 103929376,
+   "eligible": true
+  },
+  {
+   "symbol": "HLT",
+   "name": "Hilton Worldwide",
+   "sector": "Consumer Discretionary",
+   "cik": 1585689,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 363.765,
+   "dollarVolume": 580772966,
+   "eligible": true
+  },
+  {
+   "symbol": "HON",
+   "name": "Honeywell Technologies",
+   "sector": "Industrials",
+   "cik": 773840,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 226.92,
+   "dollarVolume": 600016942,
+   "eligible": true
+  },
+  {
+   "symbol": "HONA",
+   "name": "Honeywell Aerospace",
+   "sector": "Industrials",
+   "cik": 2089271,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 162.79,
+   "dollarVolume": 555135132,
+   "eligible": true
+  },
+  {
+   "symbol": "HOOD",
+   "name": "Robinhood Markets",
+   "sector": "Financials",
+   "cik": 1783879,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 67.75,
+   "dollarVolume": 1396914223,
+   "eligible": true
+  },
+  {
+   "symbol": "HPE",
+   "name": "Hewlett Packard Enterprise",
+   "sector": "Information Technology",
+   "cik": 1645590,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 41.84,
+   "dollarVolume": 922508792,
+   "eligible": true
+  },
+  {
+   "symbol": "HPQ",
+   "name": "HP Inc.",
+   "sector": "Information Technology",
+   "cik": 47217,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 27.595,
+   "dollarVolume": 438733875,
+   "eligible": true
+  },
+  {
+   "symbol": "HRL",
+   "name": "Hormel Foods",
+   "sector": "Consumer Staples",
+   "cik": 48465,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 18.905,
+   "dollarVolume": 147899970,
+   "eligible": true
+  },
+  {
+   "symbol": "HSIC",
+   "name": "Henry Schein",
+   "sector": "Health Care",
+   "cik": 1000228,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 85.84,
+   "dollarVolume": 133753338,
+   "eligible": true
+  },
+  {
+   "symbol": "HST",
+   "name": "Host Hotels & Resorts",
+   "sector": "Real Estate",
+   "cik": 1070750,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 24.785,
+   "dollarVolume": 177291361,
+   "eligible": true
+  },
+  {
+   "symbol": "HSY",
+   "name": "Hershey Company (The)",
+   "sector": "Consumer Staples",
+   "cik": 47111,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 178.335,
+   "dollarVolume": 379581765,
+   "eligible": true
+  },
+  {
+   "symbol": "HUBB",
+   "name": "Hubbell Incorporated",
+   "sector": "Industrials",
+   "cik": 48898,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 431.53,
+   "dollarVolume": 215305343,
+   "eligible": true
+  },
+  {
+   "symbol": "HUM",
+   "name": "Humana",
+   "sector": "Health Care",
+   "cik": 49071,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 408.93,
+   "dollarVolume": 651590859,
+   "eligible": true
+  },
+  {
+   "symbol": "HWM",
+   "name": "Howmet Aerospace",
+   "sector": "Industrials",
+   "cik": 4281,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 240.66,
+   "dollarVolume": 614796870,
+   "eligible": true
+  },
+  {
+   "symbol": "IBKR",
+   "name": "Interactive Brokers",
+   "sector": "Financials",
+   "cik": 1381197,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 78.77,
+   "dollarVolume": 349614612,
+   "eligible": true
+  },
+  {
+   "symbol": "IBM",
+   "name": "IBM",
+   "sector": "Information Technology",
+   "cik": 51143,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 273.14,
+   "dollarVolume": 1579716513,
+   "eligible": true
+  },
+  {
+   "symbol": "ICE",
+   "name": "Intercontinental Exchange",
+   "sector": "Financials",
+   "cik": 1571949,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 178.84,
+   "dollarVolume": 565511711,
+   "eligible": true
+  },
+  {
+   "symbol": "IDXX",
+   "name": "Idexx Laboratories",
+   "sector": "Health Care",
+   "cik": 874716,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 691.79,
+   "dollarVolume": 344446504,
+   "eligible": true
+  },
+  {
+   "symbol": "IEX",
+   "name": "IDEX Corporation",
+   "sector": "Industrials",
+   "cik": 832101,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 227.305,
+   "dollarVolume": 154506063,
+   "eligible": true
+  },
+  {
+   "symbol": "IFF",
+   "name": "International Flavors & Fragrances",
+   "sector": "Materials",
+   "cik": 51253,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 81.74,
+   "dollarVolume": 172912583,
+   "eligible": true
+  },
+  {
+   "symbol": "ILMN",
+   "name": "Illumina, Inc.",
+   "sector": "Health Care",
+   "cik": 1110803,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 202.855,
+   "dollarVolume": 301894691,
+   "eligible": true
+  },
+  {
+   "symbol": "INCY",
+   "name": "Incyte",
+   "sector": "Health Care",
+   "cik": 879169,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 122.47,
+   "dollarVolume": 180606763,
+   "eligible": true
+  },
+  {
+   "symbol": "INTC",
+   "name": "Intel",
+   "sector": "Information Technology",
+   "cik": 50863,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 52.81,
+   "dollarVolume": 6018901340,
+   "eligible": true
+  },
+  {
+   "symbol": "INTU",
+   "name": "Intuit",
+   "sector": "Information Technology",
+   "cik": 896878,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 276.415,
+   "dollarVolume": 1068216403,
+   "eligible": true
+  },
+  {
+   "symbol": "INVH",
+   "name": "Invitation Homes",
+   "sector": "Real Estate",
+   "cik": 1687229,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 27.435,
+   "dollarVolume": 166600392,
+   "eligible": true
+  },
+  {
+   "symbol": "IP",
+   "name": "International Paper",
+   "sector": "Materials",
+   "cik": 51434,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 30.635,
+   "dollarVolume": 253580951,
+   "eligible": true
+  },
+  {
+   "symbol": "IQV",
+   "name": "IQVIA",
+   "sector": "Health Care",
+   "cik": 1478242,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 256.03,
+   "dollarVolume": 348865562,
+   "eligible": true
+  },
+  {
+   "symbol": "IR",
+   "name": "Ingersoll Rand",
+   "sector": "Industrials",
+   "cik": 1699150,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 84.705,
+   "dollarVolume": 310885450,
+   "eligible": true
+  },
+  {
+   "symbol": "IRM",
+   "name": "Iron Mountain",
+   "sector": "Real Estate",
+   "cik": 1020569,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 102.9201,
+   "dollarVolume": 166630992,
+   "eligible": true
+  },
+  {
+   "symbol": "ISRG",
+   "name": "Intuitive Surgical",
+   "sector": "Health Care",
+   "cik": 1035267,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 412.35,
+   "dollarVolume": 881519150,
+   "eligible": true
+  },
+  {
+   "symbol": "IT",
+   "name": "Gartner",
+   "sector": "Information Technology",
+   "cik": 749251,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 175.2,
+   "dollarVolume": 155269572,
+   "eligible": true
+  },
+  {
+   "symbol": "ITW",
+   "name": "Illinois Tool Works",
+   "sector": "Industrials",
+   "cik": 49826,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 273.38,
+   "dollarVolume": 316270188,
+   "eligible": true
+  },
+  {
+   "symbol": "IVZ",
+   "name": "Invesco",
+   "sector": "Financials",
+   "cik": 914208,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 26.94,
+   "dollarVolume": 156204913,
+   "eligible": true
+  },
+  {
+   "symbol": "J",
+   "name": "Jacobs Solutions",
+   "sector": "Industrials",
+   "cik": 52988,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 149.3,
+   "dollarVolume": 130198148,
+   "eligible": true
+  },
+  {
+   "symbol": "JBHT",
+   "name": "J.B. Hunt",
+   "sector": "Industrials",
+   "cik": 728535,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 216.7,
+   "dollarVolume": 204350610,
+   "eligible": true
+  },
+  {
+   "symbol": "JBL",
+   "name": "Jabil",
+   "sector": "Information Technology",
+   "cik": 898293,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 237.67,
+   "dollarVolume": 259192124,
+   "eligible": true
+  },
+  {
+   "symbol": "JCI",
+   "name": "Johnson Controls",
+   "sector": "Industrials",
+   "cik": 833444,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 134.475,
+   "dollarVolume": 598785828,
+   "eligible": true
+  },
+  {
+   "symbol": "JKHY",
+   "name": "Jack Henry & Associates",
+   "sector": "Financials",
+   "cik": 779152,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 153.45,
+   "dollarVolume": 156839237,
+   "eligible": true
+  },
+  {
+   "symbol": "JNJ",
+   "name": "Johnson & Johnson",
+   "sector": "Health Care",
+   "cik": 200406,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 260.165,
+   "dollarVolume": 2185854708,
+   "eligible": true
+  },
+  {
+   "symbol": "JPM",
+   "name": "JPMorgan Chase",
+   "sector": "Financials",
+   "cik": 19617,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 295.65,
+   "dollarVolume": 2371463720,
+   "eligible": true
+  },
+  {
+   "symbol": "KDP",
+   "name": "Keurig Dr Pepper",
+   "sector": "Consumer Staples",
+   "cik": 1418135,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 33.34,
+   "dollarVolume": 613850116,
+   "eligible": true
+  },
+  {
+   "symbol": "KEY",
+   "name": "KeyCorp",
+   "sector": "Financials",
+   "cik": 91576,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 17.8099,
+   "dollarVolume": 310682901,
+   "eligible": true
+  },
+  {
+   "symbol": "KEYS",
+   "name": "Keysight Technologies",
+   "sector": "Information Technology",
+   "cik": 1601046,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 306.91,
+   "dollarVolume": 486790306,
+   "eligible": true
+  },
+  {
+   "symbol": "KHC",
+   "name": "Kraft Heinz",
+   "sector": "Consumer Staples",
+   "cik": 1637459,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 24.285,
+   "dollarVolume": 415768977,
+   "eligible": true
+  },
+  {
+   "symbol": "KIM",
+   "name": "Kimco Realty",
+   "sector": "Real Estate",
+   "cik": 879101,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 25.01,
+   "dollarVolume": 179957182,
+   "eligible": true
+  },
+  {
+   "symbol": "KKR",
+   "name": "KKR & Co.",
+   "sector": "Financials",
+   "cik": 1404912,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 89.215,
+   "dollarVolume": 458616194,
+   "eligible": true
+  },
+  {
+   "symbol": "KLAC",
+   "name": "KLA Corporation",
+   "sector": "Information Technology",
+   "cik": 319201,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 138.265,
+   "dollarVolume": 1716791841,
+   "eligible": true
+  },
+  {
+   "symbol": "KMB",
+   "name": "Kimberly-Clark",
+   "sector": "Consumer Staples",
+   "cik": 55785,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 104.71,
+   "dollarVolume": 617204718,
+   "eligible": true
+  },
+  {
+   "symbol": "KMI",
+   "name": "Kinder Morgan",
+   "sector": "Energy",
+   "cik": 1506307,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 31.38,
+   "dollarVolume": 407087459,
+   "eligible": true
+  },
+  {
+   "symbol": "KO",
+   "name": "Coca-Cola Company (The)",
+   "sector": "Consumer Staples",
+   "cik": 21344,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 93.36,
+   "dollarVolume": 1929389874,
+   "eligible": true
+  },
+  {
+   "symbol": "KR",
+   "name": "Kroger",
+   "sector": "Consumer Staples",
+   "cik": 56873,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 67.71,
+   "dollarVolume": 436374239,
+   "eligible": true
+  },
+  {
+   "symbol": "L",
+   "name": "Loews Corporation",
+   "sector": "Financials",
+   "cik": 60086,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 105.215,
+   "dollarVolume": 113189213,
+   "eligible": true
+  },
+  {
+   "symbol": "LDOS",
+   "name": "Leidos",
+   "sector": "Industrials",
+   "cik": 1336920,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 141.755,
+   "dollarVolume": 142241175,
+   "eligible": true
+  },
+  {
+   "symbol": "LEN",
+   "name": "Lennar",
+   "sector": "Consumer Discretionary",
+   "cik": 920760,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 73.51,
+   "dollarVolume": 293589771,
+   "eligible": true
+  },
+  {
+   "symbol": "LH",
+   "name": "Labcorp",
+   "sector": "Health Care",
+   "cik": 920148,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 376.935,
+   "dollarVolume": 243028995,
+   "eligible": true
+  },
+  {
+   "symbol": "LHX",
+   "name": "L3Harris",
+   "sector": "Industrials",
+   "cik": 202058,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 267.2265,
+   "dollarVolume": 314460144,
+   "eligible": true
+  },
+  {
+   "symbol": "LII",
+   "name": "Lennox International",
+   "sector": "Industrials",
+   "cik": 1069202,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 355.895,
+   "dollarVolume": 291313108,
+   "eligible": true
+  },
+  {
+   "symbol": "LIN",
+   "name": "Linde plc",
+   "sector": "Materials",
+   "cik": 1707925,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 507.26,
+   "dollarVolume": 1096231452,
+   "eligible": true
+  },
+  {
+   "symbol": "LITE",
+   "name": "Lumentum",
+   "sector": "Information Technology",
+   "cik": 1633978,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 596.02,
+   "dollarVolume": 2355565165,
+   "eligible": true
+  },
+  {
+   "symbol": "LLY",
+   "name": "Lilly (Eli)",
+   "sector": "Health Care",
+   "cik": 59478,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 1360.56,
+   "dollarVolume": 4159311732,
+   "eligible": true
+  },
+  {
+   "symbol": "LMT",
+   "name": "Lockheed Martin",
+   "sector": "Industrials",
+   "cik": 936468,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 610.83,
+   "dollarVolume": 643785740,
+   "eligible": true
+  },
+  {
+   "symbol": "LNT",
+   "name": "Alliant Energy",
+   "sector": "Utilities",
+   "cik": 352541,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 70.505,
+   "dollarVolume": 176137553,
+   "eligible": true
+  },
+  {
+   "symbol": "LOW",
+   "name": "Lowe's",
+   "sector": "Consumer Discretionary",
+   "cik": 60667,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 226.67,
+   "dollarVolume": 713748684,
+   "eligible": true
+  },
+  {
+   "symbol": "LRCX",
+   "name": "Lam Research",
+   "sector": "Information Technology",
+   "cik": 707549,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 176.915,
+   "dollarVolume": 2507514528,
+   "eligible": true
+  },
+  {
+   "symbol": "LULU",
+   "name": "Lululemon Athletica",
+   "sector": "Consumer Discretionary",
+   "cik": 1397187,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 93.525,
+   "dollarVolume": 391912485,
+   "eligible": true
+  },
+  {
+   "symbol": "LUV",
+   "name": "Southwest Airlines",
+   "sector": "Industrials",
+   "cik": 92380,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 42.605,
+   "dollarVolume": 214726928,
+   "eligible": true
+  },
+  {
+   "symbol": "LVS",
+   "name": "Las Vegas Sands",
+   "sector": "Consumer Discretionary",
+   "cik": 1300514,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 37.685,
+   "dollarVolume": 243472076,
+   "eligible": true
+  },
+  {
+   "symbol": "LYB",
+   "name": "LyondellBasell",
+   "sector": "Materials",
+   "cik": 1489393,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 46.705,
+   "dollarVolume": 283678625,
+   "eligible": true
+  },
+  {
+   "symbol": "LYV",
+   "name": "Live Nation Entertainment",
+   "sector": "Communication Services",
+   "cik": 1335258,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 193.875,
+   "dollarVolume": 493427931,
+   "eligible": true
+  },
+  {
+   "symbol": "MA",
+   "name": "Mastercard",
+   "sector": "Financials",
+   "cik": 1141391,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 659.4,
+   "dollarVolume": 1807859430,
+   "eligible": true
+  },
+  {
+   "symbol": "MAA",
+   "name": "Mid-America Apartment Communities",
+   "sector": "Real Estate",
+   "cik": 912595,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 117.42,
+   "dollarVolume": 173025271,
+   "eligible": true
+  },
+  {
+   "symbol": "MAR",
+   "name": "Marriott International",
+   "sector": "Consumer Discretionary",
+   "cik": 1048286,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 413.02,
+   "dollarVolume": 595719528,
+   "eligible": true
+  },
+  {
+   "symbol": "MAS",
+   "name": "Masco",
+   "sector": "Industrials",
+   "cik": 62996,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 81.29,
+   "dollarVolume": 159152075,
+   "eligible": true
+  },
+  {
+   "symbol": "MCD",
+   "name": "McDonald's",
+   "sector": "Consumer Discretionary",
+   "cik": 63908,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 288.06,
+   "dollarVolume": 1199067404,
+   "eligible": true
+  },
+  {
+   "symbol": "MCHP",
+   "name": "Microchip Technology",
+   "sector": "Information Technology",
+   "cik": 827054,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 58,
+   "dollarVolume": 908337981,
+   "eligible": true
+  },
+  {
+   "symbol": "MCK",
+   "name": "McKesson",
+   "sector": "Health Care",
+   "cik": 927653,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 1057.905,
+   "dollarVolume": 730109804,
+   "eligible": true
+  },
+  {
+   "symbol": "MCO",
+   "name": "Moody's Corporation",
+   "sector": "Financials",
+   "cik": 1059556,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 467.99,
+   "dollarVolume": 351820192,
+   "eligible": true
+  },
+  {
+   "symbol": "MDLZ",
+   "name": "Mondelez International",
+   "sector": "Consumer Staples",
+   "cik": 1103982,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 63.175,
+   "dollarVolume": 592150477,
+   "eligible": true
+  },
+  {
+   "symbol": "MDT",
+   "name": "Medtronic",
+   "sector": "Health Care",
+   "cik": 1613103,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 93.53,
+   "dollarVolume": 839656908,
+   "eligible": true
+  },
+  {
+   "symbol": "MELI",
+   "name": "MercadoLibre, Inc.",
+   "sector": "Consumer Discretionary",
+   "cik": 1099590,
+   "index": [
+    "Nasdaq-100"
+   ],
+   "price": 1427.16,
+   "dollarVolume": 835339237,
+   "eligible": true
+  },
+  {
+   "symbol": "MET",
+   "name": "MetLife",
+   "sector": "Financials",
+   "cik": 1099219,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 88.64,
+   "dollarVolume": 358996868,
+   "eligible": true
+  },
+  {
+   "symbol": "META",
+   "name": "Meta Platforms",
+   "sector": "Communication Services",
+   "cik": 1326801,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 664.54,
+   "dollarVolume": 9446487969,
+   "eligible": true
+  },
+  {
+   "symbol": "MGM",
+   "name": "MGM Resorts",
+   "sector": "Consumer Discretionary",
+   "cik": 789570,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 33.13,
+   "dollarVolume": 120752057,
+   "eligible": true
+  },
+  {
+   "symbol": "MKC",
+   "name": "McCormick & Company",
+   "sector": "Consumer Staples",
+   "cik": 63754,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 48.99,
+   "dollarVolume": 248049001,
+   "eligible": true
+  },
+  {
+   "symbol": "MLM",
+   "name": "Martin Marietta Materials",
+   "sector": "Materials",
+   "cik": 916076,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 559.895,
+   "dollarVolume": 442103670,
+   "eligible": true
+  },
+  {
+   "symbol": "MMM",
+   "name": "3M",
+   "sector": "Industrials",
+   "cik": 66740,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 183.81,
+   "dollarVolume": 617800129,
+   "eligible": true
+  },
+  {
+   "symbol": "MNST",
+   "name": "Monster Beverage",
+   "sector": "Consumer Staples",
+   "cik": 865752,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 43.22,
+   "dollarVolume": 478036125,
+   "eligible": true
+  },
+  {
+   "symbol": "MO",
+   "name": "Altria",
+   "sector": "Consumer Staples",
+   "cik": 764180,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 75.57,
+   "dollarVolume": 545870957,
+   "eligible": true
+  },
+  {
+   "symbol": "MOS",
+   "name": "Mosaic Company (The)",
+   "sector": "Materials",
+   "cik": 1285785,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 20.615,
+   "dollarVolume": 151953273,
+   "eligible": true
+  },
+  {
+   "symbol": "MPC",
+   "name": "Marathon Petroleum",
+   "sector": "Energy",
+   "cik": 1510295,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 348.2,
+   "dollarVolume": 997077959,
+   "eligible": true
+  },
+  {
+   "symbol": "MPWR",
+   "name": "Monolithic Power Systems",
+   "sector": "Information Technology",
+   "cik": 1280452,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 1331.31,
+   "dollarVolume": 1084004595,
+   "eligible": true
+  },
+  {
+   "symbol": "MRK",
+   "name": "Merck & Co.",
+   "sector": "Health Care",
+   "cik": 310158,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 138.28,
+   "dollarVolume": 1550234600,
+   "eligible": true
+  },
+  {
+   "symbol": "MRNA",
+   "name": "Moderna",
+   "sector": "Health Care",
+   "cik": 1682852,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 229.34,
+   "dollarVolume": 2009892509,
+   "eligible": true
+  },
+  {
+   "symbol": "MRSH",
+   "name": "Marsh McLennan",
+   "sector": "Financials",
+   "cik": 62709,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 210.23,
+   "dollarVolume": 471259973,
+   "eligible": true
+  },
+  {
+   "symbol": "MRVL",
+   "name": "Marvell Technology",
+   "sector": "Information Technology",
+   "cik": 1835632,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 153.28,
+   "dollarVolume": 4131886480,
+   "eligible": true
+  },
+  {
+   "symbol": "MS",
+   "name": "Morgan Stanley",
+   "sector": "Financials",
+   "cik": 895421,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 161.14,
+   "dollarVolume": 1116212270,
+   "eligible": true
+  },
+  {
+   "symbol": "MSCI",
+   "name": "MSCI",
+   "sector": "Financials",
+   "cik": 1408198,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 641.28,
+   "dollarVolume": 336608868,
+   "eligible": true
+  },
+  {
+   "symbol": "MSFT",
+   "name": "Microsoft",
+   "sector": "Information Technology",
+   "cik": 789019,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 432.13,
+   "dollarVolume": 12918767444,
+   "eligible": true
+  },
+  {
+   "symbol": "MSI",
+   "name": "Motorola Solutions",
+   "sector": "Information Technology",
+   "cik": 68505,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 556.73,
+   "dollarVolume": 608890179,
+   "eligible": true
+  },
+  {
+   "symbol": "MSTR",
+   "name": "Strategy Inc",
+   "sector": "Information Technology",
+   "cik": 1050446,
+   "index": [
+    "Nasdaq-100"
+   ],
+   "price": 60.43,
+   "dollarVolume": 2566601996,
+   "eligible": true
+  },
+  {
+   "symbol": "MTB",
+   "name": "M&T Bank",
+   "sector": "Financials",
+   "cik": 36270,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 190.4375,
+   "dollarVolume": 188213898,
+   "eligible": true
+  },
+  {
+   "symbol": "MTD",
+   "name": "Mettler Toledo",
+   "sector": "Health Care",
+   "cik": 1037646,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 1666.7,
+   "dollarVolume": 230900118,
+   "eligible": true
+  },
+  {
+   "symbol": "MU",
+   "name": "Micron Technology",
+   "sector": "Information Technology",
+   "cik": 723125,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 775.4,
+   "dollarVolume": 26364444274,
+   "eligible": true
+  },
+  {
+   "symbol": "NBIS",
+   "name": "Nebius Group N.V.",
+   "sector": "Information Technology",
+   "cik": 1513845,
+   "index": [
+    "Nasdaq-100"
+   ],
+   "price": 85.67,
+   "dollarVolume": 2785106644,
+   "eligible": true
+  },
+  {
+   "symbol": "NCLH",
+   "name": "Norwegian Cruise Line Holdings",
+   "sector": "Consumer Discretionary",
+   "cik": 1513761,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 18.36,
+   "dollarVolume": 268771795,
+   "eligible": true
+  },
+  {
+   "symbol": "NDAQ",
+   "name": "Nasdaq, Inc.",
+   "sector": "Financials",
+   "cik": 1120193,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 110.52,
+   "dollarVolume": 365668190,
+   "eligible": true
+  },
+  {
+   "symbol": "NDSN",
+   "name": "Nordson Corporation",
+   "sector": "Industrials",
+   "cik": 72331,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 329,
+   "dollarVolume": 101602025,
+   "eligible": true
+  },
+  {
+   "symbol": "NEE",
+   "name": "NextEra Energy",
+   "sector": "Utilities",
+   "cik": 753308,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 80.6,
+   "dollarVolume": 885332749,
+   "eligible": true
+  },
+  {
+   "symbol": "NEM",
+   "name": "Newmont",
+   "sector": "Materials",
+   "cik": 1164727,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 104.66,
+   "dollarVolume": 765896273,
+   "eligible": true
+  },
+  {
+   "symbol": "NFLX",
+   "name": "Netflix",
+   "sector": "Communication Services",
+   "cik": 1065280,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 59.325,
+   "dollarVolume": 2270776227,
+   "eligible": true
+  },
+  {
+   "symbol": "NI",
+   "name": "NiSource",
+   "sector": "Utilities",
+   "cik": 1111711,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 42.52,
+   "dollarVolume": 239165860,
+   "eligible": true
+  },
+  {
+   "symbol": "NKE",
+   "name": "Nike, Inc.",
+   "sector": "Consumer Discretionary",
+   "cik": 320187,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 34.72,
+   "dollarVolume": 887635214,
+   "eligible": true
+  },
+  {
+   "symbol": "NOC",
+   "name": "Northrop Grumman",
+   "sector": "Industrials",
+   "cik": 1133421,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 574.27,
+   "dollarVolume": 402774779,
+   "eligible": true
+  },
+  {
+   "symbol": "NOW",
+   "name": "ServiceNow",
+   "sector": "Information Technology",
+   "cik": 1373715,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 77.0672,
+   "dollarVolume": 1598240834,
+   "eligible": true
+  },
+  {
+   "symbol": "NRG",
+   "name": "NRG Energy",
+   "sector": "Utilities",
+   "cik": 1013871,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 101.43,
+   "dollarVolume": 339559525,
+   "eligible": true
+  },
+  {
+   "symbol": "NSC",
+   "name": "Norfolk Southern",
+   "sector": "Industrials",
+   "cik": 702165,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 318.45,
+   "dollarVolume": 353489616,
+   "eligible": true
+  },
+  {
+   "symbol": "NTAP",
+   "name": "NetApp",
+   "sector": "Information Technology",
+   "cik": 1002047,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 166.005,
+   "dollarVolume": 363090127,
+   "eligible": true
+  },
+  {
+   "symbol": "NTRS",
+   "name": "Northern Trust",
+   "sector": "Financials",
+   "cik": 73124,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 153.72,
+   "dollarVolume": 166203704,
+   "eligible": true
+  },
+  {
+   "symbol": "NUE",
+   "name": "Nucor",
+   "sector": "Materials",
+   "cik": 73309,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 244.715,
+   "dollarVolume": 346947787,
+   "eligible": true
+  },
+  {
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "sector": "Information Technology",
+   "cik": 1045810,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 125.7,
+   "dollarVolume": 48082351879,
+   "eligible": true
+  },
+  {
+   "symbol": "NVR",
+   "name": "NVR, Inc.",
+   "sector": "Consumer Discretionary",
+   "cik": 906163,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 5212.475,
+   "dollarVolume": 220845602,
+   "eligible": true
+  },
+  {
+   "symbol": "NWS",
+   "name": "News Corp (Class B)",
+   "sector": "Communication Services",
+   "cik": 1564708,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 29.04,
+   "dollarVolume": 32534293,
+   "eligible": false
+  },
+  {
+   "symbol": "NWSA",
+   "name": "News Corp (Class A)",
+   "sector": "Communication Services",
+   "cik": 1564708,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 25.92,
+   "dollarVolume": 91062538,
+   "eligible": true
+  },
+  {
+   "symbol": "NXPI",
+   "name": "NXP Semiconductors",
+   "sector": "Information Technology",
+   "cik": 1413447,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 247.95,
+   "dollarVolume": 1316040857,
+   "eligible": true
+  },
+  {
+   "symbol": "O",
+   "name": "Realty Income",
+   "sector": "Real Estate",
+   "cik": 726728,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 59.29,
+   "dollarVolume": 363208940,
+   "eligible": true
+  },
+  {
+   "symbol": "ODFL",
+   "name": "Old Dominion",
+   "sector": "Industrials",
+   "cik": 878927,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 167.57,
+   "dollarVolume": 318289110,
+   "eligible": true
+  },
+  {
+   "symbol": "OKE",
+   "name": "Oneok",
+   "sector": "Energy",
+   "cik": 1039684,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 88.28,
+   "dollarVolume": 259186924,
+   "eligible": true
+  },
+  {
+   "symbol": "OKTA",
+   "name": "Okta, Inc.",
+   "sector": "Information Technology",
+   "cik": 1660134,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 197.635,
+   "dollarVolume": 853747785,
+   "eligible": true
+  },
+  {
+   "symbol": "OMC",
+   "name": "Omnicom Group",
+   "sector": "Communication Services",
+   "cik": 29989,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 90.03,
+   "dollarVolume": 232793386,
+   "eligible": true
+  },
+  {
+   "symbol": "ON",
+   "name": "ON Semiconductor",
+   "sector": "Information Technology",
+   "cik": 1097864,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 62.33,
+   "dollarVolume": 613595561,
+   "eligible": true
+  },
+  {
+   "symbol": "ORCL",
+   "name": "Oracle Corporation",
+   "sector": "Information Technology",
+   "cik": 1341439,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 100.07,
+   "dollarVolume": 3221539818,
+   "eligible": true
+  },
+  {
+   "symbol": "ORLY",
+   "name": "O'Reilly Automotive",
+   "sector": "Consumer Discretionary",
+   "cik": 898173,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 89.98,
+   "dollarVolume": 559625697,
+   "eligible": true
+  },
+  {
+   "symbol": "OTIS",
+   "name": "Otis Worldwide",
+   "sector": "Industrials",
+   "cik": 1781335,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 70.86,
+   "dollarVolume": 237887867,
+   "eligible": true
+  },
+  {
+   "symbol": "OXY",
+   "name": "Occidental Petroleum",
+   "sector": "Energy",
+   "cik": 797468,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 49.685,
+   "dollarVolume": 469911042,
+   "eligible": true
+  },
+  {
+   "symbol": "P",
+   "name": "Everpure",
+   "sector": "Information Technology",
+   "cik": 1474432,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 107.47,
+   "dollarVolume": 350802504,
+   "eligible": true
+  },
+  {
+   "symbol": "PANW",
+   "name": "Palo Alto Networks",
+   "sector": "Information Technology",
+   "cik": 1327567,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 433.86,
+   "dollarVolume": 3791958402,
+   "eligible": true
+  },
+  {
+   "symbol": "PAYX",
+   "name": "Paychex",
+   "sector": "Industrials",
+   "cik": 723531,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 109.25,
+   "dollarVolume": 242228083,
+   "eligible": true
+  },
+  {
+   "symbol": "PCAR",
+   "name": "Paccar",
+   "sector": "Industrials",
+   "cik": 75362,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 107.7,
+   "dollarVolume": 387350981,
+   "eligible": true
+  },
+  {
+   "symbol": "PCG",
+   "name": "PG&E Corporation",
+   "sector": "Utilities",
+   "cik": 1004980,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 14.215,
+   "dollarVolume": 355036379,
+   "eligible": true
+  },
+  {
+   "symbol": "PDD",
+   "name": "PDD Holdings Inc.",
+   "sector": "Consumer Discretionary",
+   "cik": 1737806,
+   "index": [
+    "Nasdaq-100"
+   ],
+   "price": 86.49,
+   "dollarVolume": 803160933,
+   "eligible": true
+  },
+  {
+   "symbol": "PEG",
+   "name": "Public Service Enterprise Group",
+   "sector": "Utilities",
+   "cik": 788784,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 73.48,
+   "dollarVolume": 206212438,
+   "eligible": true
+  },
+  {
+   "symbol": "PEP",
+   "name": "PepsiCo",
+   "sector": "Consumer Staples",
+   "cik": 77476,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 137.67,
+   "dollarVolume": 1215903916,
+   "eligible": true
+  },
+  {
+   "symbol": "PFE",
+   "name": "Pfizer",
+   "sector": "Health Care",
+   "cik": 78003,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 27.785,
+   "dollarVolume": 844944691,
+   "eligible": true
+  },
+  {
+   "symbol": "PFG",
+   "name": "Principal Financial Group",
+   "sector": "Financials",
+   "cik": 1126328,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 93.74,
+   "dollarVolume": 147799772,
+   "eligible": true
+  },
+  {
+   "symbol": "PG",
+   "name": "Procter & Gamble",
+   "sector": "Consumer Staples",
+   "cik": 80424,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 173.245,
+   "dollarVolume": 1525094603,
+   "eligible": true
+  },
+  {
+   "symbol": "PGR",
+   "name": "Progressive Corporation",
+   "sector": "Financials",
+   "cik": 80661,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 221.93,
+   "dollarVolume": 545929078,
+   "eligible": true
+  },
+  {
+   "symbol": "PH",
+   "name": "Parker Hannifin",
+   "sector": "Industrials",
+   "cik": 76334,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 941.06,
+   "dollarVolume": 541383465,
+   "eligible": true
+  },
+  {
+   "symbol": "PHM",
+   "name": "PulteGroup",
+   "sector": "Consumer Discretionary",
+   "cik": 822416,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 121.26,
+   "dollarVolume": 227233427,
+   "eligible": true
+  },
+  {
+   "symbol": "PKG",
+   "name": "Packaging Corporation of America",
+   "sector": "Materials",
+   "cik": 75677,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 239.72,
+   "dollarVolume": 167355624,
+   "eligible": true
+  },
+  {
+   "symbol": "PLD",
+   "name": "Prologis",
+   "sector": "Real Estate",
+   "cik": 1045609,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 127.5173,
+   "dollarVolume": 437305338,
+   "eligible": true
+  },
+  {
+   "symbol": "PLTR",
+   "name": "Palantir Technologies",
+   "sector": "Information Technology",
+   "cik": 1321655,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 177.31,
+   "dollarVolume": 3336393776,
+   "eligible": true
+  },
+  {
+   "symbol": "PM",
+   "name": "Philip Morris International",
+   "sector": "Consumer Staples",
+   "cik": 1413329,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 181.995,
+   "dollarVolume": 1124129226,
+   "eligible": true
+  },
+  {
+   "symbol": "PNC",
+   "name": "PNC Financial Services",
+   "sector": "Financials",
+   "cik": 713676,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 195.34,
+   "dollarVolume": 367710168,
+   "eligible": true
+  },
+  {
+   "symbol": "PNR",
+   "name": "Pentair",
+   "sector": "Industrials",
+   "cik": 77360,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 68.56,
+   "dollarVolume": 144385719,
+   "eligible": true
+  },
+  {
+   "symbol": "PNW",
+   "name": "Pinnacle West Capital",
+   "sector": "Utilities",
+   "cik": 764622,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 97.47,
+   "dollarVolume": 171132529,
+   "eligible": true
+  },
+  {
+   "symbol": "PODD",
+   "name": "Insulet Corporation",
+   "sector": "Health Care",
+   "cik": 1145197,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 136.25,
+   "dollarVolume": 209665835,
+   "eligible": true
+  },
+  {
+   "symbol": "PPG",
+   "name": "PPG Industries",
+   "sector": "Materials",
+   "cik": 79879,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 119.405,
+   "dollarVolume": 167448756,
+   "eligible": true
+  },
+  {
+   "symbol": "PPL",
+   "name": "PPL Corporation",
+   "sector": "Utilities",
+   "cik": 922224,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 32.825,
+   "dollarVolume": 257004049,
+   "eligible": true
+  },
+  {
+   "symbol": "PRU",
+   "name": "Prudential Financial",
+   "sector": "Financials",
+   "cik": 1137774,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 106.65,
+   "dollarVolume": 205439946,
+   "eligible": true
+  },
+  {
+   "symbol": "PSA",
+   "name": "Public Storage",
+   "sector": "Real Estate",
+   "cik": 1393311,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 328.625,
+   "dollarVolume": 238910226,
+   "eligible": true
+  },
+  {
+   "symbol": "PSX",
+   "name": "Phillips 66",
+   "sector": "Energy",
+   "cik": 1534701,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 236.415,
+   "dollarVolume": 866229051,
+   "eligible": true
+  },
+  {
+   "symbol": "PTC",
+   "name": "PTC Inc.",
+   "sector": "Information Technology",
+   "cik": 857005,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 196.45,
+   "dollarVolume": 277649540,
+   "eligible": true
+  },
+  {
+   "symbol": "PWR",
+   "name": "Quanta Services",
+   "sector": "Industrials",
+   "cik": 1050915,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 588.925,
+   "dollarVolume": 895094089,
+   "eligible": true
+  },
+  {
+   "symbol": "PYPL",
+   "name": "PayPal",
+   "sector": "Financials",
+   "cik": 1633917,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 55.07,
+   "dollarVolume": 544563234,
+   "eligible": true
+  },
+  {
+   "symbol": "Q",
+   "name": "Qnity Electronics",
+   "sector": "Information Technology",
+   "cik": 2058873,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 105.43,
+   "dollarVolume": 219357169,
+   "eligible": true
+  },
+  {
+   "symbol": "QCOM",
+   "name": "Qualcomm",
+   "sector": "Information Technology",
+   "cik": 804328,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 150.85,
+   "dollarVolume": 1901059187,
+   "eligible": true
+  },
+  {
+   "symbol": "RCL",
+   "name": "Royal Caribbean Group",
+   "sector": "Consumer Discretionary",
+   "cik": 884887,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 322.365,
+   "dollarVolume": 585876505,
+   "eligible": true
+  },
+  {
+   "symbol": "RDDT",
+   "name": "Reddit",
+   "sector": "Communication Services",
+   "cik": 1713445,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 94.43,
+   "dollarVolume": 367667532,
+   "eligible": true
+  },
+  {
+   "symbol": "REG",
+   "name": "Regency Centers",
+   "sector": "Real Estate",
+   "cik": 910606,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 74.48,
+   "dollarVolume": 199542334,
+   "eligible": true
+  },
+  {
+   "symbol": "REGN",
+   "name": "Regeneron Pharmaceuticals",
+   "sector": "Health Care",
+   "cik": 872589,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 1034.31,
+   "dollarVolume": 832475779,
+   "eligible": true
+  },
+  {
+   "symbol": "RF",
+   "name": "Regions Financial Corporation",
+   "sector": "Financials",
+   "cik": 1281761,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 24.2342,
+   "dollarVolume": 323871372,
+   "eligible": true
+  },
+  {
+   "symbol": "RJF",
+   "name": "Raymond James Financial",
+   "sector": "Financials",
+   "cik": 720005,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 151.98,
+   "dollarVolume": 181533311,
+   "eligible": true
+  },
+  {
+   "symbol": "RKLB",
+   "name": "Rocket Lab Corporation",
+   "sector": "Industrials",
+   "cik": 1819994,
+   "index": [
+    "Nasdaq-100"
+   ],
+   "price": 57.31,
+   "dollarVolume": 747054522,
+   "eligible": true
+  },
+  {
+   "symbol": "RKT",
+   "name": "Rocket Companies",
+   "sector": "Financials",
+   "cik": 1805284,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 15.685,
+   "dollarVolume": 765420365,
+   "eligible": true
+  },
+  {
+   "symbol": "RL",
+   "name": "Ralph Lauren Corporation",
+   "sector": "Consumer Discretionary",
+   "cik": 1037038,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 384.88,
+   "dollarVolume": 245540969,
+   "eligible": true
+  },
+  {
+   "symbol": "RMD",
+   "name": "ResMed",
+   "sector": "Health Care",
+   "cik": 943819,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 240.185,
+   "dollarVolume": 248330811,
+   "eligible": true
+  },
+  {
+   "symbol": "ROK",
+   "name": "Rockwell Automation",
+   "sector": "Industrials",
+   "cik": 1024478,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 388.425,
+   "dollarVolume": 398858643,
+   "eligible": true
+  },
+  {
+   "symbol": "ROL",
+   "name": "Rollins, Inc.",
+   "sector": "Industrials",
+   "cik": 84839,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 37.695,
+   "dollarVolume": 166404944,
+   "eligible": true
+  },
+  {
+   "symbol": "ROP",
+   "name": "Roper Technologies",
+   "sector": "Information Technology",
+   "cik": 882835,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 460.659,
+   "dollarVolume": 331317389,
+   "eligible": true
+  },
+  {
+   "symbol": "ROST",
+   "name": "Ross Stores",
+   "sector": "Consumer Discretionary",
+   "cik": 745732,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 193.5575,
+   "dollarVolume": 631047401,
+   "eligible": true
+  },
+  {
+   "symbol": "RSG",
+   "name": "Republic Services",
+   "sector": "Industrials",
+   "cik": 1060391,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 245.65,
+   "dollarVolume": 325823469,
+   "eligible": true
+  },
+  {
+   "symbol": "RTX",
+   "name": "RTX Corporation",
+   "sector": "Industrials",
+   "cik": 101829,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 205.575,
+   "dollarVolume": 784216161,
+   "eligible": true
+  },
+  {
+   "symbol": "RVTY",
+   "name": "Revvity",
+   "sector": "Health Care",
+   "cik": 31791,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 147.86,
+   "dollarVolume": 151978074,
+   "eligible": true
+  },
+  {
+   "symbol": "SBAC",
+   "name": "SBA Communications",
+   "sector": "Real Estate",
+   "cik": 1034054,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 179.59,
+   "dollarVolume": 146667682,
+   "eligible": true
+  },
+  {
+   "symbol": "SBUX",
+   "name": "Starbucks",
+   "sector": "Consumer Discretionary",
+   "cik": 829224,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 103.94,
+   "dollarVolume": 812086915,
+   "eligible": true
+  },
+  {
+   "symbol": "SCHW",
+   "name": "Charles Schwab Corporation",
+   "sector": "Financials",
+   "cik": 316709,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 91.17,
+   "dollarVolume": 957370118,
+   "eligible": true
+  },
+  {
+   "symbol": "SHOP",
+   "name": "Shopify Inc.",
+   "sector": "Information Technology",
+   "cik": 1594805,
+   "index": [
+    "Nasdaq-100"
+   ],
+   "price": 166.745,
+   "dollarVolume": 1800033675,
+   "eligible": true
+  },
+  {
+   "symbol": "SHW",
+   "name": "Sherwin-Williams",
+   "sector": "Materials",
+   "cik": 89800,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 345.5,
+   "dollarVolume": 622091298,
+   "eligible": true
+  },
+  {
+   "symbol": "SJM",
+   "name": "J.M. Smucker Company (The)",
+   "sector": "Consumer Staples",
+   "cik": 91419,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 127.51,
+   "dollarVolume": 198750817,
+   "eligible": true
+  },
+  {
+   "symbol": "SKYD",
+   "name": "Skydance",
+   "sector": "Communication Services",
+   "cik": 2041610,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 7.855,
+   "dollarVolume": 103274409,
+   "eligible": false
+  },
+  {
+   "symbol": "SLB",
+   "name": "Schlumberger",
+   "sector": "Energy",
+   "cik": 87347,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 43.38,
+   "dollarVolume": 468018167,
+   "eligible": true
+  },
+  {
+   "symbol": "SMCI",
+   "name": "Supermicro",
+   "sector": "Information Technology",
+   "cik": 1375365,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 21.56,
+   "dollarVolume": 852263047,
+   "eligible": true
+  },
+  {
+   "symbol": "SN",
+   "name": "SharkNinja",
+   "sector": "Consumer Discretionary",
+   "cik": 1957132,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 242.47,
+   "dollarVolume": 626061420,
+   "eligible": true
+  },
+  {
+   "symbol": "SNA",
+   "name": "Snap-on",
+   "sector": "Industrials",
+   "cik": 91440,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 343.26,
+   "dollarVolume": 145023065,
+   "eligible": true
+  },
+  {
+   "symbol": "SNDK",
+   "name": "Sandisk",
+   "sector": "Information Technology",
+   "cik": 2023554,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 89.45,
+   "dollarVolume": 10519537674,
+   "eligible": true
+  },
+  {
+   "symbol": "SNPS",
+   "name": "Synopsys",
+   "sector": "Information Technology",
+   "cik": 883241,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 456.67,
+   "dollarVolume": 836902680,
+   "eligible": true
+  },
+  {
+   "symbol": "SO",
+   "name": "Southern Company",
+   "sector": "Utilities",
+   "cik": 92122,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 92.71,
+   "dollarVolume": 583933992,
+   "eligible": true
+  },
+  {
+   "symbol": "SOLV",
+   "name": "Solventum",
+   "sector": "Health Care",
+   "cik": 1964738,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 85.46,
+   "dollarVolume": 79837335,
+   "eligible": true
+  },
+  {
+   "symbol": "SPCX",
+   "name": "Space Exploration Technologies Corp.",
+   "sector": "Industrials",
+   "cik": 1181412,
+   "index": [
+    "Nasdaq-100"
+   ],
+   "price": 147.0001,
+   "dollarVolume": 13469107313,
+   "eligible": true
+  },
+  {
+   "symbol": "SPG",
+   "name": "Simon Property Group",
+   "sector": "Real Estate",
+   "cik": 1063761,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 228.45,
+   "dollarVolume": 302314014,
+   "eligible": true
+  },
+  {
+   "symbol": "SPGI",
+   "name": "S&P Global",
+   "sector": "Financials",
+   "cik": 64040,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 450.775,
+   "dollarVolume": 619220835,
+   "eligible": true
+  },
+  {
+   "symbol": "SRE",
+   "name": "Sempra",
+   "sector": "Utilities",
+   "cik": 1032208,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 78.51,
+   "dollarVolume": 376406636,
+   "eligible": true
+  },
+  {
+   "symbol": "STE",
+   "name": "Steris",
+   "sector": "Health Care",
+   "cik": 1757898,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 250.305,
+   "dollarVolume": 178264528,
+   "eligible": true
+  },
+  {
+   "symbol": "STLD",
+   "name": "Steel Dynamics",
+   "sector": "Materials",
+   "cik": 1022671,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 206.24,
+   "dollarVolume": 211763998,
+   "eligible": true
+  },
+  {
+   "symbol": "STT",
+   "name": "State Street Corporation",
+   "sector": "Financials",
+   "cik": 93751,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 154.57,
+   "dollarVolume": 243638813,
+   "eligible": true
+  },
+  {
+   "symbol": "STX",
+   "name": "Seagate Technology",
+   "sector": "Information Technology",
+   "cik": 1137789,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 531.2944,
+   "dollarVolume": 2035867267,
+   "eligible": true
+  },
+  {
+   "symbol": "STZ",
+   "name": "Constellation Brands",
+   "sector": "Consumer Staples",
+   "cik": 16918,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 141.74,
+   "dollarVolume": 253534859,
+   "eligible": true
+  },
+  {
+   "symbol": "SW",
+   "name": "Smurfit Westrock",
+   "sector": "Materials",
+   "cik": 2005951,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 38.905,
+   "dollarVolume": 188439198,
+   "eligible": true
+  },
+  {
+   "symbol": "SWK",
+   "name": "Stanley Black & Decker",
+   "sector": "Industrials",
+   "cik": 93556,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 100.295,
+   "dollarVolume": 196109666,
+   "eligible": true
+  },
+  {
+   "symbol": "SWKS",
+   "name": "Skyworks Solutions",
+   "sector": "Information Technology",
+   "cik": 4127,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 79.46,
+   "dollarVolume": 287063511,
+   "eligible": true
+  },
+  {
+   "symbol": "SYF",
+   "name": "Synchrony Financial",
+   "sector": "Financials",
+   "cik": 1601712,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 62.3,
+   "dollarVolume": 236955660,
+   "eligible": true
+  },
+  {
+   "symbol": "SYK",
+   "name": "Stryker Corporation",
+   "sector": "Health Care",
+   "cik": 310764,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 293.62,
+   "dollarVolume": 782142877,
+   "eligible": true
+  },
+  {
+   "symbol": "SYY",
+   "name": "Sysco",
+   "sector": "Consumer Staples",
+   "cik": 96021,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 77.79,
+   "dollarVolume": 267636797,
+   "eligible": true
+  },
+  {
+   "symbol": "T",
+   "name": "AT&T",
+   "sector": "Communication Services",
+   "cik": 732717,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 22.655,
+   "dollarVolume": 1032338615,
+   "eligible": true
+  },
+  {
+   "symbol": "TDG",
+   "name": "TransDigm Group",
+   "sector": "Industrials",
+   "cik": 1260221,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 1283.0045,
+   "dollarVolume": 401536368,
+   "eligible": true
+  },
+  {
+   "symbol": "TDY",
+   "name": "Teledyne Technologies",
+   "sector": "Information Technology",
+   "cik": 1094285,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 656.19,
+   "dollarVolume": 172998702,
+   "eligible": true
+  },
+  {
+   "symbol": "TEL",
+   "name": "TE Connectivity",
+   "sector": "Information Technology",
+   "cik": 1385157,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 204.86,
+   "dollarVolume": 396991358,
+   "eligible": true
+  },
+  {
+   "symbol": "TER",
+   "name": "Teradyne",
+   "sector": "Information Technology",
+   "cik": 97210,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 226.86,
+   "dollarVolume": 745648757,
+   "eligible": true
+  },
+  {
+   "symbol": "TFC",
+   "name": "Truist Financial",
+   "sector": "Financials",
+   "cik": 92230,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 41.775,
+   "dollarVolume": 348237661,
+   "eligible": true
+  },
+  {
+   "symbol": "TGT",
+   "name": "Target Corporation",
+   "sector": "Consumer Staples",
+   "cik": 27419,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 162.625,
+   "dollarVolume": 796744888,
+   "eligible": true
+  },
+  {
+   "symbol": "TJX",
+   "name": "TJX Companies",
+   "sector": "Consumer Discretionary",
+   "cik": 109198,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 138.995,
+   "dollarVolume": 1129979350,
+   "eligible": true
+  },
+  {
+   "symbol": "TKO",
+   "name": "TKO Group Holdings",
+   "sector": "Communication Services",
+   "cik": 1973266,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 216.435,
+   "dollarVolume": 225123916,
+   "eligible": true
+  },
+  {
+   "symbol": "TMO",
+   "name": "Thermo Fisher Scientific",
+   "sector": "Health Care",
+   "cik": 97745,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 671.84,
+   "dollarVolume": 1228392173,
+   "eligible": true
+  },
+  {
+   "symbol": "TMUS",
+   "name": "T-Mobile US",
+   "sector": "Communication Services",
+   "cik": 1283699,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 159.27,
+   "dollarVolume": 811665970,
+   "eligible": true
+  },
+  {
+   "symbol": "TPL",
+   "name": "Texas Pacific Land Corporation",
+   "sector": "Energy",
+   "cik": 1811074,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 261.83,
+   "dollarVolume": 162431605,
+   "eligible": true
+  },
+  {
+   "symbol": "TPR",
+   "name": "Tapestry, Inc.",
+   "sector": "Consumer Discretionary",
+   "cik": 1116132,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 120.755,
+   "dollarVolume": 310381206,
+   "eligible": true
+  },
+  {
+   "symbol": "TRGP",
+   "name": "Targa Resources",
+   "sector": "Energy",
+   "cik": 1389170,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 294.56,
+   "dollarVolume": 413173627,
+   "eligible": true
+  },
+  {
+   "symbol": "TRI",
+   "name": "Thomson Reuters Corporation",
+   "sector": "Industrials",
+   "cik": 1075124,
+   "index": [
+    "Nasdaq-100"
+   ],
+   "price": 104.21,
+   "dollarVolume": 159728264,
+   "eligible": true
+  },
+  {
+   "symbol": "TRMB",
+   "name": "Trimble Inc.",
+   "sector": "Information Technology",
+   "cik": 864749,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 53.68,
+   "dollarVolume": 136805025,
+   "eligible": true
+  },
+  {
+   "symbol": "TROW",
+   "name": "T. Rowe Price",
+   "sector": "Financials",
+   "cik": 1113169,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 95.335,
+   "dollarVolume": 200357155,
+   "eligible": true
+  },
+  {
+   "symbol": "TRV",
+   "name": "Travelers Companies (The)",
+   "sector": "Financials",
+   "cik": 86312,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 377.13,
+   "dollarVolume": 562119823,
+   "eligible": true
+  },
+  {
+   "symbol": "TSCO",
+   "name": "Tractor Supply",
+   "sector": "Consumer Discretionary",
+   "cik": 916365,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 35.645,
+   "dollarVolume": 405143219,
+   "eligible": true
+  },
+  {
+   "symbol": "TSLA",
+   "name": "Tesla, Inc.",
+   "sector": "Consumer Discretionary",
+   "cik": 1318605,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 365.91,
+   "dollarVolume": 13389879270,
+   "eligible": true
+  },
+  {
+   "symbol": "TSN",
+   "name": "Tyson Foods",
+   "sector": "Consumer Staples",
+   "cik": 100493,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 63,
+   "dollarVolume": 266771802,
+   "eligible": true
+  },
+  {
+   "symbol": "TT",
+   "name": "Trane Technologies",
+   "sector": "Industrials",
+   "cik": 1466258,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 401.725,
+   "dollarVolume": 561168845,
+   "eligible": true
+  },
+  {
+   "symbol": "TTWO",
+   "name": "Take-Two Interactive",
+   "sector": "Communication Services",
+   "cik": 946581,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 216.41,
+   "dollarVolume": 1112702493,
+   "eligible": true
+  },
+  {
+   "symbol": "TWLO",
+   "name": "Twilio",
+   "sector": "Information Technology",
+   "cik": 1447669,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 169.38,
+   "dollarVolume": 357704706,
+   "eligible": true
+  },
+  {
+   "symbol": "TXN",
+   "name": "Texas Instruments",
+   "sector": "Information Technology",
+   "cik": 97476,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 267.69,
+   "dollarVolume": 2159698737,
+   "eligible": true
+  },
+  {
+   "symbol": "TXT",
+   "name": "Textron",
+   "sector": "Industrials",
+   "cik": 217346,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 81.075,
+   "dollarVolume": 202350471,
+   "eligible": true
+  },
+  {
+   "symbol": "TYL",
+   "name": "Tyler Technologies",
+   "sector": "Information Technology",
+   "cik": 860731,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 412.09,
+   "dollarVolume": 236125476,
+   "eligible": true
+  },
+  {
+   "symbol": "UAL",
+   "name": "United Airlines Holdings",
+   "sector": "Industrials",
+   "cik": 100517,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 109.9,
+   "dollarVolume": 463044460,
+   "eligible": true
+  },
+  {
+   "symbol": "UBER",
+   "name": "Uber",
+   "sector": "Industrials",
+   "cik": 1543151,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 60.445,
+   "dollarVolume": 1298184078,
+   "eligible": true
+  },
+  {
+   "symbol": "UDR",
+   "name": "UDR, Inc.",
+   "sector": "Real Estate",
+   "cik": 74208,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 37.225,
+   "dollarVolume": 127882102,
+   "eligible": true
+  },
+  {
+   "symbol": "UHS",
+   "name": "Universal Health Services",
+   "sector": "Health Care",
+   "cik": 352915,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 177.95,
+   "dollarVolume": 111356531,
+   "eligible": true
+  },
+  {
+   "symbol": "ULTA",
+   "name": "Ulta Beauty",
+   "sector": "Consumer Discretionary",
+   "cik": 1403568,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 630.71,
+   "dollarVolume": 383561755,
+   "eligible": true
+  },
+  {
+   "symbol": "UNH",
+   "name": "UnitedHealth Group",
+   "sector": "Health Care",
+   "cik": 731766,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 340.975,
+   "dollarVolume": 2871231926,
+   "eligible": true
+  },
+  {
+   "symbol": "UNP",
+   "name": "Union Pacific Corporation",
+   "sector": "Industrials",
+   "cik": 100885,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 284.89,
+   "dollarVolume": 881943918,
+   "eligible": true
+  },
+  {
+   "symbol": "UPS",
+   "name": "United Parcel Service",
+   "sector": "Industrials",
+   "cik": 1090727,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 108.895,
+   "dollarVolume": 592690496,
+   "eligible": true
+  },
+  {
+   "symbol": "URI",
+   "name": "United Rentals",
+   "sector": "Industrials",
+   "cik": 1067701,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 1042.21,
+   "dollarVolume": 636687673,
+   "eligible": true
+  },
+  {
+   "symbol": "USB",
+   "name": "U.S. Bancorp",
+   "sector": "Financials",
+   "cik": 36104,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 51.81,
+   "dollarVolume": 397243117,
+   "eligible": true
+  },
+  {
+   "symbol": "V",
+   "name": "Visa Inc.",
+   "sector": "Financials",
+   "cik": 1403161,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 430.39,
+   "dollarVolume": 2701881536,
+   "eligible": true
+  },
+  {
+   "symbol": "VEEV",
+   "name": "Veeva Systems",
+   "sector": "Health Care",
+   "cik": 1393052,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 264.73,
+   "dollarVolume": 443298632,
+   "eligible": true
+  },
+  {
+   "symbol": "VICI",
+   "name": "Vici Properties",
+   "sector": "Real Estate",
+   "cik": 1705696,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 24.1351,
+   "dollarVolume": 209525415,
+   "eligible": true
+  },
+  {
+   "symbol": "VLO",
+   "name": "Valero Energy",
+   "sector": "Energy",
+   "cik": 1035002,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 331.13,
+   "dollarVolume": 866669252,
+   "eligible": true
+  },
+  {
+   "symbol": "VLTO",
+   "name": "Veralto",
+   "sector": "Industrials",
+   "cik": 1967680,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 117.29,
+   "dollarVolume": 242583093,
+   "eligible": true
+  },
+  {
+   "symbol": "VMC",
+   "name": "Vulcan Materials Company",
+   "sector": "Materials",
+   "cik": 1396009,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 284.125,
+   "dollarVolume": 325200917,
+   "eligible": true
+  },
+  {
+   "symbol": "VMRK",
+   "name": "Vivmark Residential",
+   "sector": "Real Estate",
+   "cik": 906107,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 66.56,
+   "dollarVolume": 345642240,
+   "eligible": true
+  },
+  {
+   "symbol": "VRSK",
+   "name": "Verisk Analytics",
+   "sector": "Industrials",
+   "cik": 1442145,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 213.23,
+   "dollarVolume": 343023778,
+   "eligible": true
+  },
+  {
+   "symbol": "VRSN",
+   "name": "Verisign",
+   "sector": "Information Technology",
+   "cik": 1014473,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 328.83,
+   "dollarVolume": 326307084,
+   "eligible": true
+  },
+  {
+   "symbol": "VRT",
+   "name": "Vertiv",
+   "sector": "Industrials",
+   "cik": 1674101,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 174.975,
+   "dollarVolume": 1112102273,
+   "eligible": true
+  },
+  {
+   "symbol": "VRTX",
+   "name": "Vertex Pharmaceuticals",
+   "sector": "Health Care",
+   "cik": 875320,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 527.81,
+   "dollarVolume": 718613119,
+   "eligible": true
+  },
+  {
+   "symbol": "VST",
+   "name": "Vistra Corp.",
+   "sector": "Utilities",
+   "cik": 1692819,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 129.16,
+   "dollarVolume": 580872746,
+   "eligible": true
+  },
+  {
+   "symbol": "VTR",
+   "name": "Ventas",
+   "sector": "Real Estate",
+   "cik": 740260,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 89.655,
+   "dollarVolume": 289718720,
+   "eligible": true
+  },
+  {
+   "symbol": "VTRS",
+   "name": "Viatris",
+   "sector": "Health Care",
+   "cik": 1792044,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 19.3999,
+   "dollarVolume": 181563507,
+   "eligible": true
+  },
+  {
+   "symbol": "VYLR",
+   "name": "Vylor",
+   "sector": "Consumer Staples",
+   "cik": 2128626,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 68.57,
+   "dollarVolume": 292111968,
+   "eligible": true
+  },
+  {
+   "symbol": "VZ",
+   "name": "Verizon",
+   "sector": "Communication Services",
+   "cik": 732712,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 48.5,
+   "dollarVolume": 933609651,
+   "eligible": true
+  },
+  {
+   "symbol": "WAB",
+   "name": "Wabtec",
+   "sector": "Industrials",
+   "cik": 943452,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 284.935,
+   "dollarVolume": 269793449,
+   "eligible": true
+  },
+  {
+   "symbol": "WAT",
+   "name": "Waters Corporation",
+   "sector": "Health Care",
+   "cik": 1000697,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 464.2575,
+   "dollarVolume": 419630861,
+   "eligible": true
+  },
+  {
+   "symbol": "WDAY",
+   "name": "Workday, Inc.",
+   "sector": "Information Technology",
+   "cik": 1327811,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 163.73,
+   "dollarVolume": 422518155,
+   "eligible": true
+  },
+  {
+   "symbol": "WDC",
+   "name": "Western Digital",
+   "sector": "Information Technology",
+   "cik": 106040,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 319.9728,
+   "dollarVolume": 1888879089,
+   "eligible": true
+  },
+  {
+   "symbol": "WEC",
+   "name": "WEC Energy Group",
+   "sector": "Utilities",
+   "cik": 783325,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 115.865,
+   "dollarVolume": 298317009,
+   "eligible": true
+  },
+  {
+   "symbol": "WELL",
+   "name": "Welltower",
+   "sector": "Real Estate",
+   "cik": 766704,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 255.425,
+   "dollarVolume": 713291673,
+   "eligible": true
+  },
+  {
+   "symbol": "WFC",
+   "name": "Wells Fargo",
+   "sector": "Financials",
+   "cik": 72971,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 74.625,
+   "dollarVolume": 899311436,
+   "eligible": true
+  },
+  {
+   "symbol": "WM",
+   "name": "Waste Management",
+   "sector": "Industrials",
+   "cik": 823768,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 239.855,
+   "dollarVolume": 447213609,
+   "eligible": true
+  },
+  {
+   "symbol": "WMB",
+   "name": "Williams Companies",
+   "sector": "Energy",
+   "cik": 107263,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 70.27,
+   "dollarVolume": 532577697,
+   "eligible": true
+  },
+  {
+   "symbol": "WMT",
+   "name": "Walmart",
+   "sector": "Consumer Staples",
+   "cik": 104169,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 122.6301,
+   "dollarVolume": 2977378202,
+   "eligible": true
+  },
+  {
+   "symbol": "WRB",
+   "name": "W. R. Berkley Corporation",
+   "sector": "Financials",
+   "cik": 11544,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 73.19,
+   "dollarVolume": 130882544,
+   "eligible": true
+  },
+  {
+   "symbol": "WSM",
+   "name": "Williams-Sonoma, Inc.",
+   "sector": "Consumer Discretionary",
+   "cik": 719955,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 179.16,
+   "dollarVolume": 340328470,
+   "eligible": true
+  },
+  {
+   "symbol": "WST",
+   "name": "West Pharmaceutical Services",
+   "sector": "Health Care",
+   "cik": 105770,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 368.425,
+   "dollarVolume": 303152930,
+   "eligible": true
+  },
+  {
+   "symbol": "WTW",
+   "name": "Willis Towers Watson",
+   "sector": "Financials",
+   "cik": 1140536,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 345.2,
+   "dollarVolume": 191960859,
+   "eligible": true
+  },
+  {
+   "symbol": "WY",
+   "name": "Weyerhaeuser",
+   "sector": "Real Estate",
+   "cik": 106535,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 20.11,
+   "dollarVolume": 208562692,
+   "eligible": true
+  },
+  {
+   "symbol": "WYNN",
+   "name": "Wynn Resorts",
+   "sector": "Consumer Discretionary",
+   "cik": 1174922,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 84.165,
+   "dollarVolume": 131450104,
+   "eligible": true
+  },
+  {
+   "symbol": "XEL",
+   "name": "Xcel Energy",
+   "sector": "Utilities",
+   "cik": 72903,
+   "index": [
+    "S&P 500",
+    "Nasdaq-100"
+   ],
+   "price": 77.05,
+   "dollarVolume": 706942669,
+   "eligible": true
+  },
+  {
+   "symbol": "XOM",
+   "name": "ExxonMobil",
+   "sector": "Energy",
+   "cik": 2115436,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 151.965,
+   "dollarVolume": 2169130405,
+   "eligible": true
+  },
+  {
+   "symbol": "XYL",
+   "name": "Xylem Inc.",
+   "sector": "Industrials",
+   "cik": 1524472,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 96.035,
+   "dollarVolume": 227628606,
+   "eligible": true
+  },
+  {
+   "symbol": "XYZ",
+   "name": "Block, Inc.",
+   "sector": "Financials",
+   "cik": 1512673,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 74.73,
+   "dollarVolume": 458953781,
+   "eligible": true
+  },
+  {
+   "symbol": "YUM",
+   "name": "Yum! Brands",
+   "sector": "Consumer Discretionary",
+   "cik": 1041061,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 170.2816,
+   "dollarVolume": 275570003,
+   "eligible": true
+  },
+  {
+   "symbol": "ZBH",
+   "name": "Zimmer Biomet",
+   "sector": "Health Care",
+   "cik": 1136869,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 106.775,
+   "dollarVolume": 220135015,
+   "eligible": true
+  },
+  {
+   "symbol": "ZBRA",
+   "name": "Zebra Technologies",
+   "sector": "Information Technology",
+   "cik": 877212,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 307.94,
+   "dollarVolume": 140280545,
+   "eligible": true
+  },
+  {
+   "symbol": "ZTS",
+   "name": "Zoetis",
+   "sector": "Health Care",
+   "cik": 1555280,
+   "index": [
+    "S&P 500"
+   ],
+   "price": 80.21,
+   "dollarVolume": 354725849,
+   "eligible": true
+  }
+ ],
+ "note": "Sectors for the 15 Nasdaq-100 members outside the S&P 500 were assigned by hand from GICS definitions."
 }

@@ -6,7 +6,7 @@ A paper-trading pilot for the MESA Term 2 end-term case. It reads company news, 
 
 ## What it does
 
-1. Every five minutes while the US market is open, it reads SEC filings, PR Newswire and Benzinga (through Alpaca).
+1. Every five minutes while the US market is open, it reads SEC filings, PR Newswire and the Alpaca news feed.
 2. It drops anything not about an S&P 500 or Nasdaq-100 company, then groups reports of the same event.
 3. Gemini classifies the news and drafts a reason, which must quote the article. Code checks that the quote and every figure are really in it.
 4. Code, not the model, scores the idea, sizes it and checks it against every limit. One function sends all orders.
@@ -46,7 +46,7 @@ The profile is aggressive because the pilot lasts five days: positions are large
 
 **Score** = confidence (0 to 100) × trust in the source × weight of the news type. It takes 55 to buy. If fewer than 22 completed trades are on course, positions shrink to 7% and the score needed falls to 50, then 45, and never lower.
 
-**Trust** starts at 0.85 for SEC filings, 0.75 for company releases and 0.60 for Benzinga. It rises when a completed trade beats the S&P 500 and falls when it does not.
+**Trust** starts at 0.85 for SEC filings, 0.75 for company releases and 0.60 for other news articles. An article that links to a release counts as a company release only if the company itself issued it. Trust rises when a completed trade beats the S&P 500 and falls when it does not.
 
 ## Emails
 
@@ -63,7 +63,7 @@ Email goes only to Karthik's address; the sending function takes no recipient. F
 | Job | Models, in order |
 |---|---|
 | Sorting news | `gemini-3.5-flash-lite`, `gemini-3.1-flash-lite` |
-| Buying decisions | `gemini-3.8-flash`, `gemini-3.6-flash`, `gemini-3.5-flash-lite` |
+| Buying decisions | `gemini-3.8-flash`, `gemini-3.5-flash-lite`, `gemini-3.1-flash-lite` |
 
 Everything runs on free plans, so the bill is $0. The dashboard shows what the AI calls would cost at list price. If every model is out of quota, nothing new is bought; selling never depends on AI.
 
@@ -74,7 +74,8 @@ Everything runs on free plans, so the bill is $0. The dashboard shows what the A
 - News can be up to five minutes old before it is read, so fast moves are often gone.
 - Paper fills are kinder than real ones. Costs such as slippage are not modelled.
 - Learning from a handful of trades moves the weights a little. It does not prove a source is good.
-- Company releases come from PR Newswire only. GlobeNewswire and Business Wire did not give a usable free feed.
+- PR Newswire is read directly. GlobeNewswire releases are found only when the Alpaca feed links to them. For Business Wire the feed links to category pages, so those stories count as ordinary articles and cannot be the only evidence for a trade.
+- The Alpaca feed sometimes attaches the wrong company to a story. Each story is checked against the company name, but a mistake is possible.
 
 ## Running it
 

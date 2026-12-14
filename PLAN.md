@@ -56,7 +56,7 @@ Checked against current docs tonight unless marked otherwise.
 3. **Free Alpaca quotes cover one exchange (IEX).** Its ask can be stale or wide. Fix: skip an entry if the quote is over 60 s old or the spread is above 0.5%, and record why.
 4. **Advisory locks do not hold through the Supabase API**, because each call may use a different connection. Fix: a `job_locks` table with an expiring lease, plus Alpaca's unique `client_order_id` as a second guard against double buying.
 5. **Press release feeds.** PR Newswire works. GlobeNewswire returned 403 and Business Wire returned no items. Start with PR Newswire, SEC EDGAR and Alpaca news. EDGAR itself has not been called yet.
-6. **Most Benzinga stories cannot reach the score bar.** At trust 0.60 a story needs confidence 92 to score 55. Fix, within your rules: look for the company's own 8-K or release on the same event, and use that source's trust and link.
+6. **Most Alpaca news stories cannot reach the score bar.** At trust 0.60 a story needs confidence 92 to score 55. Fix, within your rules: look for the company's own 8-K or release on the same event, and use that source's trust and link.
 7. **Realtime needs a browser key** that `.env.example` lacks. Fix: add the Supabase publishable key, with read access to one narrow `activity` table and nothing else.
 8. **Karthik's email may lack the expected DKIM header**, since it comes from the same Google Workspace. Guessing wrong means ignoring him or trusting a fake. Fix: inspect one real message from the squad address before go-live.
 9. **Section 3 says never send emails to Gemini; section 13 says send Karthik's.** Following section 13: verified Karthik emails only, body text only.

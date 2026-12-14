@@ -33,6 +33,19 @@ export const normaliseHeadline = (s: string) => s.toLowerCase().replace(/[^a-z0-
 export const tickersIn = (text: string) =>
   [...text.matchAll(/\b(?:NYSE(?: American)?|NASDAQ(?:GS|GM|CM)?)\s*:\s*([A-Z]{1,5}(?:\.[A-Z])?)\b/gi)].map((m) => m[1]!.toUpperCase());
 
+/**
+ * Was this release put out by the company itself? Suppliers and partners also issue releases that name a company,
+ * so the issuer must match by name, or share part of the name and have the company's ticker as the first one in the text.
+ */
+export function issuedBy(issuer: string, text: string, company: { name: string; symbol: string }): boolean {
+  const a = normaliseName(issuer);
+  const b = normaliseName(company.name);
+  if (!a || !b) return false;
+  if (a === b) return true;
+  const words = new Set(b.split(" ").filter((w) => w.length > 3));
+  return tickersIn(text)[0] === company.symbol && a.split(" ").some((w) => words.has(w));
+}
+
 export const sameCluster = (
   a: { symbol: string; eventType: string; at: string },
   b: { symbol: string; eventType: string; at: string },

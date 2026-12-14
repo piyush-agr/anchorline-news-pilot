@@ -87,13 +87,12 @@ export const LAST_DAY_ENTRY_CUTOFF_ET = "12:00";
 
 export const MODELS = {
   triage: ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
-  decide: ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"],
+  decide: ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
 } as const;
 
 /** List price in USD per million tokens, from ai.google.dev/gemini-api/docs/pricing on 14 Dec 2026. */
 export const MODEL_PRICES: Record<string, { in: number; out: number }> = {
   "gemini-3.8-flash": { in: 0.75, out: 3.75 },
-  "gemini-3.6-flash": { in: 0.75, out: 3.75 },
   "gemini-3.5-flash-lite": { in: 0.3, out: 2.5 },
   "gemini-3.1-flash-lite": { in: 0.25, out: 1.5 },
 };
@@ -135,5 +134,5 @@ export const EVENT_LABELS: Record<EventType, string> = {
 export const SOURCE_LABELS: Record<string, string> = {
   sec_edgar: "SEC filing",
   press_release: "Company press release",
-  alpaca_news: "Benzinga",
+  alpaca_news: "News article",
 };

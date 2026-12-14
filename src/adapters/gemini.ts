@@ -6,6 +6,12 @@ import { db, must } from "./db";
 
 let client: GoogleGenAI | undefined;
 
+/** Models that just failed, and when to try them again. Saves every later question in the run from waiting on an overloaded one. */
+const resting = new Map<string, number>();
+const REST_MS = 5 * 60_000;
+/** "Busy" clears quickly, unlike a timeout or a used-up quota. */
+const BUSY_REST_MS = 30_000;
+
 export class AiUnavailable extends Error {}
 
 interface Ask<T extends z.ZodType> {
@@ -20,10 +26,13 @@ interface Ask<T extends z.ZodType> {
 
 /** Tries each model in turn. A model that is over its free quota is skipped for the next one. */
 export async function ask<T extends z.ZodType>(a: Ask<T>): Promise<{ value: z.infer<T>; model: string; complaint: string | null }> {
-  client ??= new GoogleGenAI({ apiKey: env.geminiKey, httpOptions: { timeout: 45_000 } });
+  client ??= new GoogleGenAI({ apiKey: env.geminiKey, httpOptions: { timeout: 30_000 } });
   const { $schema: _unused, ...schema } = z.toJSONSchema(a.schema) as Record<string, unknown>;
   const problems: string[] = [];
-  for (const model of MODELS[a.tier]) {
+  const awake = MODELS[a.tier].filter((m) => (resting.get(m) ?? 0) < Date.now());
+  // Rested models go first, but a resting one is still better than no answer.
+  const order = [...awake, ...[...MODELS[a.tier]].reverse().filter((m) => !awake.includes(m))];
+  for (const model of order) {
     let complaint = "";
     let last: { value: z.infer<T>; complaint: string } | null = null;
     for (let attempt = 0; attempt < 2; attempt++) {
@@ -58,7 +67,10 @@ export async function ask<T extends z.ZodType>(a: Ask<T>): Promise<{ value: z.in
         continue;
       }
       problems.push(`${model}: ${error}`);
-      if (/\b(429|403|404|500|503)\b|quota|exhausted|overloaded|unavailable|timed? ?out|abort/i.test(error ?? "")) break;
+      if (/\b(429|403|404|500|503|504)\b|quota|exhausted|overloaded|unavailable|timed? ?out|deadline|abort/i.test(error ?? "")) {
+        resting.set(model, Date.now() + (/\b503\b/.test(error ?? "") ? BUSY_REST_MS : REST_MS));
+        break;
+      }
       complaint = error ?? "The answer was not valid JSON.";
     }
     if (last) return { value: last.value, model, complaint: last.complaint };

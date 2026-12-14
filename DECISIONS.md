@@ -4,7 +4,7 @@ Each entry gives the choice, the reason and what it costs.
 
 ## Trading
 
-**Official sources first.** A filing or release is the company speaking, so a figure in it can be checked. Benzinga alone needs confidence of 92 to reach the score bar. When it breaks a story, the system looks for the company's own filing or release and uses that instead. Cost: some real stories are missed.
+**Official sources first.** A filing or release is the company speaking, so a figure in it can be checked. An ordinary article needs confidence of 92 to reach the score bar. When one breaks a story, the system looks for the company's own filing or release and uses that instead. A release counts only if the company itself issued it, because suppliers often announce deals that name a bigger customer. Cost: some real stories are missed.
 
 **Nine types of good news, fixed in code.** They are events with a clear reason for a price to rise. Analyst upgrades start at 0.8 because they are opinions. Lawsuits, forecast cuts and share issues never lead to a purchase. Cost: unusual good news is ignored.
 

@@ -7,15 +7,21 @@ export interface Filing { cik: number; accession: string; form: string; items: s
 let last = 0;
 
 /** SEC asks for a contact address and at most 10 requests a second. This stays near 5. */
-async function get(url: string): Promise<string> {
-  const pause = last + 200 - Date.now();
-  if (pause > 0) await wait(pause);
-  last = Date.now();
-  const res = await fetch(url, {
-    headers: { "User-Agent": `Anchorline News Pilot ${env.mailAddress}` }, cache: "no-store", signal: AbortSignal.timeout(15_000),
-  });
-  if (!res.ok) throw new Error(`SEC returned ${res.status}`);
-  return res.text();
+async function get(url: string, tries = 2): Promise<string> {
+  // Takes its place in line before waiting, so calls made together still go out one by one.
+  const turn = Math.max(Date.now(), last + 200);
+  last = turn;
+  await wait(turn - Date.now());
+  try {
+    const res = await fetch(url, {
+      headers: { "User-Agent": `Anchorline News Pilot ${env.mailAddress}` }, cache: "no-store", signal: AbortSignal.timeout(15_000),
+    });
+    if (!res.ok) throw new Error(`SEC returned ${res.status}`);
+    return await res.text();
+  } catch (e) {
+    if (tries > 1) return get(url, tries - 1);
+    throw e;
+  }
 }
 
 const xml = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: "@", isArray: (n) => n === "entry" });
@@ -69,6 +75,7 @@ export const htmlToText = (html: string) =>
   html
     .replace(/<(script|style|head|ix:header)[\s\S]*?<\/\1>/gi, " ")
     .replace(/<[^>]+>/g, " ")
+    .replace(/&#x([0-9a-f]{1,5});/gi, (_, hex) => `&#${parseInt(hex, 16)};`)
     .replace(/&nbsp;|&#160;/g, " ").replace(/&amp;/g, "&").replace(/&#8217;|&rsquo;|&#39;|&apos;/g, "'").replace(/&#822[01];|&[lr]dquo;|&quot;/g, '"')
     .replace(/&#821[12];|&[mn]dash;/g, "-").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#\d+;|&\w+;/g, " ")
     .replace(/\s+/g, " ").trim();

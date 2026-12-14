@@ -35,7 +35,7 @@ await check("Alpaca, test account", async () => {
 await check("Alpaca news", async () => `${(await alpaca().news(new Date(Date.now() - 6 * 3_600_000))).length} stories in the last 6 hours`);
 for (const model of new Set<string>([...MODELS.triage, ...MODELS.decide])) {
   await check(`Gemini ${model}`, async () => {
-    const r = await new GoogleGenAI({ apiKey: env.geminiKey }).models.generateContent({ model, contents: "Reply with the word ready." });
+    const r = await new GoogleGenAI({ apiKey: env.geminiKey, httpOptions: { timeout: 25_000 } }).models.generateContent({ model, contents: "Reply with the word ready." });
     return (r.text ?? "").trim().slice(0, 40);
   });
 }

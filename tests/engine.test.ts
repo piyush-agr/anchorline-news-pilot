@@ -183,13 +183,14 @@ describe("who issued a release", () => {
     expect(issuedBy("AbbVie", [], { name: "AbbVie", symbol: "ABBV" })).toBe(true);
     expect(issuedBy("Eli Lilly and Company", [], { name: "Lilly (Eli)", symbol: "LLY" })).toBe(true);
     expect(issuedBy("JPMorgan Chase", [], { name: "JPMorgan Chase & Co.", symbol: "JPM" })).toBe(true);
-    expect(issuedBy("Verizon Sourcing LLC", ["VZ"], { name: "Verizon", symbol: "VZ" })).toBe(true);
+    expect(issuedBy("Verizon Sourcing LLC", ["VZ", "VZ"], { name: "Verizon", symbol: "VZ" })).toBe(true);
   });
   it("rejects a partner, a similar name, a shared word and an unnamed issuer", () => {
     expect(issuedBy("Oova", [], apple)).toBe(false);
     expect(issuedBy("Apple Hospitality REIT, Inc.", ["APLE"], apple)).toBe(false);
     expect(issuedBy("Sunrise Energy Partners", [], { name: "Duke Energy", symbol: "DUK" })).toBe(false);
     expect(issuedBy("Merck KGaA, Darmstadt, Germany", [], { name: "Merck & Co.", symbol: "MRK" })).toBe(false);
+    expect(issuedBy("Small Partner Inc.", ["SMLP", "AAPL"], apple)).toBe(false);
     expect(issuedBy("", [], apple)).toBe(false);
   });
 });

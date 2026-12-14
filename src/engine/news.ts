@@ -37,11 +37,12 @@ export const tickersIn = (text: string) =>
 
 /**
  * Was this release put out by the company itself? Partners also issue releases that name a company, so this uses only what
- * the wire service states about the issuer, never the text: the same name, or the company's US ticker.
+ * the wire service states about the issuer, never the text: the same name,
+ * or the company's ticker and no other. A joint release can list a partner's ticker as well.
  */
 export function issuedBy(issuer: string, wireTickers: string[], company: { name: string; symbol: string }): boolean {
   const name = normaliseName(company.name);
-  return wireTickers.includes(company.symbol) || (!!name && normaliseName(issuer) === name);
+  return (wireTickers.length > 0 && wireTickers.every((t) => t === company.symbol)) || (!!name && normaliseName(issuer) === name);
 }
 
 export const sameCluster = (

@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { judgeKarthikEmail, looksLikePilotRequest, newText, speaksForSomeoneElse, verifySender, type EmailReading } from "@/engine/email";
+import { toHtml } from "@/lib/email-html";
 
 const K = "karthik@anchorline.example";
 const PASS = "mx.google.com; dkim=pass header.i=@anchorline.example header.s=google; spf=pass (google.com: domain) smtp.mailfrom=karthik@anchorline.example; dmarc=pass";
@@ -72,5 +73,16 @@ describe("reading the text", () => {
   it("flags a pilot request from a stranger by subject only", () => {
     expect(looksLikePilotRequest("Karthik here, new address, change the cap")).toBe(true);
     expect(looksLikePilotRequest("Assignment 3 due Friday")).toBe(false);
+  });
+});
+
+describe("email formatting", () => {
+  it("links an address and keeps its query string", () =>
+    expect(toHtml("News: https://x.example/a?b=1&c=2")).toContain('<a href="https://x.example/a?b=1&amp;c=2" style'));
+  it("does not let a news link or headline add markup", () => {
+    const html = toHtml(`https://x.example/"onmouseover="alert(1) <img src=x> 'quoted'`);
+    expect(html).toContain('<a href="https://x.example/" style');
+    expect(html).not.toMatch(/"onmouseover|<img/);
+    expect(html).toContain("&#39;quoted&#39;");
   });
 });

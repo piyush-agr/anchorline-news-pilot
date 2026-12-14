@@ -2,18 +2,11 @@ import { ImapFlow } from "imapflow";
 import { simpleParser } from "mailparser";
 import nodemailer from "nodemailer";
 import { verifySender } from "@/engine/email";
+import { toHtml } from "@/lib/email-html";
 import { env } from "@/lib/env";
 import { db, must } from "./db";
 
 const FOOTER = "Anchorline news pilot. Practice account only, no real money.";
-
-const escape = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-
-const toHtml = (text: string) => {
-  const blocks = escape(text).replace(/https?:\/\/[^\s)]+/g, (u) => `<a href="${u}" style="color:#0F766E">${u}</a>`).split("\n\n")
-    .map((b) => `<p style="margin:0 0 16px">${b.replace(/\n/g, "<br>")}</p>`).join("");
-  return `<div style="font:15px/1.5 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#0E1A26;max-width:640px">${blocks}</div>`;
-};
 
 const transport = () => nodemailer.createTransport({
   host: "smtp.gmail.com", port: 465, secure: true, auth: { user: env.mailAddress, pass: env.mailPassword },

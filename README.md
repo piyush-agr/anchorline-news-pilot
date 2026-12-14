@@ -2,7 +2,7 @@
 
 A paper-trading pilot for the MESA Term 2 end-term case. It reads company news, buys US shares when the news is good enough, sells on fixed rules, and explains every trade. It runs on an Alpaca paper account. No real money is involved, and the 14 families are fictional.
 
-**Live dashboard:** added at deployment
+**Live dashboard:** https://anchorline-news-pilot-theta.vercel.app
 
 ## What it does
 

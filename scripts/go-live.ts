@@ -21,8 +21,15 @@ const text = readFileSync(".env.local", "utf8").replace(/^DRY_RUN=.*$/m, "DRY_RU
 writeFileSync(".env.local", text, { mode: 0o600 });
 
 console.log("Deploying...");
-const deploy = spawnSync("vercel", ["deploy", "--prod", "--yes"], { encoding: "utf8" });
-if (deploy.status !== 0) throw new Error(`The deployment failed:\n${deploy.stderr.slice(-1500)}`);
+// Vercel occasionally answers "Not authorized" once; a second try has always worked.
+let deploy = spawnSync("vercel", ["deploy", "--prod", "--yes"], { encoding: "utf8" });
+for (let n = 0; n < 2 && (deploy.status !== 0 || !/ready\. Production URL/.test(deploy.stdout + deploy.stderr)); n++) {
+  console.log("Deployment did not confirm, trying again");
+  deploy = spawnSync("vercel", ["deploy", "--prod", "--yes"], { encoding: "utf8" });
+}
+if (deploy.status !== 0 || !/ready\. Production URL/.test(deploy.stdout + deploy.stderr)) {
+  throw new Error(`The deployment failed. The switches are set in Vercel, so run "vercel deploy --prod" to finish.\n${(deploy.stdout + deploy.stderr).slice(-1500)}`);
+}
 console.log("Deployed");
 
 const base = process.env.APP_BASE_URL!.trim().replace(/\/$/, "");

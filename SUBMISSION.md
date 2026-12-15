@@ -9,7 +9,7 @@
 - [ ] Round trip passed on the test account
 - [ ] One real email from the squad address verified
 - [x] Dashboard opens in a private window
-- [ ] `DRY_RUN=false` and `TRADING_ENABLED=true`, then redeployed
+- [ ] `npm run go-live` after the round trip passes: sets `DRY_RUN=false` and `TRADING_ENABLED=true`, redeploys and runs the first market check
 - [ ] Go-live email received by the squad address
 
 ## To hand in

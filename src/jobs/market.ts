@@ -73,6 +73,8 @@ async function goLiveIfReady(c: Ctx): Promise<void> {
   const go = c.now.toISOString();
   await saveState({ go_live_at: go, start_equity: c.account.equity, start_spy: c.spy || null });
   Object.assign(c.state, { go_live_at: go, start_equity: c.account.equity, start_spy: c.spy || null });
+  // Ideas a dry run would have bought today are still good ideas. Every check runs again before an order is sent.
+  await must(db().from("candidates").update({ decision: "planned", rejection_reason: null }).eq("decision", "would_buy").gte("created_at", new Date(c.now.getTime() - 18 * 3_600_000).toISOString()));
   await goLiveEmail(c).catch((e) => c.errors.push(`The go-live email failed and will be sent again: ${e instanceof Error ? e.message : e}`));
 }
 

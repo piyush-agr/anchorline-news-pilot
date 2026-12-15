@@ -14,7 +14,9 @@
     "universe": "tsx --env-file=.env.local scripts/universe.ts",
     "round-trip": "tsx --env-file=.env.local scripts/round-trip.ts",
     "push-settings": "tsx --env-file=.env.local scripts/push-settings.ts",
-    "job": "tsx --env-file=.env.local scripts/run-job.ts"
+    "job": "tsx --env-file=.env.local scripts/run-job.ts",
+    "go-live": "tsx --env-file=.env.local scripts/go-live.ts",
+    "stop": "tsx --env-file=.env.local scripts/stop.ts"
   },
   "dependencies": {
     "@google/genai": "^3.9.0",

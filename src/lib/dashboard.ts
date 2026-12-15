@@ -66,7 +66,8 @@ async function build() {
   const reportTime = `${hour! % 12 || 12}:${String(minute).padStart(2, "0")} ${hour! < 12 ? "am" : "pm"}`;
   const limits = limitsFor(rules, emailed, state.pace_stage, TARGET_OF_CAP);
   const start = Number(state.start_equity);
-  const points = equityRows.reverse().map((p) => ({ at: p.at, equity: Number(p.equity), cash: Number(p.cash), spy: Number(p.spy), last: n(p.last_equity), close: p.is_close }));
+  // Before go-live every point is a dry run, so the chart starts when trading does.
+  const points = equityRows.reverse().filter((p) => !state.go_live_at || new Date(p.at) >= new Date(state.go_live_at)).map((p) => ({ at: p.at, equity: Number(p.equity), cash: Number(p.cash), spy: Number(p.spy), last: n(p.last_equity), close: p.is_close }));
   const spyStart = n(state.start_spy) ?? points[0]?.spy ?? null;
   const curve = points.map((p) => ({ t: p.at, value: p.equity, port: movePct(start, p.equity), spy: spyStart ? movePct(spyStart, p.spy) : 0 }));
   const latest = points.at(-1) ?? null;

@@ -148,8 +148,16 @@ async function protect(c: Ctx, t: Trade, orders: AlpacaOrder[]): Promise<void> {
 
   if (stopLeg && targetLeg && Number(stopLeg.qty) === t.qty - soldOf(orders)) {
     try {
-      if (Number(stopLeg.stop_price) !== stop) await c.broker.replace(stopLeg.id, { stop_price: String(stop), client_order_id: await nextId(t, "stop") });
-      if (Number(targetLeg.limit_price) !== target) await c.broker.replace(targetLeg.id, { limit_price: String(target), client_order_id: await nextId(t, "target") });
+      // Alpaca's order list leaves out legs that were replaced, so our copy is marked here.
+      const replaced = (id: string) => must(db().from("orders").update({ status: "replaced", updated_at: new Date().toISOString() }).eq("alpaca_id", id));
+      if (Number(stopLeg.stop_price) !== stop) {
+        await c.broker.replace(stopLeg.id, { stop_price: String(stop), client_order_id: await nextId(t, "stop") });
+        await replaced(stopLeg.id);
+      }
+      if (Number(targetLeg.limit_price) !== target) {
+        await c.broker.replace(targetLeg.id, { limit_price: String(target), client_order_id: await nextId(t, "target") });
+        await replaced(targetLeg.id);
+      }
       if (!t.legs_set) await setTrade(t, { legs_set: true });
       return;
     } catch (e) {

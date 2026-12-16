@@ -1,6 +1,6 @@
 # Submission checklist
 
-**Status on Wed 16 Dec:** live since Tue 15 Dec, 9:00 pm IST (the US open, 9:30 am ET, plus the test trade). Two positions open: Oracle (earnings in an SEC filing) and Chipotle (a $1.3 billion buyback in an SEC filing), each with a stop and a target at Alpaca. Portfolio −0.05% against the S&P 500 at −1.00%.
+**Status on Wed 16 Dec:** live since Tue 15 Dec, 9:00 pm IST (10:30 am ET), an hour after the US open, after the test trade passed. Two positions open: Oracle (earnings in an SEC filing) and Chipotle (a $1.3 billion buyback in an SEC filing), each with a stop and a target at Alpaca. Portfolio −0.05% against the S&P 500 at −1.00%.
 
 ## Before trading starts
 
